@@ -1,0 +1,338 @@
+[
+ {
+  "n": 1,
+  "grupo": "B",
+  "archivo": "figura_A_01_diagnostico_arimax_alimentos_bebidas.png",
+  "orden": [
+   4,
+   1,
+   3
+  ],
+  "pie": "Diagnóstico del ARIMAX(4,1,3) del IPC de alimentos y bebidas no alcohólicas",
+  "n_obs": 132,
+  "sin_constante": false,
+  "omite_primer_mes": true,
+  "inicio": "2014-01-01",
+  "fin": "2024-12-01"
+ },
+ {
+  "n": 2,
+  "grupo": "B",
+  "archivo": "figura_A_02_diagnostico_arimax_bebidas_alcoholicas_tabaco.png",
+  "orden": [
+   0,
+   1,
+   1
+  ],
+  "pie": "Diagnóstico del ARIMAX(0,1,1) del IPC de bebidas alcohólicas y tabaco",
+  "n_obs": 132,
+  "sin_constante": false,
+  "omite_primer_mes": true,
+  "inicio": "2014-01-01",
+  "fin": "2024-12-01"
+ },
+ {
+  "n": 3,
+  "grupo": "B",
+  "archivo": "figura_A_03_diagnostico_arimax_vestido_calzado.png",
+  "orden": [
+   0,
+   1,
+   1
+  ],
+  "pie": "Diagnóstico del ARIMAX(0,1,1) del IPC de vestido y calzado",
+  "n_obs": 132,
+  "sin_constante": true,
+  "omite_primer_mes": true,
+  "inicio": "2014-01-01",
+  "fin": "2024-12-01"
+ },
+ {
+  "n": 4,
+  "grupo": "B",
+  "archivo": "figura_A_04_diagnostico_arimax_vivienda_suministros.png",
+  "orden": [
+   0,
+   1,
+   0
+  ],
+  "pie": "Diagnóstico del ARIMAX(0,1,0) del IPC de vivienda, agua, electricidad, gas y otros combustibles",
+  "n_obs": 132,
+  "sin_constante": true,
+  "omite_primer_mes": true,
+  "inicio": "2014-01-01",
+  "fin": "2024-12-01"
+ },
+ {
+  "n": 5,
+  "grupo": "B",
+  "archivo": "figura_A_05_diagnostico_arimax_muebles_hogar.png",
+  "orden": [
+   5,
+   1,
+   2
+  ],
+  "pie": "Diagnóstico del ARIMAX(5,1,2) del IPC de muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar",
+  "n_obs": 132,
+  "sin_constante": true,
+  "omite_primer_mes": true,
+  "inicio": "2014-01-01",
+  "fin": "2024-12-01"
+ },
+ {
+  "n": 6,
+  "grupo": "B",
+  "archivo": "figura_A_06_diagnostico_arimax_sanidad.png",
+  "orden": [
+   1,
+   1,
+   0
+  ],
+  "pie": "Diagnóstico del ARIMAX(1,1,0) del IPC de sanidad",
+  "n_obs": 132,
+  "sin_constante": false,
+  "omite_primer_mes": true,
+  "inicio": "2014-01-01",
+  "fin": "2024-12-01"
+ },
+ {
+  "n": 7,
+  "grupo": "B",
+  "archivo": "figura_A_07_diagnostico_arimax_transporte.png",
+  "orden": [
+   0,
+   1,
+   0
+  ],
+  "pie": "Diagnóstico del ARIMAX(0,1,0) del IPC de transporte",
+  "n_obs": 132,
+  "sin_constante": true,
+  "omite_primer_mes": true,
+  "inicio": "2014-01-01",
+  "fin": "2024-12-01"
+ },
+ {
+  "n": 8,
+  "grupo": "B",
+  "archivo": "figura_A_08_diagnostico_arimax_comunicaciones.png",
+  "orden": [
+   0,
+   1,
+   0
+  ],
+  "pie": "Diagnóstico del ARIMAX(0,1,0) del IPC de comunicaciones",
+  "n_obs": 132,
+  "sin_constante": true,
+  "omite_primer_mes": true,
+  "inicio": "2014-01-01",
+  "fin": "2024-12-01"
+ },
+ {
+  "n": 9,
+  "grupo": "B",
+  "archivo": "figura_A_09_diagnostico_arimax_ocio_cultura.png",
+  "orden": [
+   1,
+   1,
+   1
+  ],
+  "pie": "Diagnóstico del ARIMAX(1,1,1) del IPC de ocio y cultura",
+  "n_obs": 132,
+  "sin_constante": false,
+  "omite_primer_mes": true,
+  "inicio": "2014-01-01",
+  "fin": "2024-12-01"
+ },
+ {
+  "n": 10,
+  "grupo": "B",
+  "archivo": "figura_A_10_diagnostico_arimax_ensenanza.png",
+  "orden": [
+   0,
+   1,
+   1
+  ],
+  "pie": "Diagnóstico del ARIMAX(0,1,1) del IPC de enseñanza",
+  "n_obs": 132,
+  "sin_constante": false,
+  "omite_primer_mes": true,
+  "inicio": "2014-01-01",
+  "fin": "2024-12-01"
+ },
+ {
+  "n": 11,
+  "grupo": "B",
+  "archivo": "figura_A_11_diagnostico_arimax_restaurantes_hoteles.png",
+  "orden": [
+   2,
+   1,
+   1
+  ],
+  "pie": "Diagnóstico del ARIMAX(2,1,1) del IPC de restaurantes y hoteles",
+  "n_obs": 132,
+  "sin_constante": false,
+  "omite_primer_mes": true,
+  "inicio": "2014-01-01",
+  "fin": "2024-12-01"
+ },
+ {
+  "n": 12,
+  "grupo": "B",
+  "archivo": "figura_A_12_diagnostico_arimax_otros_bienes_servicios.png",
+  "orden": [
+   2,
+   1,
+   0
+  ],
+  "pie": "Diagnóstico del ARIMAX(2,1,0) del IPC de otros bienes y servicios",
+  "n_obs": 132,
+  "sin_constante": false,
+  "omite_primer_mes": true,
+  "inicio": "2014-01-01",
+  "fin": "2024-12-01"
+ },
+ {
+  "n": 13,
+  "grupo": "B",
+  "archivo": "figura_A_13_diagnostico_arimax_icm.png",
+  "orden": [
+   1,
+   0,
+   2
+  ],
+  "pie": "Diagnóstico del ARIMAX(1,0,2) del índice de comercio al por menor (ICM)",
+  "n_obs": 132,
+  "sin_constante": true,
+  "omite_primer_mes": false,
+  "inicio": "2014-01-01",
+  "fin": "2024-12-01"
+ },
+ {
+  "n": 14,
+  "grupo": "B",
+  "archivo": "figura_A_14_diagnostico_arimax_icc.png",
+  "orden": [
+   0,
+   1,
+   0
+  ],
+  "pie": "Diagnóstico del ARIMAX(0,1,0) del índice de confianza del consumidor (ICC)",
+  "n_obs": 125,
+  "sin_constante": true,
+  "omite_primer_mes": true,
+  "inicio": "2014-01-01",
+  "fin": "2024-12-01"
+ },
+ {
+  "n": 15,
+  "grupo": "B",
+  "archivo": "figura_A_15_diagnostico_arimax_ipi.png",
+  "orden": [
+   1,
+   0,
+   1
+  ],
+  "pie": "Diagnóstico del ARIMAX(1,0,1) del índice de producción industrial (IPI)",
+  "n_obs": 132,
+  "sin_constante": true,
+  "omite_primer_mes": true,
+  "inicio": "2014-01-01",
+  "fin": "2024-12-01"
+ },
+ {
+  "n": 16,
+  "grupo": "C",
+  "archivo": "figura_A_16_diagnostico_arimax_economia_ipc.png",
+  "orden": [
+   1,
+   1,
+   0
+  ],
+  "pie": "Diagnóstico del ARIMAX(1,1,0) de la categoría economía con el IPC general",
+  "n_obs": 132,
+  "sin_constante": false,
+  "omite_primer_mes": true,
+  "inicio": "2014-01-01",
+  "fin": "2024-12-01"
+ },
+ {
+  "n": 17,
+  "grupo": "C",
+  "archivo": "figura_A_17_diagnostico_arimax_politica_icc.png",
+  "orden": [
+   0,
+   1,
+   0
+  ],
+  "pie": "Diagnóstico del ARIMAX(0,1,0) de la categoría política con el ICC",
+  "n_obs": 125,
+  "sin_constante": true,
+  "omite_primer_mes": true,
+  "inicio": "2014-01-01",
+  "fin": "2024-12-01"
+ },
+ {
+  "n": 18,
+  "grupo": "C",
+  "archivo": "figura_A_18_diagnostico_arimax_sociedad_icc.png",
+  "orden": [
+   0,
+   1,
+   0
+  ],
+  "pie": "Diagnóstico del ARIMAX(0,1,0) de la categoría sociedad con el ICC",
+  "n_obs": 125,
+  "sin_constante": true,
+  "omite_primer_mes": true,
+  "inicio": "2014-01-01",
+  "fin": "2024-12-01"
+ },
+ {
+  "n": 19,
+  "grupo": "C",
+  "archivo": "figura_A_19_diagnostico_arimax_deporte_ocio_cultura.png",
+  "orden": [
+   5,
+   1,
+   3
+  ],
+  "pie": "Diagnóstico del ARIMAX(5,1,3) de la categoría deporte con el IPC de ocio y cultura",
+  "n_obs": 132,
+  "sin_constante": true,
+  "omite_primer_mes": true,
+  "inicio": "2014-01-01",
+  "fin": "2024-12-01"
+ },
+ {
+  "n": 20,
+  "grupo": "C",
+  "archivo": "figura_A_20_diagnostico_arimax_cultura_ocio_cultura.png",
+  "orden": [
+   2,
+   1,
+   5
+  ],
+  "pie": "Diagnóstico del ARIMAX(2,1,5) de la categoría cultura con el IPC de ocio y cultura",
+  "n_obs": 132,
+  "sin_constante": true,
+  "omite_primer_mes": true,
+  "inicio": "2014-01-01",
+  "fin": "2024-12-01"
+ },
+ {
+  "n": 21,
+  "grupo": "C",
+  "archivo": "figura_A_21_diagnostico_arimax_medioambiente_vivienda.png",
+  "orden": [
+   0,
+   1,
+   0
+  ],
+  "pie": "Diagnóstico del ARIMAX(0,1,0) de la categoría medioambiente con el IPC de vivienda y suministros",
+  "n_obs": 132,
+  "sin_constante": true,
+  "omite_primer_mes": true,
+  "inicio": "2014-01-01",
+  "fin": "2024-12-01"
+ }
+]

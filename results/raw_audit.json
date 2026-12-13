@@ -1,0 +1,451 @@
+{
+ "csv_filas": 1092072,
+ "csv_id_unicos": 1092072,
+ "csv_id_consecutivos": true,
+ "excluidos": 43497,
+ "excluidos_bloques": {
+  "sociedad_2023": 12772,
+  "sociedad_2024": 30725
+ },
+ "tratada_filas": 1048575,
+ "tratada_ids_en_csv": 1048575,
+ "tratada_titulo_igual_csv": 1048336,
+ "tratada_id_max": 1048583,
+ "medio_sufijo_igual": 1042008,
+ "medio_con_sufijo": 1048575,
+ "pais_valores": {
+  "Otro país": 793872,
+  "España": 253886,
+  "#N/A": 817
+ },
+ "medios_con_mas_de_un_pais": 0,
+ "n_medios_total": 11329,
+ "n_medios_espana": 1436,
+ "top_espana": [
+  [
+   "EL PAÍS",
+   46267
+  ],
+  [
+   "El Mundo",
+   29973
+  ],
+  [
+   "Cadena SER",
+   13533
+  ],
+  [
+   "El Español",
+   11838
+  ],
+  [
+   "MARCA",
+   11339
+  ],
+  [
+   "Diario AS",
+   10442
+  ],
+  [
+   "LaSexta",
+   9513
+  ],
+  [
+   "RTVE.es",
+   9152
+  ],
+  [
+   "La Vanguardia",
+   5982
+  ],
+  [
+   "CNN en Español",
+   5704
+  ],
+  [
+   "El Nacional.cat",
+   5219
+  ],
+  [
+   "ABC",
+   4788
+  ],
+  [
+   "heraldo.es",
+   3992
+  ],
+  [
+   "elDiario.es",
+   3384
+  ],
+  [
+   "Antena 3",
+   2633
+  ],
+  [
+   "Libertad Digital",
+   2629
+  ],
+  [
+   "OkDiario",
+   2248
+  ],
+  [
+   "antena3.com",
+   2155
+  ],
+  [
+   "Maldita.es",
+   2008
+  ],
+  [
+   "VOX España",
+   1978
+  ],
+  [
+   "Mundo Deportivo",
+   1946
+  ],
+  [
+   "20Minutos",
+   1934
+  ],
+  [
+   "La Voz de Galicia",
+   1691
+  ],
+  [
+   "Telemadrid",
+   1426
+  ],
+  [
+   "Diario de Sevilla",
+   1301
+  ],
+  [
+   "Gobierno de Canarias",
+   1110
+  ],
+  [
+   "Independent en Español",
+   1086
+  ],
+  [
+   "Comunidad de Madrid |",
+   904
+  ],
+  [
+   "Leonoticias",
+   873
+  ],
+  [
+   "Vozpópuli",
+   827
+  ],
+  [
+   "Forbes España",
+   800
+  ],
+  [
+   "La Rioja",
+   752
+  ],
+  [
+   "Navarra.com",
+   737
+  ],
+  [
+   "FC Barcelona Noticias",
+   732
+  ],
+  [
+   "Global Voices en Español",
+   723
+  ],
+  [
+   "rtpa.es",
+   719
+  ],
+  [
+   "defensoria.gob.pe",
+   718
+  ],
+  [
+   "GaliciaPress",
+   707
+  ],
+  [
+   "El Digital de Albacete",
+   705
+  ],
+  [
+   "La Voz de Asturias",
+   699
+  ]
+ ],
+ "top_otro": [
+  [
+   "Infobae",
+   61508
+  ],
+  [
+   "BBC",
+   24039
+  ],
+  [
+   "El Confidencial",
+   11334
+  ],
+  [
+   "DW",
+   11272
+  ],
+  [
+   "France 24",
+   9972
+  ],
+  [
+   "TN",
+   9034
+  ],
+  [
+   "Cubadebate",
+   8820
+  ],
+  [
+   "El Sol de México",
+   7047
+  ],
+  [
+   "www.laprensa.hn",
+   6872
+  ],
+  [
+   "Crónica Global",
+   6327
+  ],
+  [
+   "El Comercio",
+   6089
+  ],
+  [
+   "Gob MX",
+   5528
+  ],
+  [
+   "El Economista",
+   5283
+  ],
+  [
+   "La Nación",
+   4922
+  ],
+  [
+   "El Correo",
+   4876
+  ],
+  [
+   "ElPlural.com",
+   4858
+  ],
+  [
+   "El Periódico",
+   4710
+  ],
+  [
+   "El Universo",
+   4678
+  ],
+  [
+   "Página | 12",
+   4316
+  ],
+  [
+   "Cinco Días",
+   4052
+  ],
+  [
+   "Los Angeles Times",
+   4042
+  ],
+  [
+   "CiberCuba",
+   4020
+  ],
+  [
+   "Chequeado",
+   3921
+  ],
+  [
+   "La Razón",
+   3892
+  ],
+  [
+   "Animal Politico",
+   3585
+  ],
+  [
+   "The New York Times",
+   3538
+  ],
+  [
+   "Perfil",
+   3445
+  ],
+  [
+   "La Tercera",
+   3317
+  ],
+  [
+   "Welcome to the United Nations",
+   3223
+  ],
+  [
+   "dw.com",
+   3033
+  ],
+  [
+   "Diario Público",
+   3019
+  ],
+  [
+   "La Izquierda Diario",
+   2839
+  ],
+  [
+   "El Mostrador",
+   2822
+  ],
+  [
+   "diario.elmundo.sv",
+   2746
+  ],
+  [
+   "La República",
+   2740
+  ],
+  [
+   "UN News",
+   2703
+  ],
+  [
+   "Onda Cero",
+   2692
+  ],
+  [
+   "Primicias",
+   2658
+  ],
+  [
+   "Europa Press",
+   2602
+  ],
+  [
+   "Diario Las Américas",
+   2566
+  ]
+ ],
+ "otro_pais_sospechosos": [],
+ "otro_pais_sospechosos_titulares": 0,
+ "espana_sospechosos": [
+  [
+   "CNN en Español",
+   5704
+  ],
+  [
+   "EL PAÍS Uruguay",
+   185
+  ],
+  [
+   "Defensoría del Pueblo de Colombia",
+   103
+  ],
+  [
+   "Motorpasión México",
+   42
+  ],
+  [
+   "Robb Report en Español",
+   4
+  ],
+  [
+   "salamancachile.cl",
+   2
+  ],
+  [
+   "Consulado de Colombia en Barcelona",
+   1
+  ],
+  [
+   "Santander México",
+   1
+  ]
+ ],
+ "espana_sospechosos_titulares": 6042,
+ "espana_filas": 253886,
+ "espana_duplicados": 0,
+ "espana_dedup": 253886,
+ "orig_filas": 253886,
+ "ids_iguales": true,
+ "ids_solo_reconstruido": 0,
+ "ids_solo_parquet": 0,
+ "titulo_igual": 253886,
+ "categoria_igual": 253886,
+ "medio_igual": 253886,
+ "comparados": 253886,
+ "dup_titulos_global_tratada": 0,
+ "medios_espacios_distintos": 1,
+ "perdidos_espana": 9206,
+ "perdidos_espana_2014_2024": 7960,
+ "perdidos_sin_pais": 666,
+ "perdidos_espana_2014_2024_dedup": 7960,
+ "orig_por_anio_pub": {
+  "1983": 1,
+  "1989": 1,
+  "1991": 1,
+  "1992": 1,
+  "1996": 1,
+  "1997": 1,
+  "1998": 1,
+  "1999": 2,
+  "2000": 3,
+  "2001": 2,
+  "2002": 1,
+  "2003": 4,
+  "2004": 3,
+  "2005": 3,
+  "2006": 5,
+  "2007": 4,
+  "2008": 12,
+  "2009": 19,
+  "2010": 26,
+  "2011": 72,
+  "2012": 157,
+  "2013": 274,
+  "2014": 5592,
+  "2015": 7837,
+  "2016": 12654,
+  "2017": 13917,
+  "2018": 18697,
+  "2019": 21786,
+  "2020": 23961,
+  "2021": 25513,
+  "2022": 27544,
+  "2023": 28507,
+  "2024": 39600,
+  "2025": 27684
+ },
+ "orig_en_periodo": 225608,
+ "orig_fuera": 28278,
+ "orig_fuera_2025": 27684,
+ "pub_filas": 225608,
+ "pub_ids_iguales": true,
+ "pub_anio_es_ano_publicacion": 225608,
+ "pub_mes_es_mes_publicacion": 225608,
+ "pub_anio_consulta_igual": 225608,
+ "pub_probs_dif_max": 0.0,
+ "pub_dominante_igual": 225608,
+ "pub_coincide_consulta_pct": 65.31592919656853,
+ "pub_coincide_consulta_2014": 35.30396702730551,
+ "pub_coincide_consulta_2024": 84.03241352229323
+}

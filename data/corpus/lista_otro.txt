@@ -1,0 +1,1038 @@
+0	Infobae	61508
+1	BBC	24039
+2	El Confidencial	11334
+3	DW	11272
+4	France 24	9972
+5	TN	9034
+6	Cubadebate	8820
+7	El Sol de México	7047
+8	www.laprensa.hn	6872
+9	Crónica Global	6327
+10	El Comercio	6089
+11	Gob MX	5528
+12	El Economista	5283
+13	La Nación	4922
+14	El Correo	4876
+15	ElPlural.com	4858
+16	El Periódico	4710
+17	El Universo	4678
+18	Página | 12	4316
+19	Cinco Días	4052
+20	Los Angeles Times	4042
+21	CiberCuba	4020
+22	Chequeado	3921
+23	La Razón	3892
+24	Animal Politico	3585
+25	The New York Times	3538
+26	Perfil	3445
+27	La Tercera	3317
+28	Welcome to the United Nations	3223
+29	dw.com	3033
+30	Diario Público	3019
+31	La Izquierda Diario	2839
+32	El Mostrador	2822
+33	diario.elmundo.sv	2746
+34	La República	2740
+35	UN News	2703
+36	Onda Cero	2692
+37	Primicias	2658
+38	Europa Press	2602
+39	Diario Las Américas	2566
+40	Expansión	2495
+41	TyC Sports	2482
+42	Telemetro	2413
+43	El Cronista	2354
+44	El Diario Vasco	2348
+45	La Moncloa	2300
+46	Granma	2264
+47	La Gaceta	2242
+48	Voz de América	2239
+49	Newtral	2193
+50	ELTIEMPO.COM	2155
+51	Unicef	2124
+52	Las Provincias	2077
+53	UEFA.com	2077
+54	El Financiero	2076
+55	debate.com.mx	2041
+56	Semana.com	1985
+57	La Jornada	1965
+58	Ambito	1962
+59	Milenio	1930
+60	Futbolred	1928
+61	Univision	1884
+62	MinutoUno	1871
+63	La República EC	1870
+64	Metrópoli Abierta	1862
+65	The Objective	1854
+66	La Prensa Gráfica	1789
+67	El Comercio Perú	1757
+68	Xataka	1753
+69	Ideal	1739
+70	Agencia de noticias	1737
+71	El HuffPost	1726
+72	El 19 Digital	1719
+73	Clarin.com	1702
+74	expansion.mx	1668
+75	Pan American Health Organization (PAHO)	1668
+76	Amnesty International	1664
+77	Argentina.gob.ar	1657
+78	El Independiente	1654
+79	El Informador	1588
+80	El Debate	1582
+81	El Universal	1542
+82	nacion.com	1478
+83	Efecto Cocuyo	1434
+84	Idealista	1428
+85	LaRepublica.co	1397
+86	Prensa Libre	1394
+87	El Salto	1384
+88	El Destape	1372
+89	El Nuevo Herald	1364
+90	Anadolu Ajansı	1340
+91	El Norte de Castilla	1319
+92	Caracol Radio	1302
+93	Music Mundial	1300
+94	El Observador	1280
+95	La tinta	1268
+96	extra.ec	1261
+97	ElDoce.tv	1258
+98	BioBioChile	1256
+99	World Health Organization (WHO)	1256
+100	Cooperativa.cl	1244
+101	HOLA	1240
+102	N+	1222
+103	lamarea.com	1212
+104	AFP Factual	1205
+105	Tribuna.com	1197
+106	Diario Río Negro	1196
+107	Expansión Política	1193
+108	Yahoo	1189
+109	subrayado.com.uy	1175
+110	El Heraldo de México	1161
+111	bloomberglinea.com	1155
+112	BBVA	1144
+113	En Segundos Panama	1143
+114	Teletrece	1141
+115	Diario Primicia	1136
+116	La FM	1135
+117	Telemundo	1131
+118	elsalvador.com	1121
+119	RFI	1104
+120	Ministerio de Salud Pública de Tucumán	1100
+121	Vanitatis	1097
+122	SciELO México	1096
+123	Diario Sur	1093
+124	C5N	1090
+125	RÉCORD	1090
+126	LaPrensa.hn	1089
+127	El Colombiano	1075
+128	RPCTV	1069
+129	EMV	1062
+130	La Voz del Interior	1055
+131	ElDesmarque	1045
+132	ColombiaCheck	1042
+133	senado.gob	1030
+134	Nueva Sociedad	1024
+135	ABC Color	1018
+136	Montevideo Portal	1016
+137	Hoy	1013
+138	Forbes México	999
+139	infoLibre	997
+140	El Popular	994
+141	al día | argentina	994
+142	MARCA Usa	977
+143	Radio Universidad de Chile	973
+144	El Impulso	958
+145	The Clinic	946
+146	LP | Pasión por el Derecho	943
+147	RPP	939
+148	Claro Sports	939
+149	Ciudad Magazine	924
+150	Ecuavisa	910
+151	moncloa.com	906
+152	DSports	904
+153	dsports	892
+154	www.noroeste.com.mx	881
+155	Euronews.com	876
+156	expreso.ec	869
+157	sipse.com	865
+158	Soy502	856
+159	El Estímulo	856
+160	Martí Noticias	852
+161	ElHeraldo.hn	848
+162	Criterio.hn	840
+163	Diario Sanitario	839
+164	Aristegui Noticias	836
+165	Radio Nacional de Colombia	835
+166	Olé	835
+167	Filo News	832
+168	Agencia de Noticias Fides	826
+169	El Nuevo Diario (República Dominicana)	825
+170	Economía Digital	822
+171	LOS40	814
+172	Al Calor Político	814
+173	Vatican News	809
+174	Noticiastrabajo	804
+175	La Silla Rota	802
+176	Bolavip	798
+177	TV Azteca	797
+178	KoSSev	787
+179	Publimetro	782
+180	ladiaria.com.uy	773
+181	Elgrafico.com.ar	761
+182	LM Neuquén	758
+183	Big Bang! News	753
+184	SWI swissinfo.ch	753
+185	Quién	751
+186	América TV	738
+187	65 y más	738
+188	Radio Intereconomía	737
+189	Lmneuquen.com	736
+190	La Hora	734
+191	Human Rights Watch	725
+192	Universidad Veracruzana	722
+193	MDZ Online	721
+194	Demócrata	720
+195	Bolivia Verifica	718
+196	Opinión Bolivia	716
+197	Tiempo.com	706
+198	Proceso	704
+199	Aire de Santa Fe	703
+200	El Plural	703
+201	ORAIN	696
+202	El Diario Montañés	695
+203	Notimérica	693
+204	CR Hoy	690
+205	Gaceta Médica	686
+206	CIPER Chile	683
+207	Hobby Consolas	676
+208	Diario La Página	673
+209	Mongabay	672
+210	vssports.com.py	671
+211	Vistazo	666
+212	Cuatro	665
+213	IndustriALL	659
+214	Vía País	653
+215	Reforma	647
+216	ESPN Deportes	643
+217	El Economista: Últimas noticias económicas y financieras	639
+218	La Voz del Sur	638
+219	rdn.com.py	636
+220	Excélsior	631
+221	Inicio	629
+222	DIEZ.HN	628
+223	Soy Fútbol	627
+224	Confidencial Nicaragua	624
+225	Las2orillas	621
+226	El Búho.pe	619
+227	Diario Libre	618
+228	El Viejo Topo	611
+229	Congreso	609
+230	Escambray	607
+231	SinEmbargo	606
+232	Radio Fórmula	605
+233	Chilango	595
+234	Mexicanos Contra la Corrupción y la Impunidad	593
+235	CIDOB	592
+236	Semanario Universidad	590
+237	ReliefWeb	590
+238	La Mancha	588
+239	La Nueva Radio YA	584
+240	La Verdad	584
+241	Hoy Digital	578
+242	Goal.com	578
+243	Espinof	575
+244	El Litoral	568
+245	Diari ARA	567
+246	AS México	567
+247	Reporte Indigo	562
+248	Ministerio de Sanidad	556
+249	FormulaTV	551
+250	Artículo 66	550
+251	teleSUR	548
+252	Bolsamania	546
+253	ultimahora.com	544
+254	0221	542
+255	Agencia Presentes	539
+256	a24.com	535
+257	Letra P	534
+258	Confilegal	534
+259	UDG TV	530
+260	EJU.TV	526
+261	gk.city	526
+262	World Socialist Web Site	526
+263	La Cuarta	525
+264	Chiapasparalelo	524
+265	Telediario México	523
+266	Education International	523
+267	Estrategias de Inversión	521
+268	AraInfo	520
+269	cimacnoticias.com.mx	520
+270	Canal Sur	517
+271	Bogota.gov.co	517
+272	Analitica.com	516
+273	Confidencial Digital	510
+274	Razón Pública	509
+275	climatica.coop	508
+276	LaIzquierdaDiario.cl	506
+277	14yMedio	499
+278	El Derecho	499
+279	larepublica.net	497
+280	El Peruano	496
+281	Diariofarma	496
+282	AS Colombia	495
+283	efeminista	495
+284	Gobierno del Estado de Chihuahua	491
+285	Senado de Colombia	490
+286	Olympics.com	487
+287	UnoTV	484
+288	CONtexto Ganadero	484
+289	90min.com	484
+290	Pontificia Universidad Católica de Chile	483
+291	Telva	482
+292	laizquierdadiario.mx	481
+293	eCartelera	480
+294	Ojo Público	477
+295	0223.com.ar	476
+296	El Espectador	476
+297	Ministerio Público de Honduras	475
+298	La Teja	471
+299	EL CEO	468
+300	capital21.cdmx.gob.mx	465
+301	El Cierre Digital	464
+302	Nexofin	462
+303	PressDigital	461
+304	Diario de Avisos	460
+305	Eurosport	460
+306	CuídatePlus	459
+307	Consumidores en Acción	457
+308	gba.gob.ar	457
+309	Enlace Judío	456
+310	lajornadanet.com	455
+311	La Silla Vacía	454
+312	El Norte	453
+313	MILENIO	450
+314	Radio Mitre	447
+315	Radio Dos Corrientes	446
+316	Banco Mundial	446
+317	Desinformémonos	441
+318	Microjuris al Día	441
+319	Pie de Página	440
+320	Mujerhoy	438
+321	Diario La Hora	438
+322	Ministerio de Salud y Protección Social	438
+323	Nuevatribuna	437
+324	Tomatazos	436
+325	El Gráfico	433
+326	Nómada.gt	430
+327	El diario de los lectores influyentes	429
+328	Red+ Noticias	427
+329	Artículo 14	425
+330	International Monetary Fund (IMF)	425
+331	ANF Agencia de Noticias Fides Bolivia	424
+332	Proceso Digital	423
+333	ELHERALDO.CO	422
+334	Urgente24	416
+335	Agenzia Fides	416
+336	La Galerna	415
+337	consulta.com	414
+338	W Radio	412
+339	Diario Red	412
+340	Depor	410
+341	researchgate.net	406
+342	Aporrea	405
+343	Universidad de Chile	405
+344	SensaCine	404
+345	Democracy Now!	404
+346	sdpnoticias	403
+347	eAcnur	402
+348	La Política Online	401
+349	EDATV News	401
+350	VAVEL.com	401
+351	Ultima Hora	400
+352	Noticias para Municipios	400
+353	Salud con lupa	398
+354	The Conversation	393
+355	UN Women	392
+356	PanAm Post	391
+357	Qué digital	390
+358	Sin Permiso	388
+359	Diario Concepción	386
+360	ADN 40	385
+361	Radio Corporacion	385
+362	EFEverde	385
+363	Senado República de Chile	385
+364	CELAG	383
+365	elpais.com.co	382
+366	LNE	378
+367	Periódico La Patria	378
+368	ANRed	377
+369	América Latina en movimiento	376
+370	Infosalus	376
+371	Prensa Latina	374
+372	Ministerio de Salud y Deportes	369
+373	www.gob.cl	368
+374	La 100	367
+375	Congreso de la República de Guatemala	367
+376	Canal 13	364
+377	Amyts	364
+378	UNICEF	363
+379	HCH.TV	360
+380	CADTM	359
+381	INFORMACION	358
+382	Elonce.com	357
+383	Colegio de Profesores	357
+384	elcaribe.com.do	356
+385	Deia	355
+386	La Provincia	354
+387	Infocielo	352
+388	idehpucp	352
+389	sportingnews.com	348
+390	Cazadores de Fake News	347
+391	diariocritico.com	347
+392	Crónica Vasca	347
+393	Plumas Atómicas	346
+394	Mi Diario	346
+395	IUSPORT	346
+396	Economist & Jurist	345
+397	Correo del Sur	345
+398	Interferencia |	341
+399	Meteored	340
+400	IMCO	340
+401	Comité Asesor de Vacunas de la AEP	338
+402	Acceso a la Justicia │	337
+403	COPE	336
+404	El Periódico Mediterráneo	336
+405	RegeneraciónMX	335
+406	Por Esto!	335
+407	UNAM Global	334
+408	Sitio Andino	334
+409	ONG Manos Unidas	333
+410	El Sur Acapulco suracapulco I Noticias Acapulco Guerrero	332
+411	unesco.org	330
+412	Cotejo.info	329
+413	DIARIO DE CUBA	329
+414	El Foro Económico Mundial	328
+415	Quito Informa	328
+416	CaixaBank Research	328
+417	Crónica	326
+418	Colombia.com	324
+419	Pulso Diario San Luis	322
+420	Crónica Uno	322
+421	eleconomista.net	320
+422	BBVA Research	319
+423	Emisoras Unidas	317
+424	Movimiento Ciudadano	317
+425	Nexos	317
+426	Reason Why	315
+427	Ethic	315
+428	iProfesional	315
+429	tec.ac.cr	315
+430	OnCubaNews	314
+431	Medscape	314
+432	TUDN	312
+433	el boletin	311
+434	mendoza.gov.ar	310
+435	ACI Prensa	309
+436	Red Uno	309
+437	Vida Nueva	308
+438	Alba Ciudad 96.3 FM	307
+439	Periodista Digital	305
+440	NueveCuatroUno	305
+441	Contracorriente Honduras	305
+442	ADN Radio	303
+443	Buenos Aires Ciudad	302
+444	Enrique Dans	301
+445	La Pampa Noticias	300
+446	laopinion.com	299
+447	Política Exterior	298
+448	Hispanidad	297
+449	The Washington Post	297
+450	www.gub.uy	295
+451	Peru.com	293
+452	elciudadano.com	291
+453	dgcs.unam.mx	291
+454	El Día	291
+455	Semanario ZETA	290
+456	人民网	288
+457	Blog de datos e incidencia política de REDIM	287
+458	ACNUR	287
+459	Afición Central	286
+460	cdmx.gob	285
+461	openDemocracy	284
+462	Trome.com	283
+463	socialgeek.co	283
+464	Salta	283
+465	Bernabéu Digital	282
+466	BCN	281
+467	Magisnet	281
+468	EL MONTONERO	280
+469	El Tiempo	279
+470	Unocero	277
+471	Fotogramas	276
+472	ohchr	276
+473	Diario de Yucatán	275
+474	Los Andes	274
+475	ExpokNews	274
+476	www.revistaeyn.com	274
+477	naiz:	274
+478	Redacción Médica	274
+479	365Scores	274
+480	Statista	273
+481	El Siglo de Durango	273
+482	Universidad de Costa Rica	273
+483	Le Grand Continent	271
+484	Diario Co Latino	271
+485	Revista Merca2.0	270
+486	Periódico AM	270
+487	Modaes	269
+488	El Diario Venezuela	268
+489	La Capital	267
+490	Página 7	267
+491	flooxernow.com	267
+492	Infocampo	266
+493	El Televisero	265
+494	UDEP	265
+495	verificado.com.mx	264
+496	Tiempo Argentino	264
+497	ULL	263
+498	Mediotiempo	262
+499	TVPerú	262
+500	En Cancha	261
+501	Dallas News	258
+502	Periodismo ULL	258
+503	Rebelión	257
+504	Radio Televisión Canaria	257
+505	Convoca	256
+506	Ministerio de Educación de Bolivia	255
+507	Lecturas	254
+508	rockandpop.cl	252
+509	IMSS	252
+510	ESdiario	251
+511	Diario1	250
+512	Telefónica	250
+513	Real Instituto Elcano	249
+514	Atlántico Hoy	249
+515	ESPN México	249
+516	Periódico Invasor	248
+517	cosecharoja.org	247
+518	Canal26	246
+519	Sopitas.com	246
+520	Juventud Rebelde	246
+521	Delfino.cr	245
+522	SPORT	245
+523	Zona Docs	244
+524	EFE Salud	244
+525	Irekia	244
+526	IPS Agencia de Noticias	243
+527	La Crónica de Hoy	242
+528	NTN24	242
+529	El Triangle	241
+530	Acento	241
+531	AS Chile	241
+532	Diario liberal e independiente	239
+533	El Faro de Ceuta	239
+534	Telefe Noticias	238
+535	Xataka México	237
+536	Revista Noticias	236
+537	ELLE México	236
+538	La Mente es Maravillosa	235
+539	www.ecotvpanama.com	235
+540	Movimiento de Integración y Liberación Homosexual (Movilh)	234
+541	tuexperto.com	233
+542	Telenoche	233
+543	Jot Down Cultural Magazine	230
+544	Nación Rex	230
+545	Consumidor Global	230
+546	gob.pe	229
+547	Uruguay	228
+548	Periódico Cubano	228
+549	Semanario Brecha	228
+550	greenpeace.org	227
+551	pan.senado.gob.mx	227
+552	Legal Today	226
+553	fiscalia.gob.sv	226
+554	cronica.com.py	223
+555	Hipertextual	220
+556	Tiempo de San Juan	219
+557	Pulzo	219
+558	Dircomfidencial	219
+559	eltrecetv	219
+560	Quadratín México	219
+561	La Verdad Juárez	219
+562	gub.uy	219
+563	CSS Noticias	219
+564	soychile.cl	218
+565	Perú 21	218
+566	Forbes Argentina	218
+567	Plataforma del Estado Peruano	218
+568	EcoAvant.com	217
+569	Diez Minutos	216
+570	KienyKe	216
+571	argentina.indymedia.org	215
+572	Educación Futura	214
+573	Wayka.pe	214
+574	Ministerio de Salud Publica y Bienestar Social	213
+575	TU NOTA	212
+576	Preferente.com	212
+577	Prensa Obrera	212
+578	SI SAN JUAN	212
+579	Gestión	211
+580	Gobierno del Estado de Oaxaca	211
+581	Ministerio de Salud Pública	211
+582	Revista Jara y Sedal	210
+583	nationalgeographicla.com	210
+584	FC Bayern	210
+585	Reuters	209
+586	FC Bayern Munich	209
+587	Ensegundos.do	208
+588	La Voz Digital	208
+589	Homosensual	208
+590	relevo.com	208
+591	El Siglo de Torreón	207
+592	Diario Hoy En la noticia	207
+593	QueVer	206
+594	Nortes	206
+595	El Patagónico	205
+596	DAZN	205
+597	Periódico Notus	204
+598	Tercera Información	204
+599	Diario Constitucional	204
+600	LatAm Journalism Review	204
+601	Revista Pharma Market	204
+602	W Radio México	203
+603	Instituto Peruano de Economía	203
+604	Funds Society	203
+605	elTOQUE	202
+606	tribuna.com.mx	202
+607	adn 40	202
+608	Radio ABC Stereo	202
+609	VerdadAbierta.com	200
+610	Diario de Jerez	200
+611	Periodismo sin censura	199
+612	PressReader	198
+613	Forbes Centroamérica	197
+614	Meganoticias	197
+615	Diario Digital Nuestro País	197
+616	La Joven Cuba	196
+617	Tecnológico de Monterrey	196
+618	integracionsocial.gov.co	196
+619	la marina plaza	195
+620	banco	195
+621	Finanzas.com	195
+622	news.un.org	195
+623	El Dínamo	194
+624	Diario Época Corrientes	194
+625	Atalayar	194
+626	Banca y Negocios	194
+627	Tiempo La Noticia Digital	193
+628	El Potosí	193
+629	El Periódico de la Energía	192
+630	El Bierzo Digital	191
+631	Alba Ciudad	190
+632	show.news	189
+633	UNAIDS	189
+634	elfinancierocr.com	189
+635	Periódico elDinero	189
+636	La Voz del Tajo	189
+637	Somos Pacientes	188
+638	Al Bat	188
+639	Contralínea	188
+640	La Capital de Mar del Plata	187
+641	Cadena 100	187
+642	Sinc	187
+643	RedGol	187
+644	Sports Illustrated	187
+645	Agencia Peruana de Noticias | ANDINA	186
+646	Trendencias	186
+647	El Telégrafo	186
+648	aldescubierto.org	185
+649	Arena Pública	185
+650	Urgentebo	185
+651	Izquierda Web	185
+652	Noticias de Loja – Ecuador	185
+653	Mesa Redonda de la Televisión Cubana	184
+654	TV Pública	184
+655	Congreso del Estado de Sinaloa	184
+656	Eluniversal.com.co	183
+657	Guatemala.com	183
+658	Ministerio de Educación Pública	183
+659	Agenda Pública	182
+660	VientoSur	182
+661	El Orden Mundial	182
+662	Ahora El Pueblo	182
+663	Europa Sur	182
+664	beIN SPORTS	181
+665	World Bank Blogs	181
+666	El Faro | El primer périodico digital latinoamericano	180
+667	Guatevision	180
+668	Máspormás	180
+669	quepasamedia.com	180
+670	elmercurio.com.ec	180
+671	Civio	180
+672	La Prensa Panamá	179
+673	Folha de S.Paulo	179
+674	FM Mundo	179
+675	Chócale	179
+676	Dóriga Digital	178
+677	El Pitazo	178
+678	EuropaFM	178
+679	EITB	178
+680	Ministerio Público de Panamá	178
+681	Computer Hoy	177
+682	Telemundo New York	177
+683	América TeVé	177
+684	Plaza Pública	177
+685	El Diario NY	176
+686	Letras Libres	176
+687	MSN	176
+688	nippon.com	176
+689	ESPN Argentina	175
+690	El Observador CR	175
+691	Sir Chandler	175
+692	El Mercantil	175
+693	Boletines Dependencias	175
+694	Radio Pauta 100.5	174
+695	Curadas.com	174
+696	todojujuy.com	173
+697	FRS Food Retail & Service	173
+698	Agencia Paco Urondo	173
+699	El Nuevo Día	172
+700	gasteiz.org	172
+701	ladobe.com.mx	171
+702	Canal Tenis	170
+703	Público	170
+704	Primera Hora	169
+705	Universidad Pablo de Olavide	169
+706	fastcheck.cl	168
+707	MUNDIARIO	168
+708	Exitoina	167
+709	Z Digital	167
+710	elucabista.com	167
+711	VICE	166
+712	Chic Magazine	166
+713	Teletica	166
+714	versus.com.py	166
+715	SoyMotor.com	166
+716	Gobierno de Santa Fe	166
+717	Guioteca	165
+718	Panamá América	165
+719	Gobernación de Cundinamarca	165
+720	ADSLZone	164
+721	Reportar Sin Miedo	164
+722	Conversacion sobre Historia	164
+723	La Demajagua	163
+724	24horas	163
+725	360 Radio	163
+726	Valle de Elda	163
+727	Izquierda Revolucionaria	163
+728	El Nacional	162
+729	seunonoticias.mx	161
+730	Actualidad Ambiental	161
+731	Tribuna	161
+732	Ministerio de Salud Pública | Misiones	161
+733	Chilevisión	160
+734	Cubainformación	159
+735	Finect	159
+736	AARP	159
+737	Colombia Informa	159
+738	Iberdrola	159
+739	Indeksonline.	158
+740	AmericaMalls & Retail	158
+741	cuernavaca.gob.mx	158
+742	Repsol	158
+743	EL ASOMBRARIO & Co.	157
+744	i	157
+745	United Nations Sustainable Development Group	157
+746	Médicos Sin Fronteras	157
+747	Diario Cambio	156
+748	Contando Estrelas	156
+749	Erbol |	156
+750	cdn.com.do	155
+751	Sabes.cl	155
+752	Diario de Ibiza	155
+753	Diario El Día de La Plata	154
+754	Forbes Colombia	154
+755	La Tribuna de Ciudad Real	154
+756	Xataka Móvil	153
+757	vader.news	153
+758	Chicago Tribune	153
+759	Unidiversidad	153
+760	Bekia	152
+761	PuroMarketing	152
+762	Energías Renovables, el periodismo de las energías limpias.	152
+763	Medicina y Salud Pública	152
+764	En Orsai	151
+765	Revista COSAS Perú	151
+766	Quinto Poder	151
+767	FactCheck.org	151
+768	Naciones Unidas en México	151
+769	Euronews	151
+770	MuyComputer	150
+771	Factchequeado.com	150
+772	meer.com	150
+773	Pikara Magazine	150
+774	mineduc.cl	150
+775	laverdadnoticias.com	149
+776	El Líbero	149
+777	Concacaf	149
+778	gpfans.com	149
+779	latercera.com	149
+780	Publimetro México	148
+781	Aceprensa	148
+782	foxsports.com.mx	148
+783	Luz Noticias	147
+784	Tiempo Sur	147
+785	Bolivia.com	147
+786	Universidad Austral de Chile	147
+787	PR Noticias	146
+788	Noticias Caracol	146
+789	Sindicato USO	146
+790	ATP Tour	146
+791	Unión de trabajadores de la educación	146
+792	El Tribuno	145
+793	Cruz Roja	145
+794	www.diariopopular.com.ar	144
+795	La Izquierda Diario Venezuela	144
+796	RTVC Noticias	144
+797	Esquire	143
+798	onic.org.co	143
+799	No es cine todo lo que reluce	142
+800	Comercio y Justicia	142
+801	Grupo La Provincia	142
+802	latribuna.cl	142
+803	Time Out Worldwide	142
+804	Eje21	141
+805	REALPOLITIK	141
+806	Defensa Central	141
+807	Cultura Inquieta	140
+808	PROVEA	140
+809	Dialoguemos	140
+810	Scielo.cl	140
+811	losreplicantes.com	139
+812	El Imparcial	139
+813	Diario de México	139
+814	municipiochihuahua.gob.mx	139
+815	Gobierno del Estado de Tamaulipas	139
+816	La Opinión Austral	138
+817	La Via Campesina	138
+818	ExtraConfidencial	137
+819	Telehit	137
+820	Telemundo Puerto Rico	137
+821	Yahoo Finanzas	137
+822	newsweek.com.ar	137
+823	Universidad de Valparaíso	137
+824	Infoveritas	136
+825	Trabajadores	136
+826	Quadratín Michoacán	136
+827	cdmx.gob.mx	136
+828	Vandal	135
+829	Agencia de Noticias San Luis	135
+830	ContraRéplica	135
+831	Spanish Revolution	135
+832	Interempresas.net	135
+833	iSanidad	135
+834	Comisión Económica para América Latina y el Caribe	134
+835	Areajugones	134
+836	El Correo Gallego	134
+837	El Diario de la Educación	134
+838	Alerta Tolima	134
+839	Universidad Autónoma del Estado de Hidalgo	134
+840	Ministerio de Inclusión Económica y Social	134
+841	Unidad de Investigaciones Periodísticas UNAM	133
+842	quepasa.com.ve	133
+843	republica.com	133
+844	Gaceta UNAM	133
+845	Prensa Comunitaria	133
+846	ATB Digital	133
+847	La Mega	132
+848	Coches.com	132
+849	Futbol Sapiens	132
+850	codigof.mx	132
+851	El Món	132
+852	Somos Jujuy	132
+853	Diario Norte	132
+854	Facua	132
+855	Animal's Health	132
+856	Polemón	131
+857	revistagente.com	131
+858	Central Electoral INE	131
+859	Puente Libre	131
+860	Televisión Universidad de Concepción	131
+861	Divergentes	131
+862	Médicos Sin Fronteras Argentina	131
+863	Estadio Deportes	130
+864	El Generacional	130
+865	El Intransigente	130
+866	Cadena 3 Argentina	130
+867	Poder Judicial	130
+868	Universidad de Guadalajara	130
+869	Diario Digital de la UJA	130
+870	La Nueva Provincia	129
+871	El Bocón	129
+872	Transparencia Venezuela	129
+873	KCH FM	129
+874	Cultura y Ocio	128
+875	Ante	128
+876	La Jornada Maya	128
+877	La Web de la Salud	128
+878	EFEAgro	128
+879	Info Viajera	128
+880	Cadena Dial	127
+881	Alerta Chiapas	127
+882	Agência Brasil	127
+883	970 Universal	127
+884	La Región	127
+885	Cultura Geek	126
+886	Marketing Registrado	126
+887	El Mañana de Reynosa	126
+888	Futbolete	126
+889	Equipos y Talento	126
+890	El Cohete a la Luna	125
+891	Tarreo	125
+892	Servimedia	125
+893	heraldodeportes.com.mx	124
+894	LOS40 México	124
+895	El Blog Salmón	124
+896	The Haitian Times	123
+897	Noticias	123
+898	RCR Peru	123
+899	Meteored.mx	123
+900	Contexto Tucumán	122
+901	RC Noticias	122
+902	explora.cl	122
+903	laprensa.hn	122
+904	Canada	122
+905	cencos22oaxaca.org	122
+906	vanguardia.com.mx	121
+907	La Estrella de Panamá	121
+908	Revista Haz	121
+909	Portal Tabasco	121
+910	Revista Seguridad Social	121
+911	iAgua	120
+912	ELLE	120
+913	Escudo Digital	120
+914	cccb.org	120
+915	TierraGamer	120
+916	GQ México y Latinoamérica	120
+917	Observatorio de Bioética, UCV	120
+918	UDD	120
+919	EFESalud	120
+920	Noticias Jurídicas	120
+921	gualeguaychu.gov.ar	120
+922	Radio Carolina	119
+923	lifeandstyle.expansion.mx	119
+924	Noticias de América Latina y el Caribe	119
+925	La Paseata	119
+926	United Nations Development Programme	119
+927	Capgròs	118
+928	CIEP – Centro de Investigación Económica y Presupuestaria	118
+929	La Soga | Revista Cultural	117
+930	Genbeta	117
+931	Noticias Bancarias	117
+932	Sociedad de Comercio Exterior del Perú	117
+933	Changoonga.com	116
+934	Convoca.pe	116
+935	procuraduria.gov.co	116
+936	www.ocu.org	116
+937	American Red Cross	116
+938	Cambio16	115
+939	InfoVaticana	115
+940	RFEF	115
+941	Listín Diario	115
+942	Superdeporte	115
+943	Cosmopolitan	114
+944	SensaCine.com.mx	114
+945	Código Nuevo	114
+946	Pilar a Diario	114
+947	Shangay	114
+948	Canal 1	114
+949	Noticias UNSAM	114
+950	Mundo Obrero	113
+951	Diario digital Nueva Tribuna	113
+952	Alto Nivel	113
+953	Radio Gráfica	113
+954	Agencia Guatemalteca de Noticias	113
+955	La Cerca	113
+956	www.diariodelpuerto.com	113
+957	OCHA	113
+958	MisionesOnline	112
+959	Sol Play 91.5	112
+960	Revista Factum	111
+961	Ministerio de Educación Nacional	111
+962	Visión 360	111
+963	Gobierno del Estado de Guerrero	111
+964	Lawyerpress NEWS	110
+965	La Razón de México	110
+966	Periódico Central	110
+967	Agencia Ocote	110
+968	InfoRegión	110
+969	Tennis World ES	110
+970	Diario del Yaqui	109
+971	El Siglo Panamá	109
+972	Hola News	109
+973	www.metrolibre.com	109
+974	El Litoral | Novedades de Corrientes	109
+975	Gobernación del Huila	109
+976	Dónde Ir	108
+977	es.blastingnews.com	108
+978	Teledoce.com	108
+979	Ámbito Jurídico	108
+980	SNTE	108
+981	Congreso de Jalisco	108
+982	El Grupo Informático	107
+983	Cultura Colectiva	107
+984	Centro CEPA	107
+985	Mia FM	107
+986	2.com	107
+987	Periódico Correo	107
+988	Noticieros GREM	107
+989	Deloitte	107
+990	Tropicana Colombia	106
+991	Noticaribe	106
+992	Dejusticia	106
+993	Plan V	105
+994	Ciencia UNAM	105
+995	Fundación Gabo	105
+996	Metro Ecuador	105
+997	Blu Radio	105
+998	UOC	105
+999	espaciopublico.ong	104
+1000	lahora.cl	104
+1001	Poblanerias.com	104
+1002	MiMorelia.com	104
+1003	Afroféminas	104
+1004	Quadratin Jalisco	104
+1005	BNamericas	104
+1006	Gasteiz Hoy	103
+1007	El Tipógrafo	103
+1008	Crónica del Quindio	103
+1009	Ópera Actual	103
+1010	Rebelion	103
+1011	UN World Food Programme	103
+1012	LaRed21	102
+1013	Panorama Audiovisual	102
+1014	WIRED	102
+1015	AUGC	102
+1016	United Nations Office on Drugs and Crime	102
+1017	Revista Espejo	102
+1018	igssgt.org	102
+1019	candelaestereo.com	101
+1020	Cuba Si	101
+1021	El Libre	101
+1022	The Medizine	101
+1023	El Grito del Sur	101
+1024	Opinion Caribe	101
+1025	La Mar de Onuba	101
+1026	D10	101
+1027	Oddschecker	101
+1028	OpenEdition Journals	100
+1029	IMER Noticias	100
+1030	Rosario3	100
+1031	Bankinter	100
+1032	La Mancha Media	100
+1033	Secretaría de Cultura de la Ciudad de México	100
+1034	consultorsalud	100
+1035	Congreso del Estado de Chihuahua	100
+1036	Portafolio	100
+1037	Presidencia de la República Dominicana	100

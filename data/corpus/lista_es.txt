@@ -1,0 +1,256 @@
+0	EL PAÍS	46267
+1	El Mundo	29973
+2	Cadena SER	13533
+3	El Español	11838
+4	MARCA	11339
+5	Diario AS	10442
+6	LaSexta	9513
+7	RTVE.es	9152
+8	La Vanguardia	5982
+9	CNN en Español	5704
+10	El Nacional.cat	5219
+11	ABC	4788
+12	heraldo.es	3992
+13	elDiario.es	3384
+14	Antena 3	2633
+15	Libertad Digital	2629
+16	OkDiario	2248
+17	antena3.com	2155
+18	Maldita.es	2008
+19	VOX España	1978
+20	Mundo Deportivo	1946
+21	20Minutos	1934
+22	La Voz de Galicia	1691
+23	Telemadrid	1426
+24	Diario de Sevilla	1301
+25	Gobierno de Canarias	1110
+26	Independent en Español	1086
+27	Comunidad de Madrid |	904
+28	Leonoticias	873
+29	Vozpópuli	827
+30	Forbes España	800
+31	La Rioja	752
+32	Navarra.com	737
+33	FC Barcelona Noticias	732
+34	Global Voices en Español	723
+35	rtpa.es	719
+36	defensoria.gob.pe	718
+37	GaliciaPress	707
+38	El Digital de Albacete	705
+39	La Voz de Asturias	699
+40	gaceta.es	624
+41	Canarias7	592
+42	Business Insider España	590
+43	Noticias de Nicaragua y el mundo	578
+44	Junta de Andalucía	558
+45	Izquierda diario.es	554
+46	El Independiente de Granada	547
+47	Faro de Vigo	541
+48	Noticias de Navarra	527
+49	Ayuntamiento de Madrid	481
+50	Granada Hoy	475
+51	SciELO España	472
+52	Diario HOY – En Paraguay y el Mundo	450
+53	H. Congreso de Nuevo León	445
+54	Amnistía Internacional España	442
+55	Página oficial del Atlético de Madrid	442
+56	santander.com	435
+57	fcbarcelona.cat	431
+58	eldiario.com	426
+59	Madridiario	424
+60	Canal Extremadura	424
+61	Telecinco	415
+62	Runrun.es	407
+63	CapitalMadrid	404
+64	Partido Socialista Obrero Español | PSOE	394
+65	BURGOSconecta	380
+66	dolcacatalunya.com	377
+67	El Periódico de Aragón	374
+68	La Opinión de Murcia	372
+69	Diario de Mallorca	371
+70	Diario de Navarra	367
+71	El Correo de Andalucía	361
+72	Vanguardia	358
+73	La Gaceta de Salamanca	353
+74	MiCiudadReal.es	340
+75	Valencia Plaza	336
+76	unican.es	331
+77	Ctxt.es	330
+78	navarra.es	312
+79	elconfidencial.com	307
+80	Xinhua Español	300
+81	Diario de Almería	293
+82	orain.eus	292
+83	funcas.es	286
+84	El Periódico Extremadura	284
+85	Diario de Burgos	278
+86	Málaga Hoy	273
+87	Universitat de Barcelona	266
+88	Huelva Información	264
+89	noticies.cat	260
+90	savethechildren.es	250
+91	Ajuntament de Barcelona	249
+92	Diario de Cádiz	237
+93	Diario del Ayuntamiento de Madrid	220
+94	Noticias de Ecuador y del mundo	216
+95	La Opinión A Coruña	214
+96	infocop.es	212
+97	Universidad Autónoma de Nuevo León	209
+98	Planeta Real Madrid	207
+99	Diari de Tarragona	202
+100	People en Español	201
+101	Navarra Capital	198
+102	Diario Córdoba	195
+103	servicios.es	195
+104	rfet.es	194
+105	Diario de Pontevedra	193
+106	EL PAÍS Uruguay	185
+107	Consejo General de la Abogacía Española	185
+108	Yahoo en Español Vida y Estilo	184
+109	Converses a Catalunya	184
+110	consalud.es	183
+111	Greenpeace España	182
+112	aemps.gob.es	177
+113	pontevedraviva	176
+114	La Opinión de Málaga	172
+115	CatalunyaPress	169
+116	Xunta de Galicia	168
+117	Andalucía Información	166
+118	Atresmedia	165
+119	uab.cat	165
+120	Ayuntamiento de Zaragoza	164
+121	Gasteiz y Álava.	163
+122	interior.gob.es	162
+123	El Día de Córdoba	162
+124	murciaeconomia.com	156
+125	Onda Regional de Murcia | ORM	155
+126	SALAMANCArtv AL DÍA	149
+127	Diario de León	148
+128	La Opinión de Zamora	147
+129	Valencia News	147
+130	Universidad de Córdoba (UCO)	146
+131	Tot Barcelona	145
+132	realmadrid.com	145
+133	consumer.es	144
+134	Diario de Valladolid	140
+135	EL PAÍS"	138
+136	ciencia.gob.es	136
+137	defensoria.gob.bo	136
+138	ALMERÍA HOY	133
+139	xcatalunya.cat	131
+140	El Progreso de Lugo	129
+141	Motorpasión	128
+142	Hora Jaén	128
+143	El Mundo CR	126
+144	Ayuntamiento de Cartagena	126
+145	diarioenfermero.es	122
+146	Xornal Galicia	120
+147	Murcia.com	119
+148	caib.es	119
+149	Periodistas en Español	118
+150	Diario de Noticias de Navarra	117
+151	El Diario de Madrid	117
+152	Noticias de Gipuzkoa	116
+153	madridistaReal	115
+154	Digital Trends Español	114
+155	igualdad.gob.es	114
+156	IGN España	113
+157	GranadaDigital	113
+158	ALERTA El Diario de Cantabria	113
+159	tenisaldia.es	113
+160	elDiarioAR.com	111
+161	Hospital Clínic Barcelona	111
+162	Auto Bild España	110
+163	Alicante Plaza	108
+164	El mundo visto desde Roma	106
+165	Newsweek en Español	106
+166	Gacetín Madrid	106
+167	Gizmodo en Español	105
+168	Salamancahoy	104
+169	Defensoría del Pueblo de Colombia	103
+170	socialistes.cat	102
+171	Noudiari.es	101
+172	Merca2.es	100
+173	Ayuntamiento de Elche	93
+174	Alimarket.es	92
+175	Diario de Noticias de Álava	91
+176	Animalshealth.es	91
+177	vanitatis.elconfidencial.com	90
+178	CCOO Madrid	90
+179	amomama.es	89
+180	Aleteia.org | Español	89
+181	agronewscastillayleon.com	89
+182	Zonamovilidad.es	88
+183	Todo Alicante	88
+184	reasonwhy.es	88
+185	El Periódico de España	87
+186	castellonaldia.elmundo.es	87
+187	Castellon Información	86
+188	Diario de Teruel	86
+189	Real Federación de Futbol de Madrid	84
+190	Murcia Plaza	83
+191	sportyou.es	83
+192	Navarra Confidencial	83
+193	iberoeconomia.es	82
+194	Diario El País Honduras	78
+195	Aragón Digital	78
+196	esglesia.barcelona	78
+197	Digital de León	76
+198	Diario de Soria	76
+199	Euskadi.eus	76
+200	eduardorojotorrecilla.es	76
+201	que.es	74
+202	Radio Popular de Bilbao	74
+203	elliberal.cat	73
+204	Ayuntamiento de San Roque	73
+205	SoriaNoticias	72
+206	dexerto.es	71
+207	Gobierno de Córdoba	71
+208	Vogue España	70
+209	El Día de Segovia	70
+210	La Crónica de Badajoz	69
+211	Ayuntamiento de Toluca	69
+212	Internet Matters	66
+213	ArchDaily en Español	66
+214	La Tribuna de Albacete	66
+215	uma.es	65
+216	Colegio de Trabajo Social de Madrid	65
+217	Valencia CF	64
+218	National Geographic España	64
+219	Madrid Destino	64
+220	barcelonaaldia.com	64
+221	Ayuntamiento de Alicante	64
+222	Hostelería Salamanca	63
+223	togayther.es	63
+224	Extremadura 7Dias	63
+225	Lacontradejaén	62
+226	Universidad de Cádiz	62
+227	Barcelona Secreta	62
+228	WWF España	62
+229	Ayuntamiento del Real Sitio y Villa de Aranjuez	61
+230	Universidad de Navarra	60
+231	www.diariojaen.es	59
+232	Huelva Red	59
+233	La Tribuna de Toledo	58
+234	Investing.com Español	57
+235	lavanguardia.com	57
+236	Economía de Mallorca	55
+237	sspa.juntadeandalucia.es	54
+238	Sony Music España	54
+239	happyfm.es	54
+240	larazon.pe	54
+241	TheBestF1.es	54
+242	eldiariocantabria.es	54
+243	miteco.gob.es	54
+244	Sevilla Actualidad	53
+245	peninsula.es	53
+246	El Correo de Burgos	53
+247	Madrid Secreto	53
+248	FRAVM ⋆ Federación Regional de Asociaciones Vecinales de Madrid	53
+249	Cantabria Económica	52
+250	hoy aragón	51
+251	FashionNetwork España	51
+252	Tiempo de Canarias	50
+253	PSOE Aragón	50
+254	pp.es	50
+255	Diario de Castilla y León	50

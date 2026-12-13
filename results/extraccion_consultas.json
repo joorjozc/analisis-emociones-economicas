@@ -1,0 +1,19 @@
+{
+ "consultas_con_resultado": 88896,
+ "consultas_disenadas": 159060,
+ "media": 12.284827213822894,
+ "mediana": 9.0,
+ "p90": 28.0,
+ "max": 85,
+ "por_categoria": {
+  "cultura": 157080,
+  "deporte": 195436,
+  "economia": 113195,
+  "medioambiente": 193047,
+  "politica": 193192,
+  "sociedad": 240122
+ },
+ "bloques": 66,
+ "id_min": 1,
+ "id_max": 1092072
+}

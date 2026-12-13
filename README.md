@@ -1,0 +1,189 @@
+# Análisis del sentimiento en medios digitales españoles y su influencia en el comportamiento del consumidor (2014-2024)
+
+Tesis doctoral de Jorge José Zamora Cánovas. Universidad Politécnica de Cartagena (UPCT). Directora: Soledad María Martínez María-Dolores.
+
+## Descripción
+
+Este repositorio reúne los datos, el código, los resultados, las figuras y las tablas de la tesis. La investigación estudia cómo el tono emocional de los titulares de la prensa digital española se relaciona con la inflación y con otros indicadores del comportamiento del consumidor entre 2014 y 2024. Su contenido se resume en la Tabla B.2 del Anexo B de la tesis.
+
+**Corpus de análisis:** 309.294 titulares de 1.572 medios de comunicación españoles, publicados entre enero de 2014 y diciembre de 2024 (132 meses) y recopilados con el servicio RSS de búsqueda de Google News.
+
+## Cómo se construyó el corpus
+
+1. **Extracción** (`scripts/extraccion/cod_tesis.R`; versión comentada del Anexo C en `cod_tesis_anexo.R`). Son 159.060 consultas a Google News, que combinan pares de sujeto y evento de seis categorías temáticas con los 132 meses del periodo. La exportación del 3 de diciembre de 2025 tiene 1.092.072 registros.
+2. **Hoja de trabajo.** Los registros se pasaron a una hoja de cálculo, que conserva las primeras 1.048.575 filas (`scripts/corpus/raw_audit.py`).
+3. **Revisión del país de las fuentes.** Se revisaron a mano las 1.870 fuentes con 50 titulares o más (`data/corpus/revision_medios.csv`, Tabla B.1 de la tesis). El corpus solo incluye medios de comunicación españoles.
+4. **Clasificación emocional** con RoBERTuito (`pysentimiento/robertuito-emotion-analysis`, `scripts/clasificacion/full_emotion_analysis.py`). Cada titular recibe siete probabilidades: ira, miedo, alegría, tristeza, sorpresa, asco y otros. Los titulares de medios españoles incorporados tras la revisión se clasificaron con el mismo procedimiento (`scripts/clasificacion/clasificar_omitidos.py`, Anexo B.2). La reproducibilidad se comprobó con una muestra de 1.000 titulares (`roberta_check.py`, Anexo B.3).
+5. **Construcción del corpus y de las series mensuales** (`scripts/corpus/build_v3.py`). Cada titular se data por su fecha de publicación. Las series emocionales se unen con el IPC y sus doce grupos ECOICOP, el ICM, el ICC, el IPI y las variables ficticias de la pandemia (marzo de 2020 a junio de 2021) y de la guerra de Ucrania (desde febrero de 2022).
+
+## Resultados principales
+
+| Hipótesis | Resultado |
+|---|---|
+| H1. Tendencia de las emociones negativas | La ira sube un 76,5 % entre 2014 y 2024. La alegría (−24,7 %) y la tristeza (−22,9 %) bajan. |
+| H2. Perfiles emocionales por categoría | Estables. La política concentra la ira, el medioambiente la tristeza y el miedo, el deporte la alegría y la economía es la más neutral. |
+| H3. Relación entre las emociones y el IPC | Bidireccional. Las emociones anticipan el IPC (VAR(6), p < 0,001) y el IPC anticipa las emociones, sobre todo la tristeza y el miedo. La dirección de las emociones al IPC requiere seis rezagos y no se mantiene con el panel fijo de medios. |
+| H4. Quiebres estructurales | Marzo de 2020 y febrero de 2022. El quiebre endógeno cae en diciembre de 2021. |
+
+El cierre de Google News en España (2014-2022) no produce saltos de tono en las fechas de cierre ni de regreso (`results/regimen_google.json`).
+
+## Estructura del repositorio
+
+```
+├── data/
+│   ├── extraccion/                      # Salida de la extracción en R (apartado 6.2)
+│   │   ├── noticias_completas_20251203.zip   # Exportación completa, 1.092.072 registros (CSV comprimido). En la Release v1.0
+│   │   ├── Dataset.xlsx                 # Hoja de trabajo (1.048.575 filas). En la Release v1.0
+│   │   ├── rds/                         # Bloques de descarga por categoría y año que se conservan (33)
+│   │   └── lexico_afinn.csv             # Léxico AFINN en español que usa el script de R
+│   ├── clasificacion/                   # Clasificación con RoBERTuito (apartado 6.4)
+│   │   ├── dataset_limpio.parquet       # Entrada de la clasificación: 253.886 titulares asignados a España. En la Release v1.0
+│   │   ├── omitidos_clasificados.parquet     # Titulares de fuentes españolas incorporados tras la revisión, clasificados
+│   │   └── bloques_incorporados/        # Bloques intermedios de esa clasificación
+│   ├── corpus/                          # Apartados 6.2.6 y 6.3 y Anexo B.1
+│   │   ├── dataset_emociones_v3.parquet # Corpus de análisis: 309.294 titulares con su enlace y sus siete probabilidades. En la Release v1.0
+│   │   ├── revision_medios.csv          # Revisión del país de las 1.870 fuentes (Tabla B.1)
+│   │   └── lista_*.txt                  # Listas de fuentes de la revisión
+│   └── series/                          # Apartado 6.5
+│       ├── econometric_dataset_global_v3.csv       # 132 meses: emociones e indicadores económicos
+│       ├── econometric_dataset_by_category_v3.csv  # 6 categorías × 132 meses
+│       ├── econometric_dataset_global.csv          # Series de partida de las que build_v3.py toma los indicadores
+│       ├── econometric_dataset_by_category.csv     # Ídem, por categoría
+│       └── Modelo_reg.xlsx              # Indicadores mensuales del INE y del CIS y variables ficticias
+├── scripts/
+│   ├── extraccion/                      # cod_tesis.R y cod_tesis_anexo.R (Anexo C)
+│   ├── clasificacion/                   # full_emotion_analysis.py, clasificar_omitidos.py,
+│   │                                    #   roberta_check.py, trunc_check.py
+│   ├── corpus/                          # raw_audit.py, extraccion_check.py, extraccion_consultas.py,
+│   │                                    #   revision_medios.py, build_v3.py
+│   ├── analisis/                        # calc.py, calc_extra.py, verify.py, sensibilidad_corpus.py,
+│   │                                    #   regimen_google.py, r5_common.py, estabilidad_ipi.py
+│   ├── validacion/                      # full_llama3_validation.py (Gemma 3 vía Ollama)
+│   └── figuras/                         # figuras_v3.py y anexo_a/ (refit.py y figuras_anexo_a.py)
+├── results/
+│   ├── calc_results_v3.json             # Cifras de los capítulos 6 y 7
+│   ├── calc_extra_v3.json, verify_v3.json
+│   ├── sensibilidad_corpus.json         # Robustez a la definición del corpus
+│   ├── regimen_google.json              # Tono con Google News abierto o cerrado en España
+│   ├── estabilidad_ipi.json             # ARIMAX del IPI con cinco métodos de optimización
+│   ├── roberta_check.json               # Reproducibilidad de la clasificación
+│   ├── raw_audit.json, trunc.json, extraccion*.json
+│   ├── logs/
+│   ├── validacion_gemma/                # Gemma 3 sobre 2.000 titulares: resultados por titular y resumen
+│   └── validacion_humana/               # Anotación a ciegas de 150 titulares por dos anotadores (ver su README)
+├── figures/                             # Figuras 6.1-6.2 y 7.1-7.31 y anexo_a/ (Figuras A.1-A.21)
+└── tables/                              # Tablas 6.1-6.10 y 7.1-7.31
+```
+
+Las figuras y tablas llevan la numeración de la tesis. Las de los Capítulos 6 y 7 son las mismas imágenes que figuran en el documento maquetado.
+
+## Uso de los datos
+
+Los datos pueden usarse sin repetir el procedimiento completo. Desde Python o R se leen con los enlaces directos de abajo. Con un asistente de inteligencia artificial que lea enlaces o repositorios de GitHub, basta con darle la dirección del repositorio o el enlace del archivo y pedirle el análisis. Las series mensuales son el punto de entrada más sencillo.
+
+| Archivo | Contenido | Formato |
+|---|---|---|
+| `data/series/econometric_dataset_global_v3.csv` | Una fila por mes (132, de enero de 2014 a diciembre de 2024; `Fecha` es el primer día del mes). Media mensual de las siete probabilidades (`Ira`, `Miedo`, `Alegría`, `Tristeza`, `Sorpresa`, `Asco`, `Otros`), `n_titulares`, `Negatividad`, IPC general y sus doce grupos ECOICOP, `ICM`, `ICC`, `IPI` y las variables ficticias `D_COVID` y `D_UCRANIA`. | CSV, 59 KB |
+| `data/series/econometric_dataset_by_category_v3.csv` | Las mismas series por categoría temática (6 × 132 filas, columna `categoria`). | CSV, 235 KB |
+| `results/calc_results_v3.json` | Cifras de los Capítulos 6 y 7. | JSON, 69 KB |
+| `data/corpus/dataset_emociones_v3.parquet` | Un titular por fila (309.294): `item_title`, `item_link`, `Medio`, `categoria`, `anio`, `mes_pub`, las siete probabilidades (`anger`, `fear`, `joy`, `sadness`, `surprise`, `disgust`, `others`) y `dominant_emotion`. | Parquet, 163 MB (Release v1.0) |
+| `data/extraccion/noticias_completas_20251203.zip` | Exportación completa de la extracción (1.092.072 registros). | CSV comprimido, 359 MB (Release v1.0) |
+
+En el corpus las emociones llevan su nombre en inglés y en las series, en español (`anger` = `Ira`, `fear` = `Miedo`, `joy` = `Alegría`, `sadness` = `Tristeza`, `surprise` = `Sorpresa`, `disgust` = `Asco`, `others` = `Otros`). El ICC tiene dato en 125 de los 132 meses. Los CSV están en UTF-8 con BOM.
+
+**Enlaces directos.** Los archivos del repositorio se descargan desde `raw.githubusercontent.com`. Los cuatro archivos de más de 100 MB (`dataset_emociones_v3.parquet`, `dataset_limpio.parquet`, `noticias_completas_20251203.zip` y `Dataset.xlsx`) no están en el repositorio, porque GitHub no admite archivos de ese tamaño, y se descargan de la [Release v1.0](https://github.com/joorjozc/analisis-emociones-economicas/releases/tag/v1.0).
+
+```
+https://raw.githubusercontent.com/joorjozc/analisis-emociones-economicas/main/data/series/econometric_dataset_global_v3.csv
+https://raw.githubusercontent.com/joorjozc/analisis-emociones-economicas/main/data/series/econometric_dataset_by_category_v3.csv
+https://raw.githubusercontent.com/joorjozc/analisis-emociones-economicas/main/results/calc_results_v3.json
+https://github.com/joorjozc/analisis-emociones-economicas/releases/download/v1.0/dataset_emociones_v3.parquet
+https://github.com/joorjozc/analisis-emociones-economicas/releases/download/v1.0/noticias_completas_20251203.zip
+```
+
+Python (pandas y pyarrow):
+
+```python
+import pandas as pd
+raw = "https://raw.githubusercontent.com/joorjozc/analisis-emociones-economicas/main/"
+release = "https://github.com/joorjozc/analisis-emociones-economicas/releases/download/v1.0/"
+series = pd.read_csv(raw + "data/series/econometric_dataset_global_v3.csv", parse_dates=["Fecha"], encoding="utf-8-sig")
+corpus = pd.read_parquet(release + "dataset_emociones_v3.parquet")
+```
+
+R:
+
+```r
+series <- read.csv("https://raw.githubusercontent.com/joorjozc/analisis-emociones-economicas/main/data/series/econometric_dataset_global_v3.csv",
+                   fileEncoding = "UTF-8-BOM", check.names = FALSE)
+```
+
+Para repetir los cálculos con el repositorio clonado, los cuatro archivos de la Release se descargan y se colocan en la carpeta que indica la estructura de arriba (`data/corpus/`, `data/clasificacion/` y `data/extraccion/`). El `.gitignore` los excluye para que no se suban por error.
+
+## Orden de ejecución
+
+```bash
+Rscript scripts/extraccion/cod_tesis.R           # Extracción (no conviene relanzarla: son 159.060 consultas)
+python scripts/clasificacion/full_emotion_analysis.py # Clasificación con RoBERTuito
+python scripts/validacion/full_llama3_validation.py   # Validación con Gemma 3 (requiere Ollama y gemma3:4b)
+python scripts/corpus/raw_audit.py               # Hoja de trabajo y asignación original del país
+python scripts/corpus/revision_medios.py         # Revisión del país de las fuentes
+python scripts/clasificacion/clasificar_omitidos.py   # Clasificación de los titulares incorporados
+python scripts/clasificacion/roberta_check.py    # Comprobación de la clasificación
+python scripts/corpus/build_v3.py                # Corpus de análisis y series mensuales
+python scripts/analisis/calc.py --corpus v3      # Cifras de los capítulos 6 y 7
+python scripts/analisis/calc_extra.py --corpus v3
+python scripts/analisis/verify.py --corpus v3    # Verificación a mano de los estadísticos
+python scripts/analisis/sensibilidad_corpus.py   # Robustez a la definición del corpus
+python scripts/analisis/regimen_google.py        # Cierre y regreso de Google News
+python scripts/analisis/estabilidad_ipi.py data/series/econometric_dataset_global_v3.csv results/calc_results_v3.json results/estabilidad_ipi.json   # Estabilidad del ARIMAX del IPI
+python scripts/figuras/figuras_v3.py             # Figuras
+python scripts/figuras/anexo_a/refit.py <carpeta> modelos.pkl          # Reestimación de los 22 ARIMAX
+python scripts/figuras/anexo_a/figuras_anexo_a.py modelos.pkl figures/anexo_a   # Figuras del Anexo A
+python results/validacion_humana/_score_validation_v2.py              # Métricas de la validación humana
+```
+
+## Rutas
+
+Los scripts se publican tal como se ejecutaron, salvo la ruta de la carpeta de trabajo, que se sustituye por una genérica (`C:\ruta\a\su\carpeta`) y debe ajustarse antes de volver a ejecutarlos (variables `ROOT`, `D`, `HERE` y similares). La correspondencia con las carpetas de este repositorio es la siguiente.
+
+| Ruta original | En el repositorio |
+|---|---|
+| `3_Datos/dataset_emociones_v3.parquet` | `data/corpus/` |
+| `3_Datos/econometric_dataset_*.csv` | `data/series/` |
+| `3_Datos/ejercucion-r/noticias_completas_20251203.csv` | `data/extraccion/` (descomprimir el .zip) |
+| `3_Datos/original/cod_tesis.R` | `scripts/extraccion/` |
+| `revision_medios.csv`, `omitidos_clasificados.parquet` (junto a los scripts) | `data/corpus/` y `data/clasificacion/` |
+| `calc_results_v3.json`, `sensibilidad_corpus.json` (junto a los scripts) | `results/` |
+| `03_Datos/` y `04_Codigo_y_resultados/` (argumento de `refit.py`) | `data/series/` y `results/` |
+
+`scripts/analisis/calc.py` ya lee la validación humana de `results/validacion_humana/`.
+
+## Notas sobre los resultados
+
+- **RMSE del IPI (Tabla 7.12).** El IPI se estima en niveles y sin constante, de modo que el filtro arranca en cero y el residuo del primer mes (`first_resid`, unos 95) corresponde a la inicialización. La tesis da el RMSE sin ese mes (8,56). `calc_results_v3.json` guarda el RMSE con todos los meses (11,87) y el primer residuo, de los que se obtiene el 8,56.
+- **Estabilidad del ARIMAX del IPI (7.5.2).** `estabilidad_ipi.py` reestima el ARIMAX(1,0,1) del IPI con el orden y la constante de `calc_results_v3.json` y cambia solo el método de optimización (L-BFGS con 50 y 500 iteraciones, BFGS, Nelder-Mead y Powell). El AIC varía entre 943,2 y 1.038,5. La ira es positiva y significativa en las cinco estimaciones, mientras que la tristeza cambia de signo según el método (`results/estabilidad_ipi.json`).
+- **Validación con Gemma 3.** El script y sus salidas conservan el prefijo `llama3_` de una versión anterior, pero el modelo empleado es `gemma3:4b` (variable `MODEL_NAME` de `full_llama3_validation.py`). Las cifras de `llama3_full_validation_summary.json` son las de las Tablas 7.27 y 7.28.
+- **Figura 7.11 y Anexo A.** Las Figuras A.1 a A.21 reproducen el diagnóstico de los otros 21 modelos ARIMAX de las Tablas 7.12 y 7.13 con el orden y la constante de `calc_results_v3.json`. `figures/anexo_a/figuras_anexo_a.json` recoge el orden, los meses y el pie de cada figura.
+
+## Datos intermedios no incluidos
+
+No se publican tres archivos intermedios de la construcción del corpus: la hoja de trabajo clasificada (`dataset_emociones.parquet`, 253.886 titulares), su versión filtrada por fecha de publicación (`dataset_emociones_pub.parquet`) y la hoja de trabajo con la asignación original del país (`tratada_cache.parquet`). Los scripts que los leen (`clasificar_omitidos.py`, `build_v3.py`, `sensibilidad_corpus.py`, `regimen_google.py` y `roberta_check.py`) pueden revisarse, y sus resultados están en `data/` y `results/`. El primero puede regenerarse con `full_emotion_analysis.py` a partir de `data/clasificacion/dataset_limpio.parquet`, y el segundo datando sus titulares por la fecha de publicación y conservando los de 2014-2024 sin duplicados. `raw_audit.py` regenera el tercero a partir de la hoja de trabajo.
+
+## Requisitos
+
+Python 3.12 y las bibliotecas de `requirements.txt`. La extracción requiere R con los paquetes tidyRSS, dplyr, stringr, tidytext, openxlsx y httr. Los cuatro archivos de datos de más de 100 MB se publican en la Release v1.0.
+
+## Fuentes de datos
+
+- Titulares: Google News RSS (medios españoles, 2014-2024).
+- IPC y grupos ECOICOP, índice de comercio minorista (ICM) e índice de producción industrial (IPI): Instituto Nacional de Estadística (INE).
+- Índice de confianza del consumidor (ICC): Centro de Investigaciones Sociológicas (CIS).
+
+## Cita
+
+Zamora Cánovas, J. J. (en preparación). *Análisis del sentimiento en medios digitales españoles y su influencia en el comportamiento del consumidor: una aproximación empírica pospandemia (2014-2024)* [Tesis doctoral, Universidad Politécnica de Cartagena].
+
+## Licencia
+
+Código bajo licencia MIT (véase `LICENSE`).

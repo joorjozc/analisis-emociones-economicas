@@ -1,0 +1,156 @@
+[
+ {
+  "nombre": "VAR(6): coeficientes OLS (dif. máxima)",
+  "formula": "B̂ = (Z′Z)⁻¹ Z′Y",
+  "lib": 0.0,
+  "mano": 1.6484591469634324e-12,
+  "dif": 1.6484591469634324e-12
+ },
+ {
+  "nombre": "VAR(6): Σ̂_u[IPC, IPC]",
+  "formula": "Σ̂_u = Û′Û / (T − Kp − 1)",
+  "lib": 0.26719911153258474,
+  "mano": 0.2671991115325848,
+  "dif": 5.551115123125783e-17
+ },
+ {
+  "nombre": "Granger emociones → IPC: F",
+  "formula": "F = λ_W / N,  λ_W = b′[V̂(b)]⁻¹b",
+  "lib": 2.328390401844618,
+  "mano": 2.3283904018445982,
+  "dif": 1.9984014443252818e-14
+ },
+ {
+  "nombre": "Granger emociones → IPC: p",
+  "formula": "p = 1 − F_{N, K(T−Kp−1)}(F)",
+  "lib": 0.00042365580822669206,
+  "mano": 0.00042365580822678606,
+  "dif": 9.400032835449323e-17
+ },
+ {
+  "nombre": "VAR(6): módulo de la raíz mayor",
+  "formula": "max |λ(F)|, F = matriz compañera",
+  "lib": 0.9394536141507355,
+  "mano": 0.93945361415074,
+  "dif": 4.551914400963142e-15
+ },
+ {
+  "nombre": "FEVD Cholesky h = 12, alegría",
+  "formula": "ω = Σ_h (e′Θ_h e_k)² / Σ_h e′Θ_hΘ_h′e",
+  "lib": 0.09240209684522392,
+  "mano": 0.09240209684522853,
+  "dif": 4.6074255521944e-15
+ },
+ {
+  "nombre": "FEVD Cholesky h = 12, IPC propio",
+  "formula": "ídem",
+  "lib": 0.6934985717188579,
+  "mano": 0.6934985717188555,
+  "dif": 2.3314683517128287e-15
+ },
+ {
+  "nombre": "GFEVD: suma bruta de la fila del IPC",
+  "formula": "θᵍ_j = σ_jj⁻¹ Σ_h (e′Φ_hΣe_j)² / Σ_h e′Φ_hΣΦ_h′e",
+  "lib": 1.0205786509901722,
+  "mano": 1.0205786509901738,
+  "dif": 1.5543122344752192e-15
+ },
+ {
+  "nombre": "GFEVD normalizada: emociones",
+  "formula": "1 − θ̃ᵍ_IPC,IPC",
+  "lib": 0.32048493171396364,
+  "mano": 0.3204849317139665,
+  "dif": 2.886579864025407e-15
+ },
+ {
+  "nombre": "ADF IPC en niveles: estadístico τ",
+  "formula": "τ = γ̂ / ee(γ̂) en Δy_t = α + γy_{t−1} + Σδ_iΔy_{t−i} + ε_t",
+  "lib": -0.15963487813493527,
+  "mano": -0.15963487813493832,
+  "dif": 3.0531133177191805e-15
+ },
+ {
+  "nombre": "Chow COVID (IPC ~ emociones)",
+  "formula": "F = [(RSS_T − RSS₁ − RSS₂)/k] / [(RSS₁+RSS₂)/(T−2k)]",
+  "lib": 13.366093530403578,
+  "mano": 13.366093530403544,
+  "dif": 3.375077994860476e-14
+ },
+ {
+  "nombre": "Newey-West: error estándar de β (ira)",
+  "formula": "V = (X′X)⁻¹[Σ_l w_l Γ_l](X′X)⁻¹, w_l = 1 − l/(L+1)",
+  "lib": 0.001665838687267509,
+  "mano": 0.0016658386872675053,
+  "dif": 3.686287386450715e-18
+ },
+ {
+  "nombre": "Kruskal-Wallis H (ira)",
+  "formula": "H = [12/(N(N+1)) Σ n_j(R̄_j − R̄)²] / [1 − Σ(t³−t)/(N³−N)]",
+  "lib": 31473.994304990487,
+  "mano": 31473.994304990614,
+  "dif": 1.2732925824820995e-10
+ },
+ {
+  "nombre": "ε² = H(N+1)/(N²−1) frente a H/(N−1)",
+  "formula": "identidad algebraica",
+  "lib": 0.10176109483561052,
+  "mano": 0.10176109483561052,
+  "dif": 0.0
+ },
+ {
+  "nombre": "Spearman = Pearson de los rangos",
+  "formula": "ρ = corr(rango(x), rango(y))",
+  "lib": 0.8157540134442789,
+  "mano": 0.8157540134442789,
+  "dif": 0.0
+ },
+ {
+  "nombre": "Pearson a mano (ira, IPC)",
+  "formula": "r = Σ(x−x̄)(y−ȳ) / √[Σ(x−x̄)² Σ(y−ȳ)²]",
+  "lib": 0.7082369052130382,
+  "mano": 0.7082369052130378,
+  "dif": 3.3306690738754696e-16
+ },
+ {
+  "nombre": "κ de Cohen: sklearn frente a fórmula",
+  "formula": "κ = (p_o − p_e)/(1 − p_e)",
+  "lib": 0.6299711337336515,
+  "mano": 0.6299711337336515,
+  "dif": 0.0
+ },
+ {
+  "nombre": "α de Krippendorff: fórmula de calc.py frente a D_o/D_e",
+  "formula": "α = 1 − D_o/D_e",
+  "lib": 0.6268519487181218,
+  "mano": 0.6268519487181217,
+  "dif": 1.1102230246251565e-16
+ },
+ {
+  "nombre": "Benjamini-Hochberg: q mínimo de los 20 pares",
+  "formula": "q_(i) = min_{j≥i} m·p_(j)/j",
+  "lib": 0.008017576449465828,
+  "mano": 0.008017576449465828,
+  "dif": 0.0
+ },
+ {
+  "nombre": "Holm: p ajustado del test emociones → IPC",
+  "formula": "p_(1)·m, max(p_(1)·m, p_(2)·(m−1))",
+  "lib": 0.0008473116164533841,
+  "mano": 0.0008473116164533841,
+  "dif": 0.0
+ },
+ {
+  "nombre": "Portmanteau VAR(6), 11 rezagos: Q",
+  "formula": "Q_h = T Σ_j tr(Ĉ_j′Ĉ₀⁻¹Ĉ_jĈ₀⁻¹)",
+  "lib": 148.9326411189274,
+  "mano": 148.9326411189275,
+  "dif": 1.1368683772161603e-13
+ },
+ {
+  "nombre": "Portmanteau VAR(6): p",
+  "formula": "p = 1 − χ²_{K²(h−p)}(Q)",
+  "lib": 0.07103696452750499,
+  "mano": 0.07103696452750408,
+  "dif": 9.159339953157541e-16
+ }
+]

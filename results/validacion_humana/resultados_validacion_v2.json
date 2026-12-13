@@ -1,0 +1,57 @@
+{
+  "sample_size": 150,
+  "annotators": {
+    "A1": {
+      "profile": "female, 36, Millennial",
+      "vs_model": {
+        "n": 150,
+        "accuracy": 0.6,
+        "cohen_kappa": 0.2686,
+        "gwet_ac1": 0.5602,
+        "pabak": 0.5333,
+        "intensity_spearman": {
+          "anger": 0.2243,
+          "fear": 0.0996,
+          "joy": 0.197,
+          "sadness": 0.1312
+        },
+        "intensity_spearman_pooled": 0.1709
+      }
+    },
+    "A2": {
+      "profile": "male, 21, Generation Z",
+      "vs_model": {
+        "n": 150,
+        "accuracy": 0.48,
+        "cohen_kappa": 0.1704,
+        "gwet_ac1": 0.4195,
+        "pabak": 0.3933,
+        "intensity_spearman": {
+          "anger": 0.3969,
+          "fear": 0.2262,
+          "joy": 0.1994,
+          "sadness": 0.2122
+        },
+        "intensity_spearman_pooled": 0.2715
+      }
+    }
+  },
+  "inter_annotator_A1_vs_A2": {
+    "n": 150,
+    "agreement": 0.6133,
+    "cohen_kappa": 0.3478,
+    "gwet_ac1": 0.5718,
+    "intensity_spearman_pooled": 0.1869
+  },
+  "consensus_vs_model_optionA": {
+    "n_agreed": 92,
+    "n_total": 150,
+    "agreement_rate": 0.6133,
+    "accuracy": 0.6413,
+    "cohen_kappa": 0.2908,
+    "gwet_ac1": 0.6087,
+    "pabak": 0.5815,
+    "intensity_spearman_pooled": 0.2908
+  },
+  "notes": "AC1 = Gwet AC1 (robust to high neutral prevalence). Consensus = headlines where A1 and A2 independently agreed on dominant emotion."
+}

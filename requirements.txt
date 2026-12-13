@@ -1,0 +1,13 @@
+pandas
+numpy
+scipy
+statsmodels==0.14.6
+pmdarima==2.1.1
+pyarrow
+openpyxl
+matplotlib
+seaborn
+scikit-learn
+transformers==5.23.0
+torch==2.15.0
+pysentimiento==0.7.3

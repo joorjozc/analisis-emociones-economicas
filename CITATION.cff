@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Si utilizas este material, cítalo como se indica."
+type: software
+title: "Análisis del sentimiento en medios digitales españoles y su influencia en el comportamiento del consumidor (2014-2024)"
+authors:
+  - family-names: "Zamora Cánovas"
+    given-names: "Jorge José"
+    email: "jorgejose.zamora@edu.upct.es"
+    affiliation: "Universidad Politécnica de Cartagena"
+license: MIT
+repository-code: "https://github.com/joorjozc/analisis-emociones-economicas"
+preferred-citation:
+  type: thesis
+  thesis-type: "Tesis doctoral"
+  title: "Análisis del sentimiento en medios digitales españoles y su influencia en el comportamiento del consumidor: una aproximación empírica pospandemia (2014-2024)"
+  authors:
+    - family-names: "Zamora Cánovas"
+      given-names: "Jorge José"
+  institution:
+    name: "Universidad Politécnica de Cartagena"

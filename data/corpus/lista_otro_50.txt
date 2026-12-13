@@ -1,0 +1,576 @@
+0	TVNotas	99
+1	Telemundo 52	99
+2	Jacobin Revista	99
+3	Parainmigrantes	99
+4	News Report MX	99
+5	Vértigo Político	98
+6	ViveUSA.mx	98
+7	Sindicato de Estudiantes	98
+8	Don Balón	98
+9	Fútbol Centroamérica	98
+10	ULPGC	98
+11	Universidad de Concepción	98
+12	180.com.uy	97
+13	Gastrolab	97
+14	Buzos de la noticia	97
+15	Ministerio de Educación, Formación Profesional y Deportes	97
+16	Teleamazonas	96
+17	Fuera de Foco	96
+18	Observatorio / Instituto para el Futuro de la Educación	96
+19	新华网	96
+20	El Globalfarma	96
+21	Imagen Radio 90.5	95
+22	Periodismo de Datos	95
+23	IDL Reporteros	95
+24	Revista Tráfico y Seguridad Vial	95
+25	VIA Empresa	95
+26	Industria del Tenis	95
+27	Anmo Sugoi	94
+28	WeLiveSecurity	94
+29	CalMatters	94
+30	El Comercio Ecuador	94
+31	cdhcm	94
+32	Naukas	93
+33	LatinAmerican Post	93
+34	Epicentro Chile	93
+35	BAE Negocios	93
+36	Orange	92
+37	Las Estrellas	92
+38	La Patria	92
+39	El Tribuno de Jujuy	92
+40	Comité Olímpico Dominicano	92
+41	Meganoticias.MX	92
+42	Coaches' Voice	92
+43	Leganés Activo	92
+44	Zona Negativa	91
+45	Diario Jornada	91
+46	eluniversal.com	91
+47	El Heraldo de Saltillo	91
+48	diariodelanzarote.com	91
+49	3DJuegos	90
+50	EFE Verifica	90
+51	R3D: Red en Defensa de los Derechos Digitales	90
+52	laizquierdadiario.com.bo	90
+53	eloriente.net	90
+54	Hosteltur	90
+55	launion.com.ar	90
+56	BBVA Mi Jubilación	90
+57	hacienda.cl	90
+58	De10 Sports	89
+59	Radioacktiva.com	89
+60	Viva Nicaragua Canal 13	89
+61	LatinUS	89
+62	Flooxer Now	89
+63	Indie Hoy	89
+64	Semana	89
+65	Estrella Digital	89
+66	FOX Deportes	89
+67	Edición Médica	89
+68	COMECSO	89
+69	Serielizados	88
+70	Vogue México	88
+71	Time Out México	88
+72	gatoencerrado.news	88
+73	Memo	88
+74	Diario Digital Conclusión	88
+75	Radioemisoras UCR	88
+76	Revista Caretas	88
+77	Mercadona	88
+78	Diario La Capital de Mar del Plata	88
+79	Avilared	88
+80	México ¿cómo vamos?	88
+81	Contadores en red	88
+82	Radio Fe y Alegría Noticias	87
+83	Valora Analitik	87
+84	Diario Libero	87
+85	Net tv | Aire Fresco	87
+86	La Revista Actual	87
+87	CulturaOcio	87
+88	OAS.org	87
+89	Radiónica	86
+90	Revista Pesquisa Fapesp	86
+91	AS Argentina	86
+92	Sin Comillas	86
+93	International Labour Organization	86
+94	Centro de Operaciones de Emergencias | COE	86
+95	Bebés y Más	85
+96	Agencia de Periodismo Investigativo	85
+97	Red Bull	85
+98	RFETM	85
+99	Departamento de Seguridad Nacional (DSN)	85
+100	De Verdad digital	85
+101	Código Espagueti	84
+102	CORDIS	84
+103	Periódico La Voz	84
+104	ESPN Guatemala	84
+105	Revista Velvet	84
+106	Onda Vasca	84
+107	YucaByte	83
+108	Revista Caras	83
+109	educacionenred.pe	83
+110	Eje Central	83
+111	Futuro Chile	83
+112	El Caso	83
+113	Ángulo 7	83
+114	El Faro de Melilla	83
+115	Bwin	83
+116	Meteored.cl	83
+117	CONRED	83
+118	NoticiasNet	82
+119	El Correo de Pozuelo	82
+120	Washington Office on Latin America | WOLA	82
+121	Publinews	82
+122	scielo.sa.cr	82
+123	Revista Para Ti	82
+124	El Captor	82
+125	dosmanzanas	81
+126	ABCNoticias.mx	81
+127	El Resaltador	81
+128	Cartelera de Teatro	81
+129	COS Panamá	81
+130	Código San Luis	81
+131	Radio UNR	81
+132	lineadirectaportal.com	81
+133	Diario Financiero	81
+134	Diario Jurídico	81
+135	dod Magazine	81
+136	Fundación Terram	81
+137	Noticias Logística y Transporte	81
+138	minambiente.gov.co	81
+139	World Meteorological Organization WMO	81
+140	Radio Concierto Chile	80
+141	lared.cl	80
+142	CAMBIO Colombia	80
+143	PostaMx	80
+144	Notícias Adventistas	80
+145	Centro de Periodismo Investigativo	80
+146	Kantar	80
+147	cecmed.cu	80
+148	Agencia de Noticias Yonhap	79
+149	El Tucumano	79
+150	IBERO	79
+151	iProUP	79
+152	Universidad Nacional de Cuyo	79
+153	medicosypacientes.com	79
+154	International Organization for Migration	79
+155	Gluc	78
+156	Portal Pontificia Universidad Javeriana	78
+157	Noticias de Israel	78
+158	MURAL | Periodismo independiente	78
+159	Concejo de Bogotá	78
+160	Self Bank	78
+161	tribunaavila.com	78
+162	Investigaciones Económicas Corficolombiana	78
+163	Secretaría de Educación Superior, Ciencia, Tecnología e Innovación	78
+164	los40.com.co	77
+165	Diario Presente	77
+166	Vos TV	77
+167	InSight Crime	77
+168	Norte de Ciudad Juárez	77
+169	Educación 3.0	77
+170	Hoy Tamaulipas	77
+171	enfoquenoticias.com.mx	77
+172	CRIC	77
+173	TresPm | Noticias	77
+174	La Prensa Ecuador	77
+175	Fepafut	77
+176	Confederación Sindical de Comisiones Obreras	77
+177	El siglo de Europa	77
+178	XTB.com	77
+179	Autocasion.com	76
+180	diariocorreo.pe	76
+181	contrapunto.com.sv	76
+182	Academia de cine	76
+183	Huella del Sur	76
+184	Melilla Hoy	76
+185	Conmebol	76
+186	Fundación Rafael del Pino	76
+187	About Netflix	75
+188	oncenoticias.hn	75
+189	somos invictos	75
+190	MLB.com	75
+191	European Parliament	75
+192	La Verdad de Ceuta	75
+193	Mayo Clinic News Network	75
+194	UN Sustainable Development Group	75
+195	IFRC	75
+196	Tecache.cl	74
+197	transponder1200.com	74
+198	Gamereactor	74
+199	Legálitas	74
+200	elcomentario.ucol.mx	74
+201	Mexico Social	74
+202	Kebuena	74
+203	musicmundial.com	74
+204	El MIRA	74
+205	Mundo Ejecutivo	74
+206	Financial Food	74
+207	CEPAZ	74
+208	Comisión Nacional de los Mercados y la Competencia	74
+209	La Izquierda Diario Uruguay	73
+210	AP News	73
+211	wapa.pe	73
+212	Servicio Jesuita a Migrantes	73
+213	Agenzia iNfo Salesiana	73
+214	Rotativo de Querétaro	73
+215	MST :: – Movimiento Socialista de los Trabajadores	73
+216	RRHH Press	73
+217	Metro Puerto Rico	72
+218	Política Argentina	72
+219	metroworldnews.com	72
+220	La Cadera de Eva	72
+221	Diario de Los Andes	72
+222	Diario Siglo XXI	72
+223	el tucumano	72
+224	Prevencionar	72
+225	Más Encarnación	72
+226	Indepaz	72
+227	Instituto de Democracia y Derechos Humanos PUCP	72
+228	confirmado.net	72
+229	coronavirus.onu.org.mx	72
+230	Periodismo Contracorriente	72
+231	Vivir Ediciones	72
+232	FotMob	72
+233	PCR – Partido Comunista Revolucionario	72
+234	SERNAC	72
+235	El Conciso	72
+236	BBVA México	72
+237	La Opción de Chihuahua	71
+238	TELEVICENTRO	71
+239	Saga Noticias	71
+240	Bésame en vivo	71
+241	Mi bolsillo	71
+242	Crónica Balear	71
+243	Agenda Estado de Derecho	71
+244	UNESCO	71
+245	tierradelfuego.gob.ar	71
+246	Tricontinental: Institute for Social Research	71
+247	Anales de Pediatría	71
+248	gba.gob.ar.	71
+249	2001 Online	70
+250	Segre.com	70
+251	Club de Caza	70
+252	AZARplus	70
+253	La Jornada de Oriente	70
+254	G5noticias	70
+255	Ministerio de Economía, Planificación y Desarrollo (MEPyD)	70
+256	Revista Fama	69
+257	Mala Espina	69
+258	Autofacil	69
+259	Official Press	69
+260	Potosinoticias.com	69
+261	Ejército de tierra	69
+262	tntsports.com.ar	69
+263	CooperAcción	69
+264	Metricool	68
+265	Diario Registrado	68
+266	Canal Doce Misiones	68
+267	INFO7	68
+268	Tapas Magazine	68
+269	Culturamas	68
+270	Descifrando la Guerra	68
+271	Quadratín Guerrero	68
+272	Imagen del Golfo	68
+273	Diario de Ávila	68
+274	BandaAncha	68
+275	ABC7 Los Angeles	68
+276	saval.cl	68
+277	consilium.europa.eu	68
+278	Revista Capital	68
+279	Comunica GVA	68
+280	IQAir	68
+281	El diario de Tandil	67
+282	MercoPress	67
+283	Diario Sustentable	67
+284	Brecha	67
+285	radiohrn.hn	67
+286	Fiscales.gob.ar	67
+287	Ipsos	67
+288	Barakaldo Digital	67
+289	Partido Verde Ecologista de México	67
+290	senadomendoza.gob.ar	67
+291	Billboard	66
+292	Corrientes Hoy	66
+293	elperiodic.com	66
+294	El Vocero de Puerto Rico	66
+295	Alerta Bogotá	66
+296	Cámara de Diputados	66
+297	afa.com.ar	66
+298	dge.gob.pe	66
+299	cromosomax.com	65
+300	Revista Clase	65
+301	ESAN Graduate School Of Business	65
+302	Moskita Muerta	65
+303	El Chorrillero	65
+304	Todo Provincial	65
+305	Cba24n	65
+306	radioamerica.hn	65
+307	Policía de Investigaciones de Chile (PDI)	65
+308	5septiembre.cu	65
+309	Radio JGM	65
+310	IM Médico	65
+311	FarmaIndustria	65
+312	FLIP Colombia	65
+313	Agencia Noticias Argentinas	64
+314	elmartutino.cl	64
+315	Nación321	64
+316	La Tecla	64
+317	Pronto	64
+318	Es diari	64
+319	Las cosas que nos hacen felices	64
+320	Líder Empresarial	64
+321	El Llobregat	64
+322	El Comercial	64
+323	El Magallánico	64
+324	Telemundo Washington DC	64
+325	International Crisis Group	64
+326	Bichos de Campo	64
+327	Fichajes.com	64
+328	ATE Capital	64
+329	Tengolf	64
+330	EjePrime	64
+331	UN Trade and Development (UNCTAD)	64
+332	Food and Agriculture Organization	64
+333	firstonline.info	64
+334	amazonwatch.org	64
+335	Diagonales	63
+336	Revista Anfibia	63
+337	Marketing4eCommerce	63
+338	elobservatodo.cl	63
+339	Radio Oxigeno	63
+340	Gan@Más	63
+341	Insurgencia Magisterial	63
+342	laopinion.co	63
+343	Canal UGR	63
+344	Alcalá Hoy	63
+345	REPORTUR.com	63
+346	Actualícese	63
+347	Caras	63
+348	regiondigital.com	63
+349	CLACSO	63
+350	Fundación iO	63
+351	Paraguay	63
+352	MuyComputerPRO	62
+353	Sintetia	62
+354	Foreign Affairs Latinoamérica	62
+355	Espaja	62
+356	Diario Mendoza Today	62
+357	random.news	62
+358	Agencia NOVA	62
+359	diarioeldia.cl	62
+360	Municipios Puebla	62
+361	tuexpertomovil.com	62
+362	Economipedia	62
+363	NR | Periodismo alternativo	62
+364	NOTIVER	62
+365	La Hora Digital	62
+366	Real Estate Market & Lifestyle	62
+367	Fiscal Impuestos	62
+368	Diario AyE	62
+369	Periódico UNAL	62
+370	Comisión Nacional de los Derechos Humanos	62
+371	tuexpertoapps.com	61
+372	julioastillero.com	61
+373	Telemundo Miami (51)	61
+374	Hispanos Press	61
+375	veracruz	61
+376	CriptoNoticias	61
+377	Xataka Smart Home	61
+378	El Nueve	61
+379	NacionFlix	61
+380	Diario El Trabajo	61
+381	VidaExtra	61
+382	Periodismo de Izquierda	61
+383	IGN Latinoamérica	61
+384	La Nueva Crónica	61
+385	Telemundo Chicago	61
+386	Blog del Secretario Mike	61
+387	Council of Europe	61
+388	Líder Actual	61
+389	Prensa Presidencia	61
+390	ATE Junín	61
+391	AM Prensa	60
+392	Comunicae	60
+393	ultimasnoticias.com.ve	60
+394	Il Messaggero	60
+395	Tribune	60
+396	Ministerio Público Fiscal de Salta	60
+397	Centro de Investigación Biomédica en Red (CIBER)	60
+398	bcentral.cl	60
+399	Sueldos Públicos	60
+400	IntraMed	59
+401	Gaceta UDG	59
+402	Diario Digital	59
+403	diarioelindependiente.mx	59
+404	El Desconcierto	59
+405	WATmag	59
+406	Deportes TVC	59
+407	Economistas Frente a la Crisis	59
+408	Agrositio	59
+409	Telemundo Miami	59
+410	caritas.org	59
+411	FocusEconomics	59
+412	ica.gov.co	59
+413	Foco Económico	58
+414	Armando.info	58
+415	sentidog.com	58
+416	Connectas	58
+417	Caras y Caretas	58
+418	Que Pasa Web	58
+419	El Universal Puebla	58
+420	Reto Diario	58
+421	Diario Eco	58
+422	Vilas Radio	58
+423	Ministerio de Desarrollo Social y Familia	58
+424	The Jerusalem Post	58
+425	Diario Occidente	58
+426	El Futbolero Colombia	58
+427	Fotocasa	58
+428	Universidad de Playa Ancha	58
+429	Suteba	58
+430	Benavente Digital	58
+431	FayerWayer	57
+432	laubfal	57
+433	Agencia de Noticias Tierra Viva	57
+434	El Nacional — La voz de todos	57
+435	Diario Huarpe	57
+436	DPL News	57
+437	Tribuna Feminista	57
+438	Momento Deportivo RD	57
+439	EL OBRERO | Periodismo Transversal	57
+440	radiobayamo.icrt.cu	57
+441	La Voz de Lanzarote	57
+442	Neogol.com	57
+443	Ciencia UANL	57
+444	pucv.cl	57
+445	Mundo Marítimo	57
+446	Congreso de la Ciudad de México	57
+447	UNFPA Perú	57
+448	Secretaría de Protección Civil CDMX	57
+449	radioimagina.cl	56
+450	Blogs El Tiempo	56
+451	Applesfera	56
+452	Diario de Cuyo	56
+453	MVS Noticias	56
+454	Law&Trends	56
+455	AQUÍ Medios de Comunicación	56
+456	jornada.com.bo	56
+457	Net Noticias	56
+458	Quadratín Oaxaca	56
+459	Secretaría de Seguridad Ciudadana de la CDMX	56
+460	ORH | Observatorio de Recursos Humanos	56
+461	Movistar Estudiantes	56
+462	Gobierno Quintana Roo	56
+463	Fédération internationale pour les droits humains	56
+464	Capital México	55
+465	Revista Mercado	55
+466	National Cancer Institute (.gov)	55
+467	diariocronica.com.ar	55
+468	Crónica Puebla	55
+469	A dónde van los desaparecidos	55
+470	jit.cu	55
+471	The Weather Channel	55
+472	DataClave	54
+473	Harper's BAZAAR	54
+474	mujeresaseguir.com	54
+475	Spoiler Time	54
+476	ig.com	54
+477	Blog de Orange	54
+478	11Noticias	54
+479	Noticias Telemicro	54
+480	Ovaciones	54
+481	Anáhuac	54
+482	Kaos en la red	54
+483	CRÍTICA	54
+484	Punto de Break	54
+485	El Ciudadano	54
+486	Antena 2	54
+487	EHU	54
+488	Majadahonda Magazin	54
+489	El Distrito	54
+490	El Faradio	54
+491	Contadores y Empresas	54
+492	ip.gov.py	54
+493	IOMA	54
+494	MEMRI	53
+495	elmorrocotudo.cl	53
+496	Diario Paradigma	53
+497	Control Publicidad	53
+498	Vietnam.vn	53
+499	Nuevo Diario Web	53
+500	PuntoEdu PUCP	53
+501	Noticias SIN	53
+502	Revista Marvin	53
+503	Brasil de Fato	53
+504	UNTREF	53
+505	Portal Medios Públicos	53
+506	obras.expansion.mx	53
+507	Món Esport	53
+508	La Coordinadora de Organizaciones para el Desarrollo	53
+509	UFM Market Trends	53
+510	Acción contra el Hambre	53
+511	Diario Socialista	53
+512	TVN	52
+513	MTP Noticias	52
+514	lazona.com.pe	52
+515	Gaceta FM |	52
+516	Instituto de Políticas Públicas en Salud	52
+517	WFLA	52
+518	Misión Verdad	52
+519	Telebajocero	52
+520	latinanoticias.pe	52
+521	proceso.com.do	52
+522	Instituto Electoral del Estado de México	52
+523	CONICET	52
+524	BeSoccer | Resultados de fútbol	52
+525	Futbolargentino.com	52
+526	La Esfera de los Libros	52
+527	Fundacion Sistema	52
+528	EscribiendoCine	51
+529	Anime, Manga y TV	51
+530	Time Out	51
+531	Cuestión Pública	51
+532	Agencia DIB	51
+533	Noticias RCN	51
+534	Car and Driver	51
+535	Centro Nacional de Memoria Histórica	51
+536	Odi O'Malley	51
+537	Ahora Semanal	51
+538	Tv Azteca Guatemala	51
+539	Correo del Caroní	51
+540	Somoselmedio	51
+541	ecoportal.net	51
+542	Asere Noticias	51
+543	Expo Med Hub	51
+544	strikers.futbol	51
+545	LJA.MX	51
+546	CORREPI	51
+547	Survival Internacional	51
+548	La Voz de Ibiza	51
+549	SDPnoticias.com	51
+550	Aemetblog | Blog de la Agencia Estatal de Meteorología	51
+551	Prevención Integral & ORP Conference |	51
+552	Procuraduría General de la República Dominicana	51
+553	Araucanía Noticias Temuco	51
+554	Ministerio de Salud de Costa Rica	51
+555	MEFP	51
+556	Secretaría del Medio Ambiente	51
+557	Canal C	50
+558	Fiscalía General del Estado	50
+559	FMDOS	50
+560	elnortero.cl	50
+561	Cienradios	50
+562	Lima Gris	50
+563	Elentrerios.com	50
+564	Aullidos.COM	50
+565	Radio Agricultura	50
+566	Formato Siete	50
+567	Opus Dei	50
+568	stn honduras	50
+569	CAJAR	50
+570	Ecologistas en Acción	50
+571	Futbolperuano.com	50
+572	League of Legends	50
+573	Conexión Migrante	50
+574	Diario Digital El Calbucano	50
+575	Dirección del Trabajo	50

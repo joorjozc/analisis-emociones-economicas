@@ -1,0 +1,18 @@
+Cap 6 listo
+Descriptivos listos
+ADF listo
+ARIMAX listo
+  bootstrap VAR(2) B=1999...
+  bootstrap VAR(4) B=1999...
+  bootstrap VAR(6) B=1999...
+VAR listo
+TY/Johansen/negatividad listos
+  simulaciones sup-F...
+Quiebres listos
+Composicion lista
+  inicio 2014 listo
+  inicio 2015 listo
+  inicio 2016 listo
+  inicio 2017 listo
+Validacion lista
+Guardado C:\ruta\a\su\carpeta\6_Codigo\auditoria_cap6_7\calc_results_v3.json

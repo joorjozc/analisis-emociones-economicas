@@ -1,0 +1,23 @@
+VAR(6): coeficientes OLS (dif. máxima)                  lib=0 mano=1.648459147e-12 dif=1.65e-12
+VAR(6): Σ̂_u[IPC, IPC]                                  lib=0.2671991115 mano=0.2671991115 dif=5.55e-17
+Granger emociones → IPC: F                              lib=2.328390402 mano=2.328390402 dif=2.00e-14
+Granger emociones → IPC: p                              lib=0.0004236558082 mano=0.0004236558082 dif=9.40e-17
+VAR(6): módulo de la raíz mayor                         lib=0.9394536142 mano=0.9394536142 dif=4.55e-15
+FEVD Cholesky h = 12, alegría                           lib=0.09240209685 mano=0.09240209685 dif=4.61e-15
+FEVD Cholesky h = 12, IPC propio                        lib=0.6934985717 mano=0.6934985717 dif=2.33e-15
+GFEVD: suma bruta de la fila del IPC                    lib=1.020578651 mano=1.020578651 dif=1.55e-15
+GFEVD normalizada: emociones                            lib=0.3204849317 mano=0.3204849317 dif=2.89e-15
+ADF IPC en niveles: estadístico τ                       lib=-0.1596348781 mano=-0.1596348781 dif=3.05e-15
+Chow COVID (IPC ~ emociones)                            lib=13.36609353 mano=13.36609353 dif=3.38e-14
+Newey-West: error estándar de β (ira)                   lib=0.001665838687 mano=0.001665838687 dif=3.69e-18
+Kruskal-Wallis H (ira)                                  lib=31473.9943 mano=31473.9943 dif=1.27e-10
+ε² = H(N+1)/(N²−1) frente a H/(N−1)                     lib=0.1017610948 mano=0.1017610948 dif=0.00e+00
+Spearman = Pearson de los rangos                        lib=0.8157540134 mano=0.8157540134 dif=0.00e+00
+Pearson a mano (ira, IPC)                               lib=0.7082369052 mano=0.7082369052 dif=3.33e-16
+κ de Cohen: sklearn frente a fórmula                    lib=0.6299711337 mano=0.6299711337 dif=0.00e+00
+α de Krippendorff: fórmula de calc.py frente a D_o/D_e  lib=0.6268519487 mano=0.6268519487 dif=1.11e-16
+Benjamini-Hochberg: q mínimo de los 20 pares            lib=0.008017576449 mano=0.008017576449 dif=0.00e+00
+Holm: p ajustado del test emociones → IPC               lib=0.0008473116165 mano=0.0008473116165 dif=0.00e+00
+Portmanteau VAR(6), 11 rezagos: Q                       lib=148.9326411 mano=148.9326411 dif=1.14e-13
+Portmanteau VAR(6): p                                   lib=0.07103696453 mano=0.07103696453 dif=9.16e-16
+máx. diferencia: 1.2732925824820995e-10

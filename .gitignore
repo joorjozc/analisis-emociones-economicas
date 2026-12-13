@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.err
+venv/
+.env
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Carpeta de trabajo temporal
+revisar y clasificar/
+
+# Archivos locales que no se publican
+PENDIENTE_ANTES_DE_SUBIR.md
+data/extraccion/noticias_completas_20251203.csv
+powerbi/*.pbix
+data/extraccion/*.parte*
+tesis/*.xlsx
+
+# Archivos de más de 100 MB publicados en la Release v1.0 (se descargan aparte)
+data/extraccion/Dataset.xlsx
+data/extraccion/noticias_completas_20251203.zip
+data/corpus/dataset_emociones_v3.parquet
+data/clasificacion/dataset_limpio.parquet

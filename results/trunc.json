@@ -1,0 +1,40 @@
+{
+ "truncados": 239,
+ "truncados_espana": 144,
+ "truncados_en_corpus": 143,
+ "con_salto_linea_csv": 239,
+ "ejemplos": [
+  [
+   "El régimen venezolano estrecha\r\nel cerco sobre internet - EL PAÍS",
+   "el cerco sobre internet - EL PAÍS\""
+  ],
+  [
+   "Narda Lepes publicó una foto\r\nque desató un escándalo - Diario El Día de La Plata",
+   "que desató un escándalo - Diario El Día de La Plata\""
+  ],
+  [
+   "Murió un mito del wrestling\r\nde EE UU: el Último Guerrero - Diario AS",
+   "de EE UU: el Último Guerrero - Diario AS\""
+  ]
+ ],
+ "ids_extra": [
+  1048576,
+  1048577,
+  1048578,
+  1048579,
+  1048580,
+  1048581,
+  1048582,
+  1048583
+ ],
+ "ids_faltan": [
+  224228,
+  265195,
+  318470,
+  392580,
+  414165,
+  785669,
+  950194,
+  1003679
+ ]
+}

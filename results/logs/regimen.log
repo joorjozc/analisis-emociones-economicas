@@ -1,0 +1,37 @@
+== V0_publicado 225608
+   titular, ira: {'A1': 0.01654, 'C': 0.02621, 'A2': 0.03322} eta2 0.00118
+   Ira mensual: medias {'A1': 0.01629462944728373, 'C': 0.024481304044310963, 'A2': 0.03286437394778933} | ANOVA p=4.8e-15 | NW con controles p_conj=0.317 | Chow sin tendencia p=0.857/0.216
+   Miedo mensual: medias {'A1': 0.012988875408696884, 'C': 0.01270859470564732, 'A2': 0.013251323585328932} | ANOVA p=0.49 | NW con controles p_conj=0.011 | Chow sin tendencia p=0.184/0.462
+   Tristeza mensual: medias {'A1': 0.030995958206496515, 'C': 0.027758024627225878, 'A2': 0.02646338925628704} | ANOVA p=0.038 | NW con controles p_conj=0.021 | Chow sin tendencia p=0.525/0.449
+   Alegría mensual: medias {'A1': 0.023272099378422537, 'C': 0.024450847729510727, 'A2': 0.020006785022722944} | ANOVA p=3.9e-06 | NW con controles p_conj=0.001 | Chow sin tendencia p=0.011/0.402
+   Negatividad mensual: medias {'A1': 0.06027946306247712, 'C': 0.06494792337718415, 'A2': 0.07257908678940532} | ANOVA p=4.2e-06 | NW con controles p_conj=0.063 | Chow sin tendencia p=0.351/0.675
+   Ira panel fijo: medias {'A1': 0.016430041855680106, 'C': 0.021698201323804157, 'A2': 0.027773612280206587} | ANOVA p=3.5e-14 | NW con controles p_conj=0.000 | Chow sin tendencia p=0.623/0.554
+   Miedo panel fijo: medias {'A1': 0.012525993007283895, 'C': 0.01339251818378075, 'A2': 0.01417136313212126} | ANOVA p=0.15 | NW con controles p_conj=0.213 | Chow sin tendencia p=0.582/0.297
+   Tristeza panel fijo: medias {'A1': 0.02981224020189704, 'C': 0.028654884641818888, 'A2': 0.02783621632078839} | ANOVA p=0.59 | NW con controles p_conj=0.254 | Chow sin tendencia p=0.965/0.692
+   Alegría panel fijo: medias {'A1': 0.019040296326420382, 'C': 0.021554957495627684, 'A2': 0.01788280090072203} | ANOVA p=0.00013 | NW con controles p_conj=0.002 | Chow sin tendencia p=0.008/0.327
+   Negatividad panel fijo: medias {'A1': 0.058768275064861035, 'C': 0.06374560414940379, 'A2': 0.06978119173311623} | ANOVA p=0.0002 | NW con controles p_conj=0.599 | Chow sin tendencia p=0.954/0.875
+== V3_corregido 309294
+   titular, ira: {'A1': 0.01852, 'C': 0.02527, 'A2': 0.03174} eta2 0.001
+   Ira mensual: medias {'A1': 0.018307977190725837, 'C': 0.023825068481399064, 'A2': 0.031359501455586594} | ANOVA p=3.3e-14 | NW con controles p_conj=0.009 | Chow sin tendencia p=0.228/0.429
+   Miedo mensual: medias {'A1': 0.013014757280278793, 'C': 0.01251372909401953, 'A2': 0.012949078966656773} | ANOVA p=0.49 | NW con controles p_conj=0.013 | Chow sin tendencia p=0.211/0.607
+   Tristeza mensual: medias {'A1': 0.02855284391101173, 'C': 0.025120566533560852, 'A2': 0.02361347450233716} | ANOVA p=0.0075 | NW con controles p_conj=0.000 | Chow sin tendencia p=0.515/0.436
+   Alegría mensual: medias {'A1': 0.022097562416718022, 'C': 0.02224579344783025, 'A2': 0.01789477894470159} | ANOVA p=1.8e-07 | NW con controles p_conj=0.001 | Chow sin tendencia p=0.018/0.372
+   Negatividad mensual: medias {'A1': 0.05987557838201635, 'C': 0.061459364108979446, 'A2': 0.06792205492458052} | ANOVA p=4.3e-05 | NW con controles p_conj=0.001 | Chow sin tendencia p=0.140/0.951
+   Ira panel fijo: medias {'A1': 0.019024472499841155, 'C': 0.02182637935275263, 'A2': 0.028294326367921598} | ANOVA p=6.2e-14 | NW con controles p_conj=0.000 | Chow sin tendencia p=0.132/0.212
+   Miedo panel fijo: medias {'A1': 0.012470589478259112, 'C': 0.0128910702253985, 'A2': 0.013648845749455853} | ANOVA p=0.22 | NW con controles p_conj=0.122 | Chow sin tendencia p=0.413/0.388
+   Tristeza panel fijo: medias {'A1': 0.02785407499258061, 'C': 0.02580343081485728, 'A2': 0.02463495227115312} | ANOVA p=0.17 | NW con controles p_conj=0.034 | Chow sin tendencia p=0.796/0.662
+   Alegría panel fijo: medias {'A1': 0.018291530764838044, 'C': 0.02013413883201399, 'A2': 0.0165770795397707} | ANOVA p=8.5e-06 | NW con controles p_conj=0.008 | Chow sin tendencia p=0.013/0.177
+   Negatividad panel fijo: medias {'A1': 0.05934913697068087, 'C': 0.06052088039300841, 'A2': 0.06657812438853056} | ANOVA p=0.00037 | NW con controles p_conj=0.090 | Chow sin tendencia p=0.269/0.622
+== V2_corregido 334421
+   titular, ira: {'A1': 0.01842, 'C': 0.02439, 'A2': 0.03077} eta2 0.00097
+   Ira mensual: medias {'A1': 0.018248451102450085, 'C': 0.0230384919847434, 'A2': 0.03033882036842699} | ANOVA p=2.1e-14 | NW con controles p_conj=0.002 | Chow sin tendencia p=0.148/0.651
+   Miedo mensual: medias {'A1': 0.012515361553346925, 'C': 0.011964430413581705, 'A2': 0.012243918424804058} | ANOVA p=0.56 | NW con controles p_conj=0.021 | Chow sin tendencia p=0.248/0.664
+   Tristeza mensual: medias {'A1': 0.028323607216221087, 'C': 0.024208351999180183, 'A2': 0.0224478476452417} | ANOVA p=0.00076 | NW con controles p_conj=0.000 | Chow sin tendencia p=0.383/0.355
+   Alegría mensual: medias {'A1': 0.024392279175739787, 'C': 0.02373930378743135, 'A2': 0.019306185084664536} | ANOVA p=1.9e-08 | NW con controles p_conj=0.003 | Chow sin tendencia p=0.042/0.430
+   Negatividad mensual: medias {'A1': 0.0590874198720181, 'C': 0.059211274397505294, 'A2': 0.06503058643847276} | ANOVA p=0.00014 | NW con controles p_conj=0.000 | Chow sin tendencia p=0.083/0.784
+   Ira panel fijo: medias {'A1': 0.01889881252951911, 'C': 0.0214822732541196, 'A2': 0.02750722221374913} | ANOVA p=2.5e-13 | NW con controles p_conj=0.000 | Chow sin tendencia p=0.183/0.182
+   Miedo panel fijo: medias {'A1': 0.0122404192894733, 'C': 0.0125724058495543, 'A2': 0.013265777155081522} | ANOVA p=0.28 | NW con controles p_conj=0.133 | Chow sin tendencia p=0.404/0.413
+   Tristeza panel fijo: medias {'A1': 0.027341912777190305, 'C': 0.025310461197700532, 'A2': 0.024115739320103188} | ANOVA p=0.16 | NW con controles p_conj=0.022 | Chow sin tendencia p=0.826/0.634
+   Alegría panel fijo: medias {'A1': 0.020013859871214887, 'C': 0.021249034872082063, 'A2': 0.017697437857028202} | ANOVA p=1e-05 | NW con controles p_conj=0.035 | Chow sin tendencia p=0.032/0.244
+   Negatividad panel fijo: medias {'A1': 0.0584811445961827, 'C': 0.05936514030137442, 'A2': 0.06488873868893383} | ANOVA p=0.0011 | NW con controles p_conj=0.057 | Chow sin tendencia p=0.308/0.565
+Guardado

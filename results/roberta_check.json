@@ -1,0 +1,91 @@
+{
+ "n": 1000,
+ "semilla": 42,
+ "pipeline_original": {
+  "dif_max": 5.960464477539062e-07,
+  "dif_media": 1.4903011365926692e-09,
+  "dif_p99": 1.1920928955078125e-07,
+  "dif_por_emocion": {
+   "others": 5.364418029785156e-07,
+   "joy": 5.960464477539062e-07,
+   "sadness": 8.940696716308594e-08,
+   "anger": 3.5762786865234375e-07,
+   "surprise": 1.4901161193847656e-07,
+   "disgust": 1.341104507446289e-07,
+   "fear": 5.960464477539063e-08
+  },
+  "dominante_igual": 1000,
+  "dominante_igual_pct": 100.0,
+  "corr_ira": 0.9999999999999869,
+  "media_ira_nueva": 0.02739292824840959,
+  "media_ira_guardada": 0.027392928454595677,
+  "ejemplos_distintos": []
+ },
+ "segundos_pipeline": 88.55523300170898,
+ "pysentimiento": {
+  "dif_max": 0.9761495706625283,
+  "dif_media": 0.003284258000585916,
+  "dif_p99": 0.2930072011053562,
+  "dif_por_emocion": {
+   "others": 0.9761495706625283,
+   "joy": 0.36043503880500793,
+   "sadness": 0.4080475866794586,
+   "anger": 0.9033462097868323,
+   "surprise": 0.1776566058397293,
+   "disgust": 0.1957465596497059,
+   "fear": 0.2019975557923317
+  },
+  "dominante_igual": 991,
+  "dominante_igual_pct": 99.1,
+  "corr_ira": 0.8644842215499097,
+  "media_ira_nueva": 0.02278842234663898,
+  "media_ira_guardada": 0.027392928454595677,
+  "ejemplos_distintos": [
+   [
+    "No, esta red de los juzgados de violencia sobre la mujer no se puso para evitar que los detenidos por violencia machista se arrojaran al vacío - Maldita.es",
+    "anger",
+    "others"
+   ],
+   [
+    "Un suicidio que dejó a la familia de Micaela Onrrubio sin escuchar la palabra “culpable” - EL PAÍS Uruguay",
+    "others",
+    "sadness"
+   ],
+   [
+    "“Estoy cansada de pasar hambre”: los trabajadores y pensionados del sector público claman por un ingreso suficiente para comer - eldiario.com",
+    "anger",
+    "others"
+   ],
+   [
+    "Cuidado con este vídeo en el que una mujer entrega \"un taco de votos\" en Correos: circula en cada convocatoria electoral, pero es de 2015 - Maldita.es",
+    "anger",
+    "others"
+   ],
+   [
+    "Tres muertos en Murcia y Valencia por el temporal de lluvias - RTVE.es",
+    "others",
+    "sadness"
+   ],
+   [
+    "100 bulos sobre migración y refugio que te pueden intentar colar - Maldita.es",
+    "anger",
+    "others"
+   ],
+   [
+    "No, este vídeo de dos personas teniendo sexo en un andamio no ha sido grabado en Cataluña tras la sentencia del 'procés': ocurrió en Alemania en 2017 tras el G-20 - Maldita.es",
+    "anger",
+    "others"
+   ],
+   [
+    "No, estas imágenes no son de protestas masivas contra el supuesto fraude electoral en las elecciones de Brasil de 2022: circulan desde 2021 - Maldita.es",
+    "anger",
+    "others"
+   ]
+  ]
+ },
+ "versiones": {
+  "transformers": "5.23.0",
+  "torch": "2.15.0+cpu",
+  "pysentimiento": "0.7.3"
+ }
+}

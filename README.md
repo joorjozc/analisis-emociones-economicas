@@ -2,31 +2,13 @@
 
 Tesis doctoral de Jorge José Zamora Cánovas. Universidad Politécnica de Cartagena (UPCT). Directora: Soledad María Martínez María-Dolores.
 
+> **Reproducibilidad.** Todos los resultados que pueden repetirse con los datos publicados se reproducen con dos órdenes: `pip install -r requirements.txt` y `python reproducir.py`. El programa descarga los datos, ejecuta los scripts y compara cada resultado con el publicado. Véase [Reproducir los resultados](#reproducir-los-resultados).
+
 ## Descripción
 
 Este repositorio reúne los datos, el código, los resultados, las figuras y las tablas de la tesis. La investigación estudia cómo el tono emocional de los titulares de la prensa digital española se relaciona con la inflación y con otros indicadores del comportamiento del consumidor entre 2014 y 2024. Su contenido se resume en la Tabla B.2 del Anexo B de la tesis.
 
 **Corpus de análisis:** 309.294 titulares de 1.572 medios de comunicación españoles, publicados entre enero de 2014 y diciembre de 2024 (132 meses) y recopilados con el servicio RSS de búsqueda de Google News.
-
-## Cómo se construyó el corpus
-
-1. **Extracción** (`scripts/extraccion/cod_tesis.R`; versión comentada del Anexo C en `cod_tesis_anexo.R`). Son 159.060 consultas a Google News, que combinan pares de sujeto y evento de seis categorías temáticas con los 132 meses del periodo. La exportación del 3 de diciembre de 2025 tiene 1.092.072 registros.
-2. **Hoja de trabajo.** Los registros se pasaron a una hoja de cálculo, que conserva las primeras 1.048.575 filas (`scripts/corpus/raw_audit.py`).
-3. **Revisión del país de las fuentes.** Se revisaron a mano las 1.870 fuentes con 50 titulares o más (`data/corpus/revision_medios.csv`, Tabla B.1 de la tesis). El corpus solo incluye medios de comunicación españoles.
-4. **Clasificación emocional** con RoBERTuito (`pysentimiento/robertuito-emotion-analysis`, `scripts/clasificacion/full_emotion_analysis.py`). Cada titular recibe siete probabilidades: ira, miedo, alegría, tristeza, sorpresa, asco y otros. Los titulares de medios españoles incorporados tras la revisión se clasificaron con el mismo procedimiento (`scripts/clasificacion/clasificar_omitidos.py`, Anexo B.2). La reproducibilidad se comprobó con una muestra de 1.000 titulares (`roberta_check.py`, Anexo B.3).
-5. **Construcción del corpus y de las series mensuales** (`scripts/corpus/build_v3.py`). Cada titular se data por su fecha de publicación. Las series emocionales se unen con el IPC y sus doce grupos ECOICOP, el ICM, el ICC, el IPI y las variables ficticias de la pandemia (marzo de 2020 a junio de 2021) y de la guerra de Ucrania (desde febrero de 2022).
-
-## Resultados principales
-
-| Hipótesis o pregunta | Resultado |
-|---|---|
-| H1. Tendencia de las emociones negativas | La ira sube un 76,5 % entre 2014 y 2024. La alegría (−24,7 %) y la tristeza (−22,9 %) bajan. |
-| H2. Perfiles emocionales por categoría | Estables. La política concentra la ira, el medioambiente la tristeza y el miedo, el deporte la alegría y la economía es la más neutral. |
-| H3. Relación entre las emociones y el IPC | Bidireccional. Las emociones anticipan el IPC (VAR(6), p < 0,001) y el IPC anticipa las emociones, sobre todo la tristeza y el miedo. La dirección de las emociones al IPC requiere seis rezagos y no se mantiene con el panel fijo de medios. |
-| H4. Quiebres estructurales | Marzo de 2020 y febrero de 2022. El quiebre endógeno cae en diciembre de 2021. |
-| P5. Composición de la colección (pregunta metodológica, sin hipótesis) | La composición no explica la subida de la ira, pero condiciona la relación con los precios. La ira sube con las cuatro definiciones del corpus y con el panel fijo de 236 medios, sobre todo por el cambio de tono dentro de cada medio. La revisión del país de las fuentes reduce su aumento del 105,5 % al 76,5 %. La dirección de las emociones al IPC no se mantiene con el panel fijo con cuatro o seis rezagos (`results/sensibilidad_corpus.json`). |
-
-El cierre de Google News en España (2014-2022) no produce saltos de tono en las fechas de cierre ni de regreso (`results/regimen_google.json`).
 
 ## Reproducir los resultados
 
@@ -60,6 +42,26 @@ No se repiten:
 - la validación con Gemma 3, que requiere Ollama y el modelo `gemma3:4b`;
 - los scripts de la auditoría y la reconstrucción del corpus (`raw_audit.py`, `build_v3.py`, `sensibilidad_corpus.py`, `regimen_google.py`, `clasificar_omitidos.py`, `roberta_check.py` y `trunc_check.py`), que leen archivos intermedios no publicados (véase «Datos intermedios no incluidos»). Sus resultados están en `results/`;
 - las Figuras 6.1, 6.2, 7.11, 7.21 y 7.22 y las tablas, que se elaboraron fuera de los scripts. Sus valores están en `results/`.
+
+## Cómo se construyó el corpus
+
+1. **Extracción** (`scripts/extraccion/cod_tesis.R`; versión comentada del Anexo C en `cod_tesis_anexo.R`). Son 159.060 consultas a Google News, que combinan pares de sujeto y evento de seis categorías temáticas con los 132 meses del periodo. La exportación del 3 de diciembre de 2025 tiene 1.092.072 registros.
+2. **Hoja de trabajo.** Los registros se pasaron a una hoja de cálculo, que conserva las primeras 1.048.575 filas (`scripts/corpus/raw_audit.py`).
+3. **Revisión del país de las fuentes.** Se revisaron a mano las 1.870 fuentes con 50 titulares o más (`data/corpus/revision_medios.csv`, Tabla B.1 de la tesis). El corpus solo incluye medios de comunicación españoles.
+4. **Clasificación emocional** con RoBERTuito (`pysentimiento/robertuito-emotion-analysis`, `scripts/clasificacion/full_emotion_analysis.py`). Cada titular recibe siete probabilidades: ira, miedo, alegría, tristeza, sorpresa, asco y otros. Los titulares de medios españoles incorporados tras la revisión se clasificaron con el mismo procedimiento (`scripts/clasificacion/clasificar_omitidos.py`, Anexo B.2). La reproducibilidad se comprobó con una muestra de 1.000 titulares (`roberta_check.py`, Anexo B.3).
+5. **Construcción del corpus y de las series mensuales** (`scripts/corpus/build_v3.py`). Cada titular se data por su fecha de publicación. Las series emocionales se unen con el IPC y sus doce grupos ECOICOP, el ICM, el ICC, el IPI y las variables ficticias de la pandemia (marzo de 2020 a junio de 2021) y de la guerra de Ucrania (desde febrero de 2022).
+
+## Resultados principales
+
+| Hipótesis o pregunta | Resultado |
+|---|---|
+| H1. Tendencia de las emociones negativas | La ira sube un 76,5 % entre 2014 y 2024. La alegría (−24,7 %) y la tristeza (−22,9 %) bajan. |
+| H2. Perfiles emocionales por categoría | Estables. La política concentra la ira, el medioambiente la tristeza y el miedo, el deporte la alegría y la economía es la más neutral. |
+| H3. Relación entre las emociones y el IPC | Bidireccional. Las emociones anticipan el IPC (VAR(6), p < 0,001) y el IPC anticipa las emociones, sobre todo la tristeza y el miedo. La dirección de las emociones al IPC requiere seis rezagos y no se mantiene con el panel fijo de medios. |
+| H4. Quiebres estructurales | Marzo de 2020 y febrero de 2022. El quiebre endógeno cae en diciembre de 2021. |
+| P5. Composición de la colección (pregunta metodológica, sin hipótesis) | La composición no explica la subida de la ira, pero condiciona la relación con los precios. La ira sube con las cuatro definiciones del corpus y con el panel fijo de 236 medios, sobre todo por el cambio de tono dentro de cada medio. La revisión del país de las fuentes reduce su aumento del 105,5 % al 76,5 %. La dirección de las emociones al IPC no se mantiene con el panel fijo con cuatro o seis rezagos (`results/sensibilidad_corpus.json`). |
+
+El cierre de Google News en España (2014-2022) no produce saltos de tono en las fechas de cierre ni de regreso (`results/regimen_google.json`).
 
 ## Estructura del repositorio
 

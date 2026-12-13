@@ -26,3 +26,7 @@ data/clasificacion/dataset_limpio.parquet
 
 # Carpeta de trabajo de reproducir.py
 reproduccion/
+
+# Descarga del cuaderno explorar_datos.ipynb
+/dataset_emociones_v3.parquet
+*.parcial

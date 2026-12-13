@@ -109,6 +109,7 @@ El cierre de Google News en España (2014-2022) no produce saltos de tono en las
 │   └── validacion_humana/               # Anotación a ciegas de 150 titulares por dos anotadores (ver su README)
 ├── figures/                             # Figuras 6.1-6.2 y 7.1-7.31 y anexo_a/ (Figuras A.1-A.21)
 ├── tables/                              # Tablas 6.1-6.10 y 7.1-7.31
+├── explorar_datos.ipynb                 # Cuaderno para explorar los datos (Google Colab o Jupyter)
 ├── reproducir.py                        # Repite los resultados y los compara con los publicados
 ├── requirements.txt                     # Bibliotecas del análisis
 └── requirements-clasificacion.txt       # Bibliotecas adicionales para clasificar con RoBERTuito
@@ -119,6 +120,19 @@ Las figuras y tablas llevan la numeración de la tesis. Las de los Capítulos 6 
 ## Uso de los datos
 
 Los datos pueden usarse sin repetir el procedimiento completo. Desde Python o R se leen con los enlaces directos de abajo. Con un asistente de inteligencia artificial que lea enlaces o repositorios de GitHub, basta con darle la dirección del repositorio o el enlace del archivo y pedirle el análisis. Las series mensuales son el punto de entrada más sencillo.
+
+### Explorar los datos sin instalar nada
+
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/joorjozc/analisis-emociones-economicas/blob/main/explorar_datos.ipynb)
+
+El cuaderno [`explorar_datos.ipynb`](explorar_datos.ipynb) es un punto de partida para futuras investigaciones con el corpus. Se abre en Google Colab con el botón de arriba (o con Jupyter, desde la carpeta del repositorio), descarga el corpus de la Release y comprueba que coincide con las series publicadas. Ofrece funciones sencillas para:
+
+- ver titulares con su medio, su categoría y su emoción dominante;
+- calcular la serie mensual de una emoción, filtrada por categoría, medio, palabra del titular o fechas, con todos los medios o solo con el panel fijo de 236 medios;
+- comparar una emoción con el IPC, el ICM, el ICC o el IPI;
+- buscar titulares por palabra y seguir su tono año a año.
+
+Es una herramienta de exploración: los contrastes de la tesis se repiten con `reproducir.py`.
 
 | Archivo | Contenido | Formato |
 |---|---|---|

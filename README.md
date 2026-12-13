@@ -18,12 +18,13 @@ Este repositorio reúne los datos, el código, los resultados, las figuras y las
 
 ## Resultados principales
 
-| Hipótesis | Resultado |
+| Hipótesis o pregunta | Resultado |
 |---|---|
 | H1. Tendencia de las emociones negativas | La ira sube un 76,5 % entre 2014 y 2024. La alegría (−24,7 %) y la tristeza (−22,9 %) bajan. |
 | H2. Perfiles emocionales por categoría | Estables. La política concentra la ira, el medioambiente la tristeza y el miedo, el deporte la alegría y la economía es la más neutral. |
 | H3. Relación entre las emociones y el IPC | Bidireccional. Las emociones anticipan el IPC (VAR(6), p < 0,001) y el IPC anticipa las emociones, sobre todo la tristeza y el miedo. La dirección de las emociones al IPC requiere seis rezagos y no se mantiene con el panel fijo de medios. |
 | H4. Quiebres estructurales | Marzo de 2020 y febrero de 2022. El quiebre endógeno cae en diciembre de 2021. |
+| P5. Composición de la colección (pregunta metodológica, sin hipótesis) | La composición no explica la subida de la ira, pero condiciona la relación con los precios. La ira sube con las cuatro definiciones del corpus y con el panel fijo de 236 medios, sobre todo por el cambio de tono dentro de cada medio. La revisión del país de las fuentes reduce su aumento del 105,5 % al 76,5 %. La dirección de las emociones al IPC no se mantiene con el panel fijo con cuatro o seis rezagos (`results/sensibilidad_corpus.json`). |
 
 El cierre de Google News en España (2014-2022) no produce saltos de tono en las fechas de cierre ni de regreso (`results/regimen_google.json`).
 

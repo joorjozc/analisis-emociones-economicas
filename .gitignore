@@ -18,7 +18,7 @@ powerbi/*.pbix
 data/extraccion/*.parte*
 tesis/*.xlsx
 
-# Archivos de más de 100 MB publicados en la Release v1.0 (se descargan aparte)
+# Archivos de más de 100 MB publicados en la Release «Datos-tesis» (se descargan aparte)
 data/extraccion/Dataset.xlsx
 data/extraccion/noticias_completas_20251203.zip
 data/corpus/dataset_emociones_v3.parquet

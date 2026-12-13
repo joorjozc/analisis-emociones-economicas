@@ -33,16 +33,16 @@ El cierre de Google News en España (2014-2022) no produce saltos de tono en las
 ```
 ├── data/
 │   ├── extraccion/                      # Salida de la extracción en R (apartado 6.2)
-│   │   ├── noticias_completas_20251203.zip   # Exportación completa, 1.092.072 registros (CSV comprimido). En la Release v1.0
-│   │   ├── Dataset.xlsx                 # Hoja de trabajo (1.048.575 filas). En la Release v1.0
+│   │   ├── noticias_completas_20251203.zip   # Exportación completa, 1.092.072 registros (CSV comprimido). En la Release «Datos-tesis»
+│   │   ├── Dataset.xlsx                 # Hoja de trabajo (1.048.575 filas). En la Release «Datos-tesis»
 │   │   ├── rds/                         # Bloques de descarga por categoría y año que se conservan (33)
 │   │   └── lexico_afinn.csv             # Léxico AFINN en español que usa el script de R
 │   ├── clasificacion/                   # Clasificación con RoBERTuito (apartado 6.4)
-│   │   ├── dataset_limpio.parquet       # Entrada de la clasificación: 253.886 titulares asignados a España. En la Release v1.0
+│   │   ├── dataset_limpio.parquet       # Entrada de la clasificación: 253.886 titulares asignados a España. En la Release «Datos-tesis»
 │   │   ├── omitidos_clasificados.parquet     # Titulares de fuentes españolas incorporados tras la revisión, clasificados
 │   │   └── bloques_incorporados/        # Bloques intermedios de esa clasificación
 │   ├── corpus/                          # Apartados 6.2.6 y 6.3 y Anexo B.1
-│   │   ├── dataset_emociones_v3.parquet # Corpus de análisis: 309.294 titulares con su enlace y sus siete probabilidades. En la Release v1.0
+│   │   ├── dataset_emociones_v3.parquet # Corpus de análisis: 309.294 titulares con su enlace y sus siete probabilidades. En la Release «Datos-tesis»
 │   │   ├── revision_medios.csv          # Revisión del país de las 1.870 fuentes (Tabla B.1)
 │   │   └── lista_*.txt                  # Listas de fuentes de la revisión
 │   └── series/                          # Apartado 6.5
@@ -87,19 +87,19 @@ Los datos pueden usarse sin repetir el procedimiento completo. Desde Python o R 
 | `data/series/econometric_dataset_global_v3.csv` | Una fila por mes (132, de enero de 2014 a diciembre de 2024; `Fecha` es el primer día del mes). Media mensual de las siete probabilidades (`Ira`, `Miedo`, `Alegría`, `Tristeza`, `Sorpresa`, `Asco`, `Otros`), `n_titulares`, `Negatividad`, IPC general y sus doce grupos ECOICOP, `ICM`, `ICC`, `IPI` y las variables ficticias `D_COVID` y `D_UCRANIA`. | CSV, 59 KB |
 | `data/series/econometric_dataset_by_category_v3.csv` | Las mismas series por categoría temática (6 × 132 filas, columna `categoria`). | CSV, 235 KB |
 | `results/calc_results_v3.json` | Cifras de los Capítulos 6 y 7. | JSON, 69 KB |
-| `data/corpus/dataset_emociones_v3.parquet` | Un titular por fila (309.294): `item_title`, `item_link`, `Medio`, `categoria`, `anio`, `mes_pub`, las siete probabilidades (`anger`, `fear`, `joy`, `sadness`, `surprise`, `disgust`, `others`) y `dominant_emotion`. | Parquet, 163 MB (Release v1.0) |
-| `data/extraccion/noticias_completas_20251203.zip` | Exportación completa de la extracción (1.092.072 registros). | CSV comprimido, 359 MB (Release v1.0) |
+| `data/corpus/dataset_emociones_v3.parquet` | Un titular por fila (309.294): `item_title`, `item_link`, `Medio`, `categoria`, `anio`, `mes_pub`, las siete probabilidades (`anger`, `fear`, `joy`, `sadness`, `surprise`, `disgust`, `others`) y `dominant_emotion`. | Parquet, 163 MB (Release «Datos-tesis») |
+| `data/extraccion/noticias_completas_20251203.zip` | Exportación completa de la extracción (1.092.072 registros). | CSV comprimido, 359 MB (Release «Datos-tesis») |
 
 En el corpus las emociones llevan su nombre en inglés y en las series, en español (`anger` = `Ira`, `fear` = `Miedo`, `joy` = `Alegría`, `sadness` = `Tristeza`, `surprise` = `Sorpresa`, `disgust` = `Asco`, `others` = `Otros`). El ICC tiene dato en 125 de los 132 meses. Los CSV están en UTF-8 con BOM.
 
-**Enlaces directos.** Los archivos del repositorio se descargan desde `raw.githubusercontent.com`. Los cuatro archivos de más de 100 MB (`dataset_emociones_v3.parquet`, `dataset_limpio.parquet`, `noticias_completas_20251203.zip` y `Dataset.xlsx`) no están en el repositorio, porque GitHub no admite archivos de ese tamaño, y se descargan de la [Release v1.0](https://github.com/joorjozc/analisis-emociones-economicas/releases/tag/v1.0).
+**Enlaces directos.** Los archivos del repositorio se descargan desde `raw.githubusercontent.com`. Los cuatro archivos de más de 100 MB (`dataset_emociones_v3.parquet`, `dataset_limpio.parquet`, `noticias_completas_20251203.zip` y `Dataset.xlsx`) no están en el repositorio, porque GitHub no admite archivos de ese tamaño, y se descargan de la [Release «Datos-tesis»](https://github.com/joorjozc/analisis-emociones-economicas/releases/tag/Datos-tesis).
 
 ```
 https://raw.githubusercontent.com/joorjozc/analisis-emociones-economicas/main/data/series/econometric_dataset_global_v3.csv
 https://raw.githubusercontent.com/joorjozc/analisis-emociones-economicas/main/data/series/econometric_dataset_by_category_v3.csv
 https://raw.githubusercontent.com/joorjozc/analisis-emociones-economicas/main/results/calc_results_v3.json
-https://github.com/joorjozc/analisis-emociones-economicas/releases/download/v1.0/dataset_emociones_v3.parquet
-https://github.com/joorjozc/analisis-emociones-economicas/releases/download/v1.0/noticias_completas_20251203.zip
+https://github.com/joorjozc/analisis-emociones-economicas/releases/download/Datos-tesis/dataset_emociones_v3.parquet
+https://github.com/joorjozc/analisis-emociones-economicas/releases/download/Datos-tesis/noticias_completas_20251203.zip
 ```
 
 Python (pandas y pyarrow):
@@ -107,7 +107,7 @@ Python (pandas y pyarrow):
 ```python
 import pandas as pd
 raw = "https://raw.githubusercontent.com/joorjozc/analisis-emociones-economicas/main/"
-release = "https://github.com/joorjozc/analisis-emociones-economicas/releases/download/v1.0/"
+release = "https://github.com/joorjozc/analisis-emociones-economicas/releases/download/Datos-tesis/"
 series = pd.read_csv(raw + "data/series/econometric_dataset_global_v3.csv", parse_dates=["Fecha"], encoding="utf-8-sig")
 corpus = pd.read_parquet(release + "dataset_emociones_v3.parquet")
 ```
@@ -173,7 +173,7 @@ No se publican tres archivos intermedios de la construcción del corpus: la hoja
 
 ## Requisitos
 
-Python 3.12 y las bibliotecas de `requirements.txt`. La extracción requiere R con los paquetes tidyRSS, dplyr, stringr, tidytext, openxlsx y httr. Los cuatro archivos de datos de más de 100 MB se publican en la Release v1.0.
+Python 3.12 y las bibliotecas de `requirements.txt`. La extracción requiere R con los paquetes tidyRSS, dplyr, stringr, tidytext, openxlsx y httr. Los cuatro archivos de datos de más de 100 MB se publican en la Release «Datos-tesis».
 
 ## Fuentes de datos
 

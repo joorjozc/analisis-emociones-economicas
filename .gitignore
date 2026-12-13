@@ -23,3 +23,6 @@ data/extraccion/Dataset.xlsx
 data/extraccion/noticias_completas_20251203.zip
 data/corpus/dataset_emociones_v3.parquet
 data/clasificacion/dataset_limpio.parquet
+
+# Carpeta de trabajo de reproducir.py
+reproduccion/

@@ -1,3 +1,4 @@
+# Análisis, figuras y reproducción de los resultados (python reproducir.py)
 pandas
 numpy
 scipy
@@ -8,6 +9,4 @@ openpyxl
 matplotlib
 seaborn
 scikit-learn
-transformers==5.23.0
-torch==2.15.0
-pysentimiento==0.7.3
+pillow

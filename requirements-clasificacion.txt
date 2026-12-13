@@ -1,0 +1,5 @@
+# Solo para volver a clasificar titulares con RoBERTuito (scripts/clasificacion/full_emotion_analysis.py).
+# No hace falta para reproducir los resultados. Instalar además de requirements.txt.
+transformers==5.23.0
+torch==2.15.0
+pysentimiento==0.7.3

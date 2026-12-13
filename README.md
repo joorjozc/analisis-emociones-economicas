@@ -28,6 +28,39 @@ Este repositorio reúne los datos, el código, los resultados, las figuras y las
 
 El cierre de Google News en España (2014-2022) no produce saltos de tono en las fechas de cierre ni de regreso (`results/regimen_google.json`).
 
+## Reproducir los resultados
+
+Con Python 3.12 o posterior:
+
+```bash
+git clone https://github.com/joorjozc/analisis-emociones-economicas.git
+cd analisis-emociones-economicas
+pip install -r requirements.txt
+python reproducir.py
+```
+
+`reproducir.py` descarga de la Release «Datos-tesis» los dos archivos que necesita (el corpus y la extracción en bruto, unos 500 MB) y comprueba su huella sha256. Después monta en la carpeta `reproduccion/` la estructura de carpetas del equipo original, ejecuta los scripts y compara cada resultado con el publicado. Tarda unos cinco minutos y deja el resumen en `reproduccion/informe_reproduccion.md`. Los scripts de `scripts/` no se modifican, porque se publican tal como se ejecutaron (Anexo B): `reproducir.py` trabaja con copias en las que solo cambia la ruta de la carpeta.
+
+| Resultado | Scripts |
+|---|---|
+| Revisión del país de las fuentes (Tabla B.1) | `revision_medios.py` |
+| Fechas y consultas de la extracción | `extraccion_check.py`, `extraccion_consultas.py` |
+| Cifras de los Capítulos 6 y 7 y su comprobación a mano | `calc.py`, `calc_extra.py`, `verify.py` |
+| Estabilidad del ARIMAX del IPI | `estabilidad_ipi.py` |
+| Validación con los anotadores humanos (Tabla 7.29) | `_score_validation_v2.py` |
+| Figuras 7.1 a 7.10, 7.12 a 7.20 y 7.23 a 7.31 | `figuras_v3.py` |
+| Figuras A.1 a A.21 | `refit.py` y `figuras_anexo_a.py` |
+
+Los resultados coinciden con los publicados salvo en los modelos ARIMAX, cuya estimación depende del optimizador numérico (apartado 7.5.2 de la tesis). Pueden cambiar algunos coeficientes y valores ajustados, pero no los coeficientes que superan la corrección de Benjamini y Hochberg. El informe detalla las diferencias.
+
+No se repiten:
+
+- la extracción en R, que consistió en 159.060 consultas a Google News cuyo resultado cambia con el tiempo;
+- la clasificación con RoBERTuito, que requiere `pip install -r requirements-clasificacion.txt` y varias horas de cálculo;
+- la validación con Gemma 3, que requiere Ollama y el modelo `gemma3:4b`;
+- los scripts de la auditoría y la reconstrucción del corpus (`raw_audit.py`, `build_v3.py`, `sensibilidad_corpus.py`, `regimen_google.py`, `clasificar_omitidos.py`, `roberta_check.py` y `trunc_check.py`), que leen archivos intermedios no publicados (véase «Datos intermedios no incluidos»). Sus resultados están en `results/`;
+- las Figuras 6.1, 6.2, 7.11, 7.21 y 7.22 y las tablas, que se elaboraron fuera de los scripts. Sus valores están en `results/`.
+
 ## Estructura del repositorio
 
 ```
@@ -73,7 +106,10 @@ El cierre de Google News en España (2014-2022) no produce saltos de tono en las
 │   ├── validacion_gemma/                # Gemma 3 sobre 2.000 titulares: resultados por titular y resumen
 │   └── validacion_humana/               # Anotación a ciegas de 150 titulares por dos anotadores (ver su README)
 ├── figures/                             # Figuras 6.1-6.2 y 7.1-7.31 y anexo_a/ (Figuras A.1-A.21)
-└── tables/                              # Tablas 6.1-6.10 y 7.1-7.31
+├── tables/                              # Tablas 6.1-6.10 y 7.1-7.31
+├── reproducir.py                        # Repite los resultados y los compara con los publicados
+├── requirements.txt                     # Bibliotecas del análisis
+└── requirements-clasificacion.txt       # Bibliotecas adicionales para clasificar con RoBERTuito
 ```
 
 Las figuras y tablas llevan la numeración de la tesis. Las de los Capítulos 6 y 7 son las mismas imágenes que figuran en el documento maquetado.
@@ -123,6 +159,8 @@ Para repetir los cálculos con el repositorio clonado, los cuatro archivos de la
 
 ## Orden de ejecución
 
+Orden en que se ejecutaron originalmente los scripts. Para repetir los resultados basta con `python reproducir.py`.
+
 ```bash
 Rscript scripts/extraccion/cod_tesis.R           # Extracción (no conviene relanzarla: son 159.060 consultas)
 python scripts/clasificacion/full_emotion_analysis.py # Clasificación con RoBERTuito
@@ -146,7 +184,7 @@ python results/validacion_humana/_score_validation_v2.py              # Métrica
 
 ## Rutas
 
-Los scripts se publican tal como se ejecutaron, salvo la ruta de la carpeta de trabajo, que se sustituye por una genérica (`C:\ruta\a\su\carpeta`) y debe ajustarse antes de volver a ejecutarlos (variables `ROOT`, `D`, `HERE` y similares). La correspondencia con las carpetas de este repositorio es la siguiente.
+Los scripts se publican tal como se ejecutaron, salvo la ruta de la carpeta de trabajo, que se sustituye por una genérica (`C:\ruta\a\su\carpeta`) y debe ajustarse antes de volver a ejecutarlos (variables `ROOT`, `D`, `HERE` y similares). La correspondencia con las carpetas de este repositorio es la siguiente. `reproducir.py` monta esta estructura automáticamente.
 
 | Ruta original | En el repositorio |
 |---|---|
@@ -173,7 +211,7 @@ No se publican tres archivos intermedios de la construcción del corpus: la hoja
 
 ## Requisitos
 
-Python 3.12 y las bibliotecas de `requirements.txt`. La extracción requiere R con los paquetes tidyRSS, dplyr, stringr, tidytext, openxlsx y httr. Los cuatro archivos de datos de más de 100 MB se publican en la Release «Datos-tesis».
+Python 3.12 o posterior y las bibliotecas de `requirements.txt`. Para volver a clasificar titulares con RoBERTuito hacen falta, además, las de `requirements-clasificacion.txt`. La extracción requiere R con los paquetes tidyRSS, dplyr, stringr, tidytext, openxlsx y httr. Los cuatro archivos de datos de más de 100 MB se publican en la Release «Datos-tesis».
 
 ## Fuentes de datos
 

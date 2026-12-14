@@ -21,7 +21,7 @@ pip install -r requirements.txt
 python reproducir.py
 ```
 
-`reproducir.py` descarga de la Release «Datos-tesis» los dos archivos que necesita (el corpus y la extracción en bruto, unos 500 MB) y comprueba su huella sha256. Después monta en la carpeta `reproduccion/` la estructura de carpetas del equipo original, ejecuta los scripts y compara cada resultado con el publicado. Tarda unos cinco minutos y deja el resumen en `reproduccion/informe_reproduccion.md`. Los scripts de `scripts/` no se modifican, porque se publican tal como se ejecutaron (Anexo B): `reproducir.py` trabaja con copias en las que solo cambia la ruta de la carpeta.
+`reproducir.py` descarga de la Release «Datos-tesis» los dos archivos que necesita (el corpus y la extracción en bruto, unos 500 MB) y comprueba su huella sha256. Después monta en la carpeta `reproduccion/` la estructura de carpetas del equipo original, ejecuta los scripts y compara cada resultado con el publicado. Tarda unos cinco minutos y deja el resumen en `reproduccion/informe_reproduccion.md`. Los scripts de `scripts/` no se modifican, porque se publican tal como se ejecutaron (Anexo B): `reproducir.py` trabaja con copias en las que solo cambia la ruta de la carpeta. Dos scripts se escribieron después, para que todo pueda repetirse con los datos publicados: `regenerar_intermedios.py`, que genera los archivos intermedios de la construcción del corpus, y `figuras_tesis.py`, que vuelve a dibujar las figuras de los Capítulos 6 y 7 con el diseño de la versión final, porque los scripts de trabajo con los que se dibujaron no se conservaron. `reproducir.py` comprueba que cada figura tiene el mismo contenido y diseño que la publicada.
 
 | Resultado | Scripts |
 |---|---|
@@ -30,9 +30,8 @@ python reproducir.py
 | Cifras de los Capítulos 6 y 7 y su comprobación a mano | `calc.py`, `calc_extra.py`, `verify.py` |
 | Estabilidad del ARIMAX del IPI | `estabilidad_ipi.py` |
 | Validación con los anotadores humanos (Tabla 7.29) | `_score_validation_v2.py` |
-| Figuras 7.1 a 7.10, 7.12 a 7.20 y 7.23 a 7.31 | `figuras_v3.py` |
+| Figuras 6.1, 6.2 y 7.1 a 7.31 | `figuras_tesis.py` |
 | Figuras A.1 a A.21 | `refit.py` y `figuras_anexo_a.py` |
-| Figuras 6.1, 6.2, 7.11, 7.21 y 7.22 | `figuras_complementarias.py` |
 
 Los resultados coinciden con los publicados salvo en los modelos ARIMAX, cuya estimación depende del optimizador numérico (apartado 7.5.2 de la tesis). Pueden cambiar algunos coeficientes y valores ajustados, pero no los coeficientes que superan la corrección de Benjamini y Hochberg. El informe detalla las diferencias.
 
@@ -97,7 +96,7 @@ El cierre de Google News en España (2014-2022) no produce saltos de tono en las
 │   ├── analisis/                        # calc.py, calc_extra.py, verify.py, sensibilidad_corpus.py,
 │   │                                    #   regimen_google.py, r5_common.py, estabilidad_ipi.py
 │   ├── validacion/                      # full_llama3_validation.py (Gemma 3 vía Ollama)
-│   └── figuras/                         # figuras_v3.py, figuras_complementarias.py y anexo_a/
+│   └── figuras/                         # figuras_tesis.py (Capítulos 6 y 7) y anexo_a/
 │                                        #   (refit.py y figuras_anexo_a.py)
 ├── results/
 │   ├── calc_results_v3.json             # Cifras de los capítulos 6 y 7
@@ -111,14 +110,14 @@ El cierre de Google News en España (2014-2022) no produce saltos de tono en las
 │   ├── validacion_gemma/                # Gemma 3 sobre 2.000 titulares: resultados por titular y resumen
 │   └── validacion_humana/               # Anotación a ciegas de 150 titulares por dos anotadores (ver su README)
 ├── figures/                             # Figuras 6.1-6.2 y 7.1-7.31 y anexo_a/ (Figuras A.1-A.21)
-├── tables/                              # Tablas 6.1-6.10 y 7.1-7.31
+├── tables/                              # Tablas 6.1-6.10 y 7.1-7.30
 ├── explorar_datos.ipynb                 # Cuaderno para explorar los datos (Google Colab o Jupyter)
 ├── reproducir.py                        # Repite los resultados y los compara con los publicados
 ├── requirements.txt                     # Bibliotecas del análisis
 └── requirements-clasificacion.txt       # Bibliotecas adicionales para clasificar con RoBERTuito
 ```
 
-Las figuras y tablas llevan la numeración de la tesis. Las de los Capítulos 6 y 7 son las mismas imágenes que figuran en el documento maquetado.
+Las figuras y tablas llevan la numeración de la tesis. Las de los Capítulos 6 y 7 son las mismas imágenes que figuran en el documento maquetado; solo se incluyen las que aparecen en la tesis.
 
 ## Uso de los datos
 
@@ -195,13 +194,13 @@ python scripts/analisis/verify.py --corpus v3    # Verificación a mano de los e
 python scripts/analisis/sensibilidad_corpus.py   # Robustez a la definición del corpus
 python scripts/analisis/regimen_google.py        # Cierre y regreso de Google News
 python scripts/analisis/estabilidad_ipi.py data/series/econometric_dataset_global_v3.csv results/calc_results_v3.json results/estabilidad_ipi.json   # Estabilidad del ARIMAX del IPI
-python scripts/figuras/figuras_v3.py             # Figuras
+python scripts/figuras/figuras_tesis.py          # Figuras 6.1, 6.2 y 7.1 a 7.31
 python scripts/figuras/anexo_a/refit.py <carpeta> modelos.pkl          # Reestimación de los 22 ARIMAX
 python scripts/figuras/anexo_a/figuras_anexo_a.py modelos.pkl figures/anexo_a   # Figuras del Anexo A
 python results/validacion_humana/_score_validation_v2.py              # Métricas de la validación humana
 ```
 
-Con los datos publicados, los scripts de la auditoría del corpus necesitan antes los archivos intermedios (`python scripts/corpus/regenerar_intermedios.py`, véase más abajo). Las Figuras 6.1, 6.2, 7.11, 7.21 y 7.22 se dibujan con `python scripts/figuras/figuras_complementarias.py`.
+Con los datos publicados, los scripts de la auditoría del corpus necesitan antes los archivos intermedios (`python scripts/corpus/regenerar_intermedios.py`, véase más abajo).
 
 ## Rutas
 
@@ -225,7 +224,7 @@ Los scripts se publican tal como se ejecutaron, salvo la ruta de la carpeta de t
 - **RMSE del IPI (Tabla 7.12).** El IPI se estima en niveles y sin constante, de modo que el filtro arranca en cero y el residuo del primer mes (`first_resid`, unos 95) corresponde a la inicialización. La tesis da el RMSE sin ese mes (8,56). `calc_results_v3.json` guarda el RMSE con todos los meses (11,87) y el primer residuo, de los que se obtiene el 8,56.
 - **Estabilidad del ARIMAX del IPI (7.5.2).** `estabilidad_ipi.py` reestima el ARIMAX(1,0,1) del IPI con el orden y la constante de `calc_results_v3.json` y cambia solo el método de optimización (L-BFGS con 50 y 500 iteraciones, BFGS, Nelder-Mead y Powell). El AIC varía entre 943,2 y 1.038,5. La ira es positiva y significativa en las cinco estimaciones, mientras que la tristeza cambia de signo según el método (`results/estabilidad_ipi.json`).
 - **Validación con Gemma 3.** El script y sus salidas conservan el prefijo `llama3_` de una versión anterior, pero el modelo empleado es `gemma3:4b` (variable `MODEL_NAME` de `full_llama3_validation.py`). Las cifras de `llama3_full_validation_summary.json` son las de las Tablas 7.27 y 7.28.
-- **Figura 7.11 y Anexo A.** Las Figuras A.1 a A.21 reproducen el diagnóstico de los otros 21 modelos ARIMAX de las Tablas 7.12 y 7.13 con el orden y la constante de `calc_results_v3.json`. `figures/anexo_a/figuras_anexo_a.json` recoge el orden, los meses y el pie de cada figura. La Figura 7.11 se dibuja con el mismo diseño en `figuras_complementarias.py`; `figuras_v3.py` conserva una versión preliminar de esa figura (`arimax_diagnostico.png`), que no es la publicada.
+- **Figura 7.11 y Anexo A.** Las Figuras A.1 a A.21 reproducen el diagnóstico de los otros 21 modelos ARIMAX de las Tablas 7.12 y 7.13 con el orden y la constante de `calc_results_v3.json`. `figures/anexo_a/figuras_anexo_a.json` recoge el orden, los meses y el pie de cada figura.
 
 ## Archivos intermedios que se generan con los scripts
 

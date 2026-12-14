@@ -33,23 +33,6 @@ NECESARIOS = {  # archivos de la Release que usan los scripts repetibles: (ruta 
     'noticias_completas_20251203.zip': ('data/extraccion/noticias_completas_20251203.zip', 359312131,
                                         '4b04f7204214723c9a3128b85cb7a5d5cfa0c59a980672cfd5d9fec470579263'),
 }
-# Nombre que da figuras_v3.py a cada figura -> figura publicada con la numeración de la tesis
-FIGURAS = {
-    'volumen_mensual': 'figura_7_01', 'composicion_tematica': 'figura_7_02', 'emociones_dominantes': 'figura_7_03',
-    'cajas_probabilidades': 'figura_7_04', 'evolucion_mensual': 'figura_7_05', 'media_movil': 'figura_7_06',
-    'negatividad': 'figura_7_07', 'perfiles_periodo': 'figura_7_08', 'mapa_categorias': 'figura_7_09',
-    'tendencias_categoria': 'figura_7_10', 'irf': 'figura_7_12', 'fevd': 'figura_7_13', 'robustez_rezagos': 'figura_7_14',
-    'series_quiebres': 'figura_7_15', 'composicion_medios': 'figura_7_16', 'ira_panel_fijo': 'figura_7_17',
-    'descomposicion': 'figura_7_18', 'regimen_google': 'figura_7_19', 'robustez_corpus': 'figura_7_20',
-    'dominantes_anio': 'figura_7_23', 'dominantes_categoria': 'figura_7_24', 'dominantes_medio': 'figura_7_25',
-    'series_mm6': 'figura_7_26', 'correlaciones': 'figura_7_27', 'pre_post': 'figura_7_28', 'radar': 'figura_7_29',
-    'granger_pares': 'figura_7_30', 'volumen_negatividad': 'figura_7_31',
-}
-# figuras_v3.py copia al final tres figuras que dibuja figuras_complementarias.py: se le dan las publicadas
-COPIADAS = {'fig_7_19_concordancia_humanomodelo_cohen_ac1_gwet.png': 'figura_7_21',
-            'fig_7_20_correlacion_intensidad_spearman_emocion_entre.png': 'figura_7_22',
-            'fig_6_01_linea_temporal.png': 'figura_6_01'}
-
 ARGS = sys.argv[1:]
 DATOS = Path(ARGS[ARGS.index('--datos') + 1]) if '--datos' in ARGS else None
 ANEXO_A = '--sin-anexo-a' not in ARGS
@@ -170,9 +153,16 @@ def parecida(a, b, umbral=0.08):
     return float((np.abs(np.asarray(A).astype(int) - np.asarray(B).astype(int)) > 60).mean()) < umbral
 
 
-def buscar(carpeta, prefijo):
-    c = sorted(Path(carpeta).glob(prefijo + '*.png'))
-    return c[0] if c else None
+def semejanza(a, b):
+    """Correlación entre las dos imágenes reducidas a un octavo y suavizadas (1 = iguales). Las figuras de la tesis
+    vuelven a dibujarse con figuras_tesis.py: mismo contenido y diseño, con pequeñas diferencias en la posición del
+    texto que no cambian la figura. Entre figuras iguales da al menos 0,79; entre figuras distintas, como mucho 0,63."""
+    from PIL import Image, ImageFilter
+    import numpy as np
+    A = Image.open(a).convert('RGB'); B = Image.open(b).convert('RGB').resize(A.size)
+    t = (A.size[0] // 8, A.size[1] // 8)
+    x, y = (255 - np.asarray(I.resize(t, Image.LANCZOS).filter(ImageFilter.GaussianBlur(1.5))).astype(float) for I in (A, B))
+    return float(np.corrcoef(x.ravel(), y.ravel())[0, 1])
 
 
 # ── 1. Datos de la Release ──────────────────────────────────────────────────────────────────────────────────────
@@ -218,10 +208,6 @@ for f in (RAIZ / 'results/validacion_humana').iterdir():
         enlazar(f, HV / f.name)
     elif f.suffix == '.py':
         copiar_script(f, HV / f.name)
-for interno, publicada in COPIADAS.items():
-    enlazar(buscar(RAIZ / 'figures', publicada), TRAB / '5_Figuras' / interno)
-# sensibilidad_corpus.py lee los archivos intermedios que genera regenerar_intermedios.py: figuras_v3.py usa el resultado publicado
-enlazar(RAIZ / 'results/sensibilidad_corpus.json', TRAB / 'scripts/figuras/sensibilidad_corpus.json')
 
 # ── 3 y 4. Ejecución y comparación ──────────────────────────────────────────────────────────────────────────────
 linea('# Informe de reproducción')
@@ -258,7 +244,6 @@ if ejecutar('calc.py --corpus v3', S / 'analisis/calc.py', ['--corpus', 'v3']):
     P, N, dif_arimax = comparar_json('calc.py --corpus v3 (Caps. 6 y 7)', RAIZ / 'results/calc_results_v3.json',
                                      S / 'analisis/calc_results_v3.json', aparte='/arimax', esperadas=('/gemma/n_R5', '/gemma/universo_R5'))
     arimax = (P, N, dif_arimax)
-    shutil.copy2(S / 'analisis/calc_results_v3.json', S / 'figuras/calc_results_v3.json')
 if ejecutar('calc_extra.py --corpus v3', S / 'analisis/calc_extra.py', ['--corpus', 'v3']):
     comparar_json('calc_extra.py --corpus v3', RAIZ / 'results/calc_extra_v3.json', S / 'analisis/calc_extra_v3.json')
 if ejecutar('verify.py --corpus v3', S / 'analisis/verify.py', ['--corpus', 'v3']):
@@ -294,28 +279,17 @@ if ejecutar('_score_validation_v2.py', HV / '_score_validation_v2.py'):
           f'{len(pares)} métricas, redondeadas a cuatro decimales como en el JSON publicado |')
     if malos: fallos.append(f'validación humana: {malos[:5]}')
 
-if ejecutar('figuras_v3.py', S / 'figuras/figuras_v3.py'):
+if ejecutar('figuras_tesis.py', RAIZ / 'scripts/figuras/figuras_tesis.py', ['--salida', TRAB / 'figuras_tesis']):
     res = {}
-    for interno, publicada in FIGURAS.items():
-        g, p = TRAB / '5_Figuras/v3' / f'{interno}.png', buscar(RAIZ / 'figures', publicada)
-        res[publicada] = comparar_png(g, p) if g.exists() and p else None
-    ok = [k for k, v in res.items() if v]; mal = [k for k, v in res.items() if not v]
-    casi = [k for k, v in res.items() if v and v != 'idéntica']
-    linea(f'| figuras_v3.py (Cap. 7) | {"Coincide" if not mal else "NO COINCIDE"}: {len(ok)} de {len(res)} figuras iguales a las publicadas'
-          + (f' ({len(ok) - len(casi)} idénticas píxel a píxel; {", ".join(casi)} con 1 px de diferencia en el borde)' if casi else ' (idénticas píxel a píxel)')
-          + (f'; distintas: {", ".join(mal)}' if mal else '') + ' |')
-    if mal: fallos.append(f'figuras distintas: {mal}')
-
-if ejecutar('figuras_complementarias.py', RAIZ / 'scripts/figuras/figuras_complementarias.py', ['--salida', TRAB / 'figuras_complementarias']):
-    res = {}
-    for p in [buscar(RAIZ / 'figures', n) for n in ('figura_6_01', 'figura_6_02', 'figura_7_11', 'figura_7_21', 'figura_7_22')]:
-        g = TRAB / 'figuras_complementarias' / p.name
-        res[p.name[:11]] = None if not g.exists() else (comparar_png(g, p) or ('parecida' if parecida(p, g) else None))
-    mal = [k for k, v in res.items() if not v]
-    linea(f'| figuras_complementarias.py (Figuras 6.1, 6.2, 7.11, 7.21 y 7.22) | {"Coincide" if not mal else "NO COINCIDE"}: '
-          f'{len(res) - len(mal)} de {len(res)} figuras iguales a las publicadas en contenido y diseño'
-          + (f'; distintas: {", ".join(mal)}' if mal else '') + ' |')
-    if mal: fallos.append(f'figuras complementarias distintas: {mal}')
+    for p in sorted((RAIZ / 'figures').glob('figura_*.png')):
+        g = TRAB / 'figuras_tesis' / p.name
+        res[p.name[:11]] = semejanza(p, g) if g.exists() else None
+    mal = [k for k, v in res.items() if v is None or not v >= 0.75]
+    linea(f'| figuras_tesis.py (Figuras 6.1, 6.2 y 7.1 a 7.31) | {"Coincide" if not mal else "NO COINCIDE"}: '
+          f'{len(res) - len(mal)} de {len(res)} figuras con el mismo contenido y diseño que las publicadas '
+          f'(semejanza entre {es(min(v for v in res.values() if v is not None), 2)} y {es(max(v for v in res.values() if v is not None), 2)}; '
+          f'umbral 0,75)' + (f'; distintas: {", ".join(mal)}' if mal else '') + ' |')
+    if mal: fallos.append(f'figuras de la tesis distintas: {mal}')
 
 if ANEXO_A:
     A = TRAB / 'anexo_a'

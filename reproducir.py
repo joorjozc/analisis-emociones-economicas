@@ -45,7 +45,7 @@ FIGURAS = {
     'series_mm6': 'figura_7_26', 'correlaciones': 'figura_7_27', 'pre_post': 'figura_7_28', 'radar': 'figura_7_29',
     'granger_pares': 'figura_7_30', 'volumen_negatividad': 'figura_7_31',
 }
-# figuras_v3.py copia al final tres figuras que no genera (se hicieron fuera de los scripts): se le dan las publicadas
+# figuras_v3.py copia al final tres figuras que dibuja figuras_complementarias.py: se le dan las publicadas
 COPIADAS = {'fig_7_19_concordancia_humanomodelo_cohen_ac1_gwet.png': 'figura_7_21',
             'fig_7_20_correlacion_intensidad_spearman_emocion_entre.png': 'figura_7_22',
             'fig_6_01_linea_temporal.png': 'figura_6_01'}
@@ -220,7 +220,7 @@ for f in (RAIZ / 'results/validacion_humana').iterdir():
         copiar_script(f, HV / f.name)
 for interno, publicada in COPIADAS.items():
     enlazar(buscar(RAIZ / 'figures', publicada), TRAB / '5_Figuras' / interno)
-# sensibilidad_corpus.py no puede repetirse (necesita archivos intermedios no publicados): figuras_v3.py usa el publicado
+# sensibilidad_corpus.py lee los archivos intermedios que genera regenerar_intermedios.py: figuras_v3.py usa el resultado publicado
 enlazar(RAIZ / 'results/sensibilidad_corpus.json', TRAB / 'scripts/figuras/sensibilidad_corpus.json')
 
 # ── 3 y 4. Ejecución y comparación ──────────────────────────────────────────────────────────────────────────────
@@ -254,7 +254,7 @@ for nombre, script, salida in [('extraccion_check.py', 'corpus/extraccion_check.
 
 arimax = None
 if ejecutar('calc.py --corpus v3', S / 'analisis/calc.py', ['--corpus', 'v3']):
-    # gemma/n_R5 y gemma/universo_R5 necesitan el parquet original, que no se publica (dato opcional de calc.py)
+    # gemma/n_R5 y gemma/universo_R5 leen dataset_emociones.parquet, que genera regenerar_intermedios.py (dato opcional de calc.py)
     P, N, dif_arimax = comparar_json('calc.py --corpus v3 (Caps. 6 y 7)', RAIZ / 'results/calc_results_v3.json',
                                      S / 'analisis/calc_results_v3.json', aparte='/arimax', esperadas=('/gemma/n_R5', '/gemma/universo_R5'))
     arimax = (P, N, dif_arimax)
@@ -306,6 +306,17 @@ if ejecutar('figuras_v3.py', S / 'figuras/figuras_v3.py'):
           + (f'; distintas: {", ".join(mal)}' if mal else '') + ' |')
     if mal: fallos.append(f'figuras distintas: {mal}')
 
+if ejecutar('figuras_complementarias.py', RAIZ / 'scripts/figuras/figuras_complementarias.py', ['--salida', TRAB / 'figuras_complementarias']):
+    res = {}
+    for p in [buscar(RAIZ / 'figures', n) for n in ('figura_6_01', 'figura_6_02', 'figura_7_11', 'figura_7_21', 'figura_7_22')]:
+        g = TRAB / 'figuras_complementarias' / p.name
+        res[p.name[:11]] = None if not g.exists() else (comparar_png(g, p) or ('parecida' if parecida(p, g) else None))
+    mal = [k for k, v in res.items() if not v]
+    linea(f'| figuras_complementarias.py (Figuras 6.1, 6.2, 7.11, 7.21 y 7.22) | {"Coincide" if not mal else "NO COINCIDE"}: '
+          f'{len(res) - len(mal)} de {len(res)} figuras iguales a las publicadas en contenido y diseño'
+          + (f'; distintas: {", ".join(mal)}' if mal else '') + ' |')
+    if mal: fallos.append(f'figuras complementarias distintas: {mal}')
+
 if ANEXO_A:
     A = TRAB / 'anexo_a'
     for f in ('econometric_dataset_global_v3.csv', 'econometric_dataset_by_category_v3.csv'):
@@ -347,10 +358,10 @@ if arimax:
         fallos.append('los coeficientes ARIMAX que superan Benjamini y Hochberg no coinciden')
 
 linea()
-linea('**No se repiten** (véase el README): la extracción en R (159.060 consultas a Google News), la clasificación con '
+linea('**Se ejecutan aparte** (véase el README): la extracción en R (159.060 consultas a Google News), la clasificación con '
       'RoBERTuito (`requirements-clasificacion.txt`, horas de cálculo), la validación con Gemma 3 (requiere Ollama) y los '
-      'scripts de la auditoría del corpus, que leen archivos intermedios no publicados. Las Figuras 6.1, 6.2, 7.11, 7.21 y '
-      '7.22 y las tablas se elaboraron fuera de los scripts; sus valores están en `results/`.')
+      'scripts de la auditoría del corpus, que leen los tres archivos intermedios que genera '
+      '`scripts/corpus/regenerar_intermedios.py`. Los valores de las tablas están en `results/`.')
 linea()
 linea('**Resultado: TODO COINCIDE.**' if not fallos else '**Resultado: HAY DIFERENCIAS.**\n\n' + '\n'.join(f'- {f}' for f in fallos))
 (TRAB / 'informe_reproduccion.md').write_text('\n'.join(informe) + '\n', encoding='utf-8')

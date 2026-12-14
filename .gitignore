@@ -30,3 +30,6 @@ reproduccion/
 # Descarga del cuaderno explorar_datos.ipynb
 /dataset_emociones_v3.parquet
 *.parcial
+
+# Archivos intermedios que genera scripts/corpus/regenerar_intermedios.py
+data/intermedios/

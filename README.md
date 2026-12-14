@@ -32,16 +32,18 @@ python reproducir.py
 | Validación con los anotadores humanos (Tabla 7.29) | `_score_validation_v2.py` |
 | Figuras 7.1 a 7.10, 7.12 a 7.20 y 7.23 a 7.31 | `figuras_v3.py` |
 | Figuras A.1 a A.21 | `refit.py` y `figuras_anexo_a.py` |
+| Figuras 6.1, 6.2, 7.11, 7.21 y 7.22 | `figuras_complementarias.py` |
 
 Los resultados coinciden con los publicados salvo en los modelos ARIMAX, cuya estimación depende del optimizador numérico (apartado 7.5.2 de la tesis). Pueden cambiar algunos coeficientes y valores ajustados, pero no los coeficientes que superan la corrección de Benjamini y Hochberg. El informe detalla las diferencias.
 
-No se repiten:
+Se ejecutan aparte:
 
 - la extracción en R, que consistió en 159.060 consultas a Google News cuyo resultado cambia con el tiempo;
 - la clasificación con RoBERTuito, que requiere `pip install -r requirements-clasificacion.txt` y varias horas de cálculo;
 - la validación con Gemma 3, que requiere Ollama y el modelo `gemma3:4b`;
-- los scripts de la auditoría y la reconstrucción del corpus (`raw_audit.py`, `build_v3.py`, `sensibilidad_corpus.py`, `regimen_google.py`, `clasificar_omitidos.py`, `roberta_check.py` y `trunc_check.py`), que leen archivos intermedios no publicados (véase «Datos intermedios no incluidos»). Sus resultados están en `results/`;
-- las Figuras 6.1, 6.2, 7.11, 7.21 y 7.22 y las tablas, que se elaboraron fuera de los scripts. Sus valores están en `results/`.
+- los scripts de la auditoría y la reconstrucción del corpus (`raw_audit.py`, `build_v3.py`, `sensibilidad_corpus.py`, `regimen_google.py`, `clasificar_omitidos.py`, `roberta_check.py` y `trunc_check.py`), que leen los tres archivos intermedios que genera `scripts/corpus/regenerar_intermedios.py` (véase «Archivos intermedios que se generan con los scripts»). Sus resultados están en `results/`.
+
+Los valores de las tablas de la tesis están en `results/`.
 
 ## Cómo se construyó el corpus
 
@@ -91,11 +93,12 @@ El cierre de Google News en España (2014-2022) no produce saltos de tono en las
 │   ├── clasificacion/                   # full_emotion_analysis.py, clasificar_omitidos.py,
 │   │                                    #   roberta_check.py, trunc_check.py
 │   ├── corpus/                          # raw_audit.py, extraccion_check.py, extraccion_consultas.py,
-│   │                                    #   revision_medios.py, build_v3.py
+│   │                                    #   revision_medios.py, build_v3.py, regenerar_intermedios.py
 │   ├── analisis/                        # calc.py, calc_extra.py, verify.py, sensibilidad_corpus.py,
 │   │                                    #   regimen_google.py, r5_common.py, estabilidad_ipi.py
 │   ├── validacion/                      # full_llama3_validation.py (Gemma 3 vía Ollama)
-│   └── figuras/                         # figuras_v3.py y anexo_a/ (refit.py y figuras_anexo_a.py)
+│   └── figuras/                         # figuras_v3.py, figuras_complementarias.py y anexo_a/
+│                                        #   (refit.py y figuras_anexo_a.py)
 ├── results/
 │   ├── calc_results_v3.json             # Cifras de los capítulos 6 y 7
 │   ├── calc_extra_v3.json, verify_v3.json
@@ -198,6 +201,8 @@ python scripts/figuras/anexo_a/figuras_anexo_a.py modelos.pkl figures/anexo_a   
 python results/validacion_humana/_score_validation_v2.py              # Métricas de la validación humana
 ```
 
+Con los datos publicados, los scripts de la auditoría del corpus necesitan antes los archivos intermedios (`python scripts/corpus/regenerar_intermedios.py`, véase más abajo). Las Figuras 6.1, 6.2, 7.11, 7.21 y 7.22 se dibujan con `python scripts/figuras/figuras_complementarias.py`.
+
 ## Rutas
 
 Los scripts se publican tal como se ejecutaron, salvo la ruta de la carpeta de trabajo, que se sustituye por una genérica (`C:\ruta\a\su\carpeta`) y debe ajustarse antes de volver a ejecutarlos (variables `ROOT`, `D`, `HERE` y similares). La correspondencia con las carpetas de este repositorio es la siguiente. `reproducir.py` monta esta estructura automáticamente.
@@ -211,6 +216,7 @@ Los scripts se publican tal como se ejecutaron, salvo la ruta de la carpeta de t
 | `revision_medios.csv`, `omitidos_clasificados.parquet` (junto a los scripts) | `data/corpus/` y `data/clasificacion/` |
 | `calc_results_v3.json`, `sensibilidad_corpus.json` (junto a los scripts) | `results/` |
 | `03_Datos/` y `04_Codigo_y_resultados/` (argumento de `refit.py`) | `data/series/` y `results/` |
+| `3_Datos/original/dataset_emociones.parquet`, `3_Datos/dataset_emociones_pub.parquet` y `tratada_cache.parquet` (junto a los scripts) | `data/intermedios/` (los genera `regenerar_intermedios.py`) |
 
 `scripts/analisis/calc.py` ya lee la validación humana de `results/validacion_humana/`.
 
@@ -219,11 +225,22 @@ Los scripts se publican tal como se ejecutaron, salvo la ruta de la carpeta de t
 - **RMSE del IPI (Tabla 7.12).** El IPI se estima en niveles y sin constante, de modo que el filtro arranca en cero y el residuo del primer mes (`first_resid`, unos 95) corresponde a la inicialización. La tesis da el RMSE sin ese mes (8,56). `calc_results_v3.json` guarda el RMSE con todos los meses (11,87) y el primer residuo, de los que se obtiene el 8,56.
 - **Estabilidad del ARIMAX del IPI (7.5.2).** `estabilidad_ipi.py` reestima el ARIMAX(1,0,1) del IPI con el orden y la constante de `calc_results_v3.json` y cambia solo el método de optimización (L-BFGS con 50 y 500 iteraciones, BFGS, Nelder-Mead y Powell). El AIC varía entre 943,2 y 1.038,5. La ira es positiva y significativa en las cinco estimaciones, mientras que la tristeza cambia de signo según el método (`results/estabilidad_ipi.json`).
 - **Validación con Gemma 3.** El script y sus salidas conservan el prefijo `llama3_` de una versión anterior, pero el modelo empleado es `gemma3:4b` (variable `MODEL_NAME` de `full_llama3_validation.py`). Las cifras de `llama3_full_validation_summary.json` son las de las Tablas 7.27 y 7.28.
-- **Figura 7.11 y Anexo A.** Las Figuras A.1 a A.21 reproducen el diagnóstico de los otros 21 modelos ARIMAX de las Tablas 7.12 y 7.13 con el orden y la constante de `calc_results_v3.json`. `figures/anexo_a/figuras_anexo_a.json` recoge el orden, los meses y el pie de cada figura.
+- **Figura 7.11 y Anexo A.** Las Figuras A.1 a A.21 reproducen el diagnóstico de los otros 21 modelos ARIMAX de las Tablas 7.12 y 7.13 con el orden y la constante de `calc_results_v3.json`. `figures/anexo_a/figuras_anexo_a.json` recoge el orden, los meses y el pie de cada figura. La Figura 7.11 se dibuja con el mismo diseño en `figuras_complementarias.py`; `figuras_v3.py` conserva una versión preliminar de esa figura (`arimax_diagnostico.png`), que no es la publicada.
 
-## Datos intermedios no incluidos
+## Archivos intermedios que se generan con los scripts
 
-No se publican tres archivos intermedios de la construcción del corpus: la hoja de trabajo clasificada (`dataset_emociones.parquet`, 253.886 titulares), su versión filtrada por fecha de publicación (`dataset_emociones_pub.parquet`) y la hoja de trabajo con la asignación original del país (`tratada_cache.parquet`). Los scripts que los leen (`clasificar_omitidos.py`, `build_v3.py`, `sensibilidad_corpus.py`, `regimen_google.py` y `roberta_check.py`) pueden revisarse, y sus resultados están en `data/` y `results/`. El primero puede regenerarse con `full_emotion_analysis.py` a partir de `data/clasificacion/dataset_limpio.parquet`, y el segundo datando sus titulares por la fecha de publicación y conservando los de 2014-2024 sin duplicados. `raw_audit.py` regenera el tercero a partir de la hoja de trabajo.
+Tres archivos intermedios de la construcción del corpus se generan con los scripts y los datos del repositorio: la hoja de trabajo clasificada (`dataset_emociones.parquet`, 253.886 titulares), su versión filtrada por fecha de publicación (`dataset_emociones_pub.parquet`) y la hoja de trabajo con la asignación original del país (`tratada_cache.parquet`). Los genera `scripts/corpus/regenerar_intermedios.py` en la carpeta `data/intermedios/`, a partir de tres archivos de la Release «Datos-tesis» (`Dataset.xlsx`, `dataset_limpio.parquet` y `dataset_emociones_v3.parquet`):
+
+```bash
+pip install -r requirements.txt -r requirements-clasificacion.txt
+python scripts/corpus/regenerar_intermedios.py
+```
+
+- **Hoja de trabajo con la asignación original del país.** Se lee la hoja «Tratada» de `Dataset.xlsx`, igual que en `raw_audit.py`. El país que asignó la tabla de medios se obtiene de `dataset_limpio.parquet`, que reúne exactamente los titulares de las fuentes asignadas a España.
+- **Hoja de trabajo clasificada.** Parte de `dataset_limpio.parquet`. Las probabilidades de los titulares que forman el corpus de análisis se toman de `dataset_emociones_v3.parquet`, y los 52.497 restantes (publicados fuera de 2014-2024 o de las fuentes que retiró la revisión del país) se clasifican con RoBERTuito, con el mismo procedimiento que `full_emotion_analysis.py`. Este paso tarda alrededor de hora y media en un ordenador personal. `full_emotion_analysis.py` también genera el archivo completo a partir de `dataset_limpio.parquet`.
+- **Versión filtrada por fecha de publicación.** Conserva los titulares de la hoja clasificada publicados entre 2014 y 2024.
+
+El script comprueba las cifras con `results/raw_audit.json`. Los leen `raw_audit.py`, `trunc_check.py`, `clasificar_omitidos.py`, `build_v3.py`, `sensibilidad_corpus.py`, `regimen_google.py` y `roberta_check.py`, cuyos resultados están en `data/` y `results/`. Con los archivos generados, `raw_audit.py` y `trunc_check.py` dan los mismos resultados que los publicados, `clasificar_omitidos.py` selecciona los mismos 120.198 titulares y `build_v3.py` reconstruye el corpus de análisis (`dataset_emociones_v3.parquet`) y sus series mensuales con los mismos valores.
 
 ## Requisitos
 

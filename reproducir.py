@@ -241,7 +241,7 @@ for nombre, script, salida in [('extraccion_check.py', 'corpus/extraccion_check.
 arimax = None
 if ejecutar('calc.py --corpus v3', S / 'analisis/calc.py', ['--corpus', 'v3']):
     # gemma/n_R5 y gemma/universo_R5 leen dataset_emociones.parquet, que genera regenerar_intermedios.py (dato opcional de calc.py)
-    P, N, dif_arimax = comparar_json('calc.py --corpus v3 (Caps. 6 y 7)', RAIZ / 'results/calc_results_v3.json',
+    P, N, dif_arimax = comparar_json('calc.py --corpus v3 (Caps. 7 y 8)', RAIZ / 'results/calc_results_v3.json',
                                      S / 'analisis/calc_results_v3.json', aparte='/arimax', esperadas=('/gemma/n_R5', '/gemma/universo_R5'))
     arimax = (P, N, dif_arimax)
 if ejecutar('calc_extra.py --corpus v3', S / 'analisis/calc_extra.py', ['--corpus', 'v3']):
@@ -275,7 +275,7 @@ if ejecutar('_score_validation_v2.py', HV / '_score_validation_v2.py'):
     pares += [('A1-A2 acuerdo', ip['agreement'], inn['dominant']['accuracy']), ('A1-A2 kappa', ip['cohen_kappa'], inn['dominant']['cohen_kappa']),
               ('A1-A2 AC1', ip['gwet_ac1'], inn['dominant']['gwet_ac1']), ('A1-A2 Spearman', ip['intensity_spearman_pooled'], inn['intensity_pooled']['rho'])]
     malos = [p for p in pares if abs(p[1] - round(p[2], 4)) > 1e-9]
-    linea(f'| _score_validation_v2.py (anotadores, Tabla 7.29) | {"Coincide" if not malos else "NO COINCIDE"}: '
+    linea(f'| _score_validation_v2.py (anotadores, Tabla 8.29) | {"Coincide" if not malos else "NO COINCIDE"}: '
           f'{len(pares)} métricas, redondeadas a cuatro decimales como en el JSON publicado |')
     if malos: fallos.append(f'validación humana: {malos[:5]}')
 
@@ -285,7 +285,7 @@ if ejecutar('figuras_tesis.py', RAIZ / 'scripts/figuras/figuras_tesis.py', ['--s
         g = TRAB / 'figuras_tesis' / p.name
         res[p.name[:11]] = semejanza(p, g) if g.exists() else None
     mal = [k for k, v in res.items() if v is None or not v >= 0.75]
-    linea(f'| figuras_tesis.py (Figuras 6.1, 6.2 y 7.1 a 7.31) | {"Coincide" if not mal else "NO COINCIDE"}: '
+    linea(f'| figuras_tesis.py (Figuras 7.1, 7.2 y 8.1 a 8.31) | {"Coincide" if not mal else "NO COINCIDE"}: '
           f'{len(res) - len(mal)} de {len(res)} figuras con el mismo contenido y diseño que las publicadas '
           f'(semejanza entre {es(min(v for v in res.values() if v is not None), 2)} y {es(max(v for v in res.values() if v is not None), 2)}; '
           f'umbral 0,75)' + (f'; distintas: {", ".join(mal)}' if mal else '') + ' |')
@@ -323,11 +323,11 @@ if arimax:
           f'En esta ejecución difieren {len(dif)} valores de los ARIMAX. Coeficientes emocionales significativos sin corregir: '
           f'{nom[0]} publicados y {nom[1]} ahora. Coeficientes que superan la corrección de Benjamini y Hochberg: '
           + ('los mismos (' + '; '.join(f'{m}, {t}' for m, t in bh_p) + ').' if bh_p == bh_n else f'DISTINTOS ({bh_p} frente a {bh_n}).')
-          + ' RMSE del IPI sin el primer mes (Tabla 7.12): ' + ' y '.join(
+          + ' RMSE del IPI sin el primer mes (Tabla 8.12): ' + ' y '.join(
               es((lambda d: math.sqrt((d["n"] * d["rmse_all"] ** 2 - d["first_resid"] ** 2) / (d["n"] - 1)))(json.loads(f.read_text(encoding="utf-8"))["arimax"]["B"]["IPI"]), 2)
               for f in (RAIZ / 'results/calc_results_v3.json', S / 'analisis/calc_results_v3.json')) + ' (publicado y ahora).'
           + ' Por la misma razón, los valores ajustados de las Figuras A.1 a A.21 y algunas estimaciones de `estabilidad_ipi.py` '
-          'cambian ligeramente. La tesis lo advierte en el apartado 7.5.2, y `results/estabilidad_ipi.json` muestra la sensibilidad del modelo del IPI.')
+          'cambian ligeramente. La tesis lo advierte en el apartado 8.5.2, y `results/estabilidad_ipi.json` muestra la sensibilidad del modelo del IPI.')
     if bh_p != bh_n:
         fallos.append('los coeficientes ARIMAX que superan Benjamini y Hochberg no coinciden')
 

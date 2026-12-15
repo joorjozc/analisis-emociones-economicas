@@ -1,6 +1,6 @@
 """Regenera los tres archivos intermedios de la construccion del corpus a partir de los datos publicados.
 
-Los construye con los datos del repositorio, siguiendo los mismos pasos que la tesis (apartados 6.3 y 6.4 y Anexo B),
+Los construye con los datos del repositorio, siguiendo los mismos pasos que la tesis (apartados 7.3 y 7.4 y Anexo B),
 para que puedan ejecutarse los scripts que los leen
 (raw_audit.py, trunc_check.py, clasificar_omitidos.py, build_v3.py, sensibilidad_corpus.py, regimen_google.py,
 roberta_check.py y verify.py sin --corpus v3).

@@ -1,6 +1,6 @@
 # Validación humana de la clasificación emocional
 
-Estudio de anotación humana con el que se contrasta la clasificación de RoBERTuito (`pysentimiento/robertuito-emotion-analysis`) con la emoción que perciben lectores reales. Sus resultados son los de la Tabla 7.29 y las Figuras 7.21 y 7.22 de la tesis (apartado 7.6.2).
+Estudio de anotación humana con el que se contrasta la clasificación de RoBERTuito (`pysentimiento/robertuito-emotion-analysis`) con la emoción que perciben lectores reales. Sus resultados son los de la Tabla 8.29 y las Figuras 8.21 y 8.22 de la tesis (apartado 8.6.2).
 
 ## Diseño
 
@@ -31,7 +31,7 @@ python _score_validation_v2.py   # regenera resultados_validacion_v2.json
 
 Solo requiere `numpy`, `pandas` y `openpyxl`. La κ de Cohen, el AC1 de Gwet, el PABAK y la ρ de Spearman están programados en el propio script. `scripts/analisis/calc.py` repite el cálculo, añade el subconjunto de consenso y guarda el resultado en `results/calc_results_v3.json` (clave `human`).
 
-## Resultados (Tabla 7.29 de la tesis)
+## Resultados (Tabla 8.29 de la tesis)
 
 | Comparación | n | Exactitud | κ de Cohen | AC1 de Gwet | PABAK | ρ de intensidad |
 |---|---:|---:|---:|---:|---:|---:|

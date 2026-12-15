@@ -21,19 +21,19 @@ pip install -r requirements.txt
 python reproducir.py
 ```
 
-`reproducir.py` descarga de la Release «Datos-tesis» los dos archivos que necesita (el corpus y la extracción en bruto, unos 500 MB) y comprueba su huella sha256. Después monta en la carpeta `reproduccion/` la estructura de carpetas del equipo original, ejecuta los scripts y compara cada resultado con el publicado. Tarda unos cinco minutos y deja el resumen en `reproduccion/informe_reproduccion.md`. Los scripts de `scripts/` no se modifican, porque se publican tal como se ejecutaron (Anexo B): `reproducir.py` trabaja con copias en las que solo cambia la ruta de la carpeta. Dos scripts se escribieron después, para que todo pueda repetirse con los datos publicados: `regenerar_intermedios.py`, que genera los archivos intermedios de la construcción del corpus, y `figuras_tesis.py`, que vuelve a dibujar las figuras de los Capítulos 6 y 7 con el diseño de la versión final, porque los scripts de trabajo con los que se dibujaron no se conservaron. `reproducir.py` comprueba que cada figura tiene el mismo contenido y diseño que la publicada.
+`reproducir.py` descarga de la Release «Datos-tesis» los dos archivos que necesita (el corpus y la extracción en bruto, unos 500 MB) y comprueba su huella sha256. Después monta en la carpeta `reproduccion/` la estructura de carpetas del equipo original, ejecuta los scripts y compara cada resultado con el publicado. Tarda unos cinco minutos y deja el resumen en `reproduccion/informe_reproduccion.md`. Los scripts de `scripts/` no se modifican, porque se publican tal como se ejecutaron (Anexo B): `reproducir.py` trabaja con copias en las que solo cambia la ruta de la carpeta. Dos scripts se escribieron después, para que todo pueda repetirse con los datos publicados: `regenerar_intermedios.py`, que genera los archivos intermedios de la construcción del corpus, y `figuras_tesis.py`, que vuelve a dibujar las figuras de los Capítulos 7 y 8 con el diseño de la versión final, porque los scripts de trabajo con los que se dibujaron no se conservaron. `reproducir.py` comprueba que cada figura tiene el mismo contenido y diseño que la publicada.
 
 | Resultado | Scripts |
 |---|---|
 | Revisión del país de las fuentes (Tabla B.1) | `revision_medios.py` |
 | Fechas y consultas de la extracción | `extraccion_check.py`, `extraccion_consultas.py` |
-| Cifras de los Capítulos 6 y 7 y su comprobación a mano | `calc.py`, `calc_extra.py`, `verify.py` |
+| Cifras de los Capítulos 7 y 8 y su comprobación a mano | `calc.py`, `calc_extra.py`, `verify.py` |
 | Estabilidad del ARIMAX del IPI | `estabilidad_ipi.py` |
-| Validación con los anotadores humanos (Tabla 7.29) | `_score_validation_v2.py` |
-| Figuras 6.1, 6.2 y 7.1 a 7.31 | `figuras_tesis.py` |
+| Validación con los anotadores humanos (Tabla 8.29) | `_score_validation_v2.py` |
+| Figuras 7.1, 7.2 y 8.1 a 8.31 | `figuras_tesis.py` |
 | Figuras A.1 a A.21 | `refit.py` y `figuras_anexo_a.py` |
 
-Los resultados coinciden con los publicados salvo en los modelos ARIMAX, cuya estimación depende del optimizador numérico (apartado 7.5.2 de la tesis). Pueden cambiar algunos coeficientes y valores ajustados, pero no los coeficientes que superan la corrección de Benjamini y Hochberg. El informe detalla las diferencias.
+Los resultados coinciden con los publicados salvo en los modelos ARIMAX, cuya estimación depende del optimizador numérico (apartado 8.5.2 de la tesis). Pueden cambiar algunos coeficientes y valores ajustados, pero no los coeficientes que superan la corrección de Benjamini y Hochberg. El informe detalla las diferencias.
 
 Se ejecutan aparte:
 
@@ -68,20 +68,20 @@ El cierre de Google News en España (2014-2022) no produce saltos de tono en las
 
 ```
 ├── data/
-│   ├── extraccion/                      # Salida de la extracción en R (apartado 6.2)
+│   ├── extraccion/                      # Salida de la extracción en R (apartado 7.2)
 │   │   ├── noticias_completas_20251203.zip   # Exportación completa, 1.092.072 registros (CSV comprimido). En la Release «Datos-tesis»
 │   │   ├── Dataset.xlsx                 # Hoja de trabajo (1.048.575 filas). En la Release «Datos-tesis»
 │   │   ├── rds/                         # Bloques de descarga por categoría y año que se conservan (33)
 │   │   └── lexico_afinn.csv             # Léxico AFINN en español que usa el script de R
-│   ├── clasificacion/                   # Clasificación con RoBERTuito (apartado 6.4)
+│   ├── clasificacion/                   # Clasificación con RoBERTuito (apartado 7.4)
 │   │   ├── dataset_limpio.parquet       # Entrada de la clasificación: 253.886 titulares asignados a España. En la Release «Datos-tesis»
 │   │   ├── omitidos_clasificados.parquet     # Titulares de fuentes españolas incorporados tras la revisión, clasificados
 │   │   └── bloques_incorporados/        # Bloques intermedios de esa clasificación
-│   ├── corpus/                          # Apartados 6.2.6 y 6.3 y Anexo B.1
+│   ├── corpus/                          # Apartados 7.2.6 y 7.3 y Anexo B.1
 │   │   ├── dataset_emociones_v3.parquet # Corpus de análisis: 309.294 titulares con su enlace y sus siete probabilidades. En la Release «Datos-tesis»
 │   │   ├── revision_medios.csv          # Revisión del país de las 1.870 fuentes (Tabla B.1)
 │   │   └── lista_*.txt                  # Listas de fuentes de la revisión
-│   └── series/                          # Apartado 6.5
+│   └── series/                          # Apartado 7.5
 │       ├── econometric_dataset_global_v3.csv       # 132 meses: emociones e indicadores económicos
 │       ├── econometric_dataset_by_category_v3.csv  # 6 categorías × 132 meses
 │       ├── econometric_dataset_global.csv          # Series de partida de las que build_v3.py toma los indicadores
@@ -96,10 +96,10 @@ El cierre de Google News en España (2014-2022) no produce saltos de tono en las
 │   ├── analisis/                        # calc.py, calc_extra.py, verify.py, sensibilidad_corpus.py,
 │   │                                    #   regimen_google.py, r5_common.py, estabilidad_ipi.py
 │   ├── validacion/                      # full_llama3_validation.py (Gemma 3 vía Ollama)
-│   └── figuras/                         # figuras_tesis.py (Capítulos 6 y 7) y anexo_a/
+│   └── figuras/                         # figuras_tesis.py (Capítulos 7 y 8) y anexo_a/
 │                                        #   (refit.py y figuras_anexo_a.py)
 ├── results/
-│   ├── calc_results_v3.json             # Cifras de los capítulos 6 y 7
+│   ├── calc_results_v3.json             # Cifras de los capítulos 7 y 8
 │   ├── calc_extra_v3.json, verify_v3.json
 │   ├── sensibilidad_corpus.json         # Robustez a la definición del corpus
 │   ├── regimen_google.json              # Tono con Google News abierto o cerrado en España
@@ -109,15 +109,15 @@ El cierre de Google News en España (2014-2022) no produce saltos de tono en las
 │   ├── logs/
 │   ├── validacion_gemma/                # Gemma 3 sobre 2.000 titulares: resultados por titular y resumen
 │   └── validacion_humana/               # Anotación a ciegas de 150 titulares por dos anotadores (ver su README)
-├── figures/                             # Figuras 6.1-6.2 y 7.1-7.31 y anexo_a/ (Figuras A.1-A.21)
-├── tables/                              # Tablas 6.1-6.10 y 7.1-7.30
+├── figures/                             # Figuras 7.1-7.2 y 8.1-8.31 y anexo_a/ (Figuras A.1-A.21)
+├── tables/                              # Tablas 7.1-7.10 y 8.1-8.30
 ├── explorar_datos.ipynb                 # Cuaderno para explorar los datos (Google Colab o Jupyter)
 ├── reproducir.py                        # Repite los resultados y los compara con los publicados
 ├── requirements.txt                     # Bibliotecas del análisis
 └── requirements-clasificacion.txt       # Bibliotecas adicionales para clasificar con RoBERTuito
 ```
 
-Las figuras y tablas llevan la numeración de la tesis. Las de los Capítulos 6 y 7 son las mismas imágenes que figuran en el documento maquetado; solo se incluyen las que aparecen en la tesis.
+Las figuras y tablas de los Capítulos 7 y 8 son las mismas imágenes que figuran en el documento maquetado; solo se incluyen las que aparecen en la tesis. Los nombres de archivo conservan la numeración de trabajo; en la versión final de la tesis cada capítulo sube un número (p. ej., `figura_6_01_linea_temporal_estudio_2014_2024_periodo.png` = Figura 7.1; `tabla_7_11_diagnostico_arimax_global.png` = Tabla 8.11). Las del Anexo A conservan su numeración (A.1 a A.21).
 
 ## Uso de los datos
 
@@ -140,7 +140,7 @@ Es una herramienta de exploración: los contrastes de la tesis se repiten con `r
 |---|---|---|
 | `data/series/econometric_dataset_global_v3.csv` | Una fila por mes (132, de enero de 2014 a diciembre de 2024; `Fecha` es el primer día del mes). Media mensual de las siete probabilidades (`Ira`, `Miedo`, `Alegría`, `Tristeza`, `Sorpresa`, `Asco`, `Otros`), `n_titulares`, `Negatividad`, IPC general y sus doce grupos ECOICOP, `ICM`, `ICC`, `IPI` y las variables ficticias `D_COVID` y `D_UCRANIA`. | CSV, 59 KB |
 | `data/series/econometric_dataset_by_category_v3.csv` | Las mismas series por categoría temática (6 × 132 filas, columna `categoria`). | CSV, 235 KB |
-| `results/calc_results_v3.json` | Cifras de los Capítulos 6 y 7. | JSON, 69 KB |
+| `results/calc_results_v3.json` | Cifras de los Capítulos 7 y 8. | JSON, 69 KB |
 | `data/corpus/dataset_emociones_v3.parquet` | Un titular por fila (309.294): `item_title`, `item_link`, `Medio`, `categoria`, `anio`, `mes_pub`, las siete probabilidades (`anger`, `fear`, `joy`, `sadness`, `surprise`, `disgust`, `others`) y `dominant_emotion`. | Parquet, 163 MB (Release «Datos-tesis») |
 | `data/extraccion/noticias_completas_20251203.zip` | Exportación completa de la extracción (1.092.072 registros). | CSV comprimido, 359 MB (Release «Datos-tesis») |
 
@@ -188,13 +188,13 @@ python scripts/corpus/revision_medios.py         # Revisión del país de las fu
 python scripts/clasificacion/clasificar_omitidos.py   # Clasificación de los titulares incorporados
 python scripts/clasificacion/roberta_check.py    # Comprobación de la clasificación
 python scripts/corpus/build_v3.py                # Corpus de análisis y series mensuales
-python scripts/analisis/calc.py --corpus v3      # Cifras de los capítulos 6 y 7
+python scripts/analisis/calc.py --corpus v3      # Cifras de los capítulos 7 y 8
 python scripts/analisis/calc_extra.py --corpus v3
 python scripts/analisis/verify.py --corpus v3    # Verificación a mano de los estadísticos
 python scripts/analisis/sensibilidad_corpus.py   # Robustez a la definición del corpus
 python scripts/analisis/regimen_google.py        # Cierre y regreso de Google News
 python scripts/analisis/estabilidad_ipi.py data/series/econometric_dataset_global_v3.csv results/calc_results_v3.json results/estabilidad_ipi.json   # Estabilidad del ARIMAX del IPI
-python scripts/figuras/figuras_tesis.py          # Figuras 6.1, 6.2 y 7.1 a 7.31
+python scripts/figuras/figuras_tesis.py          # Figuras 7.1, 7.2 y 8.1 a 8.31
 python scripts/figuras/anexo_a/refit.py <carpeta> modelos.pkl          # Reestimación de los 22 ARIMAX
 python scripts/figuras/anexo_a/figuras_anexo_a.py modelos.pkl figures/anexo_a   # Figuras del Anexo A
 python results/validacion_humana/_score_validation_v2.py              # Métricas de la validación humana
@@ -221,10 +221,10 @@ Los scripts se publican tal como se ejecutaron, salvo la ruta de la carpeta de t
 
 ## Notas sobre los resultados
 
-- **RMSE del IPI (Tabla 7.12).** El IPI se estima en niveles y sin constante, de modo que el filtro arranca en cero y el residuo del primer mes (`first_resid`, unos 95) corresponde a la inicialización. La tesis da el RMSE sin ese mes (8,56). `calc_results_v3.json` guarda el RMSE con todos los meses (11,87) y el primer residuo, de los que se obtiene el 8,56.
-- **Estabilidad del ARIMAX del IPI (7.5.2).** `estabilidad_ipi.py` reestima el ARIMAX(1,0,1) del IPI con el orden y la constante de `calc_results_v3.json` y cambia solo el método de optimización (L-BFGS con 50 y 500 iteraciones, BFGS, Nelder-Mead y Powell). El AIC varía entre 943,2 y 1.038,5. La ira es positiva y significativa en las cinco estimaciones, mientras que la tristeza cambia de signo según el método (`results/estabilidad_ipi.json`).
-- **Validación con Gemma 3.** El script y sus salidas conservan el prefijo `llama3_` de una versión anterior, pero el modelo empleado es `gemma3:4b` (variable `MODEL_NAME` de `full_llama3_validation.py`). Las cifras de `llama3_full_validation_summary.json` son las de las Tablas 7.27 y 7.28.
-- **Figura 7.11 y Anexo A.** Las Figuras A.1 a A.21 reproducen el diagnóstico de los otros 21 modelos ARIMAX de las Tablas 7.12 y 7.13 con el orden y la constante de `calc_results_v3.json`. `figures/anexo_a/figuras_anexo_a.json` recoge el orden, los meses y el pie de cada figura.
+- **RMSE del IPI (Tabla 8.12).** El IPI se estima en niveles y sin constante, de modo que el filtro arranca en cero y el residuo del primer mes (`first_resid`, unos 95) corresponde a la inicialización. La tesis da el RMSE sin ese mes (8,56). `calc_results_v3.json` guarda el RMSE con todos los meses (11,87) y el primer residuo, de los que se obtiene el 8,56.
+- **Estabilidad del ARIMAX del IPI (8.5.2).** `estabilidad_ipi.py` reestima el ARIMAX(1,0,1) del IPI con el orden y la constante de `calc_results_v3.json` y cambia solo el método de optimización (L-BFGS con 50 y 500 iteraciones, BFGS, Nelder-Mead y Powell). El AIC varía entre 943,2 y 1.038,5. La ira es positiva y significativa en las cinco estimaciones, mientras que la tristeza cambia de signo según el método (`results/estabilidad_ipi.json`).
+- **Validación con Gemma 3.** El script y sus salidas conservan el prefijo `llama3_` de una versión anterior, pero el modelo empleado es `gemma3:4b` (variable `MODEL_NAME` de `full_llama3_validation.py`). Las cifras de `llama3_full_validation_summary.json` son las de las Tablas 8.27 y 8.28.
+- **Figura 8.11 y Anexo A.** Las Figuras A.1 a A.21 reproducen el diagnóstico de los otros 21 modelos ARIMAX de las Tablas 8.12 y 8.13 con el orden y la constante de `calc_results_v3.json`. `figures/anexo_a/figuras_anexo_a.json` recoge el orden, los meses y el pie de cada figura.
 
 ## Archivos intermedios que se generan con los scripts
 

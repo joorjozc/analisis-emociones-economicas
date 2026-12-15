@@ -1,4 +1,4 @@
-"""Figuras de los Capítulos 6 y 7 de la tesis, con el diseño de la versión final (Figuras 6.1, 6.2 y 7.1 a 7.31).
+"""Figuras de los Capítulos 7 y 8 de la tesis, con el diseño de la versión final (Figuras 7.1, 7.2 y 8.1 a 8.31).
 
 Dibuja cada figura a partir de los datos y resultados del repositorio (data/ y results/) y la guarda con el nombre
 y el tamaño de la publicada en figures/ (15 cm de ancho a 300 ppp, Liberation Serif). Las figuras de la versión final
@@ -6,7 +6,10 @@ se dibujaron con scripts de trabajo que no se conservaron; este script las rehac
 reproducir.py comprueba que coinciden con las publicadas (las diferencias se limitan a la posición de algún texto). Los modelos que hacen falta
 (ARIMAX del IPC, VAR(6) y panel fijo de medios) se estiman con el mismo procedimiento que calc.py.
 
-Uso: python scripts/figuras/figuras_tesis.py [--salida CARPETA] [números de figura, p. ej. 7.1 7.12]
+Los nombres de archivo y los números que admite el script conservan la numeración de trabajo, un capítulo por debajo de
+la versión final de la tesis (figura_6_01 = Figura 7.1; figura_7_12 = Figura 8.12).
+
+Uso: python scripts/figuras/figuras_tesis.py [--salida CARPETA] [números de trabajo, p. ej. 7.1 7.12 para las Figuras 8.1 y 8.12]
 Por defecto escribe en reproduccion/figuras_tesis/. Necesita data/corpus/dataset_emociones_v3.parquet (Release «Datos-tesis»)."""
 import argparse, json, sys, warnings
 from pathlib import Path
@@ -81,7 +84,8 @@ def miles(ax, eje='y'):
 
 def guardar(fig, num):
     fig.savefig(OUT / f'{NOMBRES[num]}.png', dpi=300)
-    plt.close(fig); print('  Figura', num)
+    c, k = num.split('.')
+    plt.close(fig); print(f'  Figura {int(c) + 1}.{k} (archivo {NOMBRES[num]}.png)')   # número de la tesis
 
 
 def lienzo(alto_px):
@@ -127,7 +131,7 @@ def dato(nombre):
     return _cache[nombre]
 
 
-# ════════════════════════════ Capítulo 6 ════════════════════════════
+# ═══════════════ Capítulo 7 de la tesis (archivos figura_6_*) ═══════════════
 def fig_6_1():
     g = dato('glob')
     ini, fin = g.index.min(), g.index.max()
@@ -197,7 +201,7 @@ def fig_6_2():
     guardar(f, '6.2')
 
 
-# ════════════════════════════ Capítulo 7 ════════════════════════════
+# ═══════════════ Capítulo 8 de la tesis (archivos figura_7_*) ═══════════════
 def fig_7_1():
     g = dato('glob')
     f, a = plt.subplots(figsize=(15 * CM, 708 / 300))
